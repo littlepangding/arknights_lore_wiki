@@ -1,4 +1,4 @@
-<time>2026-12-23-20:51:57</time>
+<time>2026-12-23-22:24:30</time>
 <version>v4</version>
 <ID>extended_char_ban_mi_luo</ID>
 <名称>

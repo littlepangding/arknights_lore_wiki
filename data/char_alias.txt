@@ -15,7 +15,7 @@
 斯卡蒂;Ishar-mla;Skadi;Skadi the Corrupting Heart;伊莎玛拉;浊心斯卡蒂
 杰西卡;Jessica;Jessica the Liberated;涤火杰西卡
 格雷伊;Greyy;Greyy the Lightningbearer;承曦格雷伊
-止颂;Lessing;莱辛
+止颂;Lessing;莱辛;莱辛·梅耶尔
 煌;Blaze;Blaze the Igniting Spark;大猫;烛煌;煌大姐;顾烛煌
 爱国者;博卓卡斯替;大尉;老顽固
 瑕光;Blemishine;玛莉娅;玛莉娅·临光
@@ -36,22 +36,22 @@
 特蕾西娅
 麦哲伦;Magallan;薇恩塔;薇恩塔·麦哲伦;麦麦
 W;Wiš'adel;维什戴尔
-艾雅法拉;Eyjafjalla;Eyjafjalla the Hvít Aska;小羊;纯烬艾雅法拉;阿黛尔
+艾雅法拉;Eyjafjalla;Eyjafjalla the Hvít Aska;纯烬艾雅法拉;阿黛尔
 雷德;红刀;雷德老大
 号角;Horn;丽塔;丽塔·斯卡曼德罗斯
 伊万杰利斯塔十一世;教宗阁下;杰奥
 摩根;Morgan;凯特·莫瑞根
 达格达;Dagda;伊莎;伊莎贝尔;伊莎贝尔·孟塔古;孟塔古小姐
 威灵顿公爵;杜克威灵顿;老威灵顿;铁公爵
-林;Lin;林雨霞
-鼠王;林先生;林大哥;林舸瑞
+林;Lin;林小姐;林雨霞;紫色的林
+鼠王;林先生;林舸瑞
 迷迭香;Rosmontis;小猫;纳西莎
 霜星;叶莲娜;雪怪们的公主
 拉普兰德;Lappland;Lappland the Decadenza;白狼;荒芜拉普兰德
 炎熔;Lava;Lava the Purgatory;小炎熔;炎狱炎熔
 角峰;Matterhorn;耶克家的小子;角峰大叔;角峰大哥;马特洪
 讯使;Courier;讯使哥;魏斯;魏斯哥
-灰礼帽;“灰礼帽”;“约翰·史密斯”;约翰;约翰·史密斯
+灰礼帽;“灰礼帽”;“约翰;“约翰·史密斯”;约翰;约翰·史密斯
 梅菲斯特;伊诺
 浮士德;萨沙
 宁辞秋;宁侍郎;宁小姐
@@ -64,7 +64,7 @@ Friston-3;“保存者”;保存者;弗里斯顿;特雷弗;特雷弗·弗里斯�
 克丽斯腾·莱特;克丽斯腾;总辖
 大审判官达里奥
 郑清钺;郑掌柜;问霜客
-睚;山海众首领
+睚;冷漠的女性;山海众首领
 皇帝的利刃;“皇帝的利刃”;内卫
 U-Official;尤里卡
 克洛维希娅;“独角兽”;独角兽
@@ -72,7 +72,7 @@ U-Official;尤里卡
 阿勒黛·坎伯兰;“铣痕”;铣痕;阿勒黛;阿勒黛小姐
 槐天裴;槐武痴
 血骑士;狄开俄波利斯
-澄闪;Goldenglow;小火花;苏茜
+澄闪;Goldenglow;小火花;苏茜;苏茜·格里特
 菲亚梅塔;Fiammetta;苦牢谜探;苦难陈述者;黎明破坏者
 古米;小熊;拉达
 寒檀;Santalla;西蒙娜
@@ -80,7 +80,7 @@ U-Official;尤里卡
 见行者;Enforcer;艾泽尔;艾泽尔·帕斯托莱
 惊蛰;Leizi;Leizi the Thunderbringer;司霆惊蛰;麟青砚
 刻俄柏;Ceobe;小刻
-空构;Spuria;斯普莉雅
+空构;Spuria;斯普莉雅;莉雅
 空弦;Archetto;席德佳
 砾;Gravel;塞诺蜜
 烈夏;夏将军;罗莎琳;罗莎琳·塔季扬诺夫娜·拉里娜
@@ -91,7 +91,7 @@ U-Official;尤里卡
 缪尔赛思;Muelsyse;缪缪
 琴柳;Saileach;简·薇洛;简妮
 闪灵;Shining;奎萨辛娜
-山;Mountain;安东尼
+山;Mountain;安东尼;安东尼·西蒙
 森蚺;Eunectes;祖玛玛
 送葬人;Executor;Executor the Ex Foedere;“费德里科”;圣约送葬人;费德里科;费德里科·吉亚洛
 弑君者;Crownslayer;柳德米拉;柳德米拉·伊里尼奇娜;柳达
@@ -103,7 +103,7 @@ U-Official;尤里卡
 焰尾;Flametail;焰尾骑士;索娜
 耶拉;Kjera;耶拉冈德;雅儿
 夜莺;Nightingale;丽兹
-野鬃;Wild Mane;艾沃娜
+野鬃;Wild Mane;艾沃娜;艾沃娜·克鲁科夫斯卡
 隐现;Insider;里凯莱;里凯莱·科伦波
 芙蓉;Hibiscus;Hibiscus the Purifier;濯尘芙蓉
 嘉维尔;Gavial;Gavial the Invincible;百炼嘉维尔
@@ -150,7 +150,7 @@ CONFESS-47;拉特兰自律告解车047号
 吽;Hung;希声
 鸿雪;阿芙朵嘉;阿芙朵嘉·尼古拉耶芙娜·伊万诺娃;阿芙朵嘉·锐笔
 灰毫;Ashlock;小灰;格蕾纳蒂
-灰烬;Ash;艾丽萨;艾丽萨·科恩
+灰烬;Ash;科恩;艾丽萨;艾丽萨·科恩
 坚雷;Dur-nar;春雷;玛凯拉
 空爆;Catapult;Zinogre S Catapult;阿莱塔;雷狼龙S空爆
 苦艾;Absinthe;卓娅
@@ -208,7 +208,6 @@ CONFESS-47;拉特兰自律告解车047号
 蒂亚戈;蒂亚戈镇长
 血魔大君;杜卡雷
 温德米尔公爵;杜克温德米尔
-发言人马克维茨;马科维茨;马科维茨先生
 放逐王;“放逐王”;拉布雷德
 费莉亚・拉珀尔塔;费莉亚
 高多汀公爵;肖恩;肖恩·高多汀;高多汀
@@ -231,13 +230,13 @@ CONFESS-47;拉特兰自律告解车047号
 锈铜;奥尔默;奥尔默·英格拉;英格拉
 泽诺;泽诺·舍尔文
 傀影;Phantom;Tragodia;卢西恩;酒神
-Miss.Christine;Miss Christine;Miss. Christine;Ms.Christine;黑猫
+Miss.Christine;Miss Christine;Miss. Christine;Ms. Christine;Ms.Christine;黑猫
 老天师;"老天师";“老天师”
 录武官;Record Keeper;云青萍
 星熊;Hoshiguma;Hoshiguma the Breacher;斩业星熊;金石会的青鬼;鬼姐
 电弧;Raidian;塞拉菲娜
 遥;Haruka;紫野遥;羽生萌萌香;萌萌香
-三船光平;金兵卫
+三船光平;原田金兵卫;金兵卫
 云迹;Contrail;克劳迪娅
 魏彦吾;大少爷;炎武;魏先生;魏公;魏长官
 真言;Mantra
@@ -245,7 +244,7 @@ Miss.Christine;Miss Christine;Miss. Christine;Ms.Christine;黑猫
 冬时;科谢尼娅;科谢尼娅·涅留朵娃;科谢尼娅·马尔科芙娜·涅留朵娃
 哈洛德;Harold;哈洛德·克雷加文;子爵
 天空盒;Skybox;蓝胡子;高登;高登·谭农
-响石;Cairn;费尔南
+响石;Cairn;费尔南;费尔南·伯恩
 缇缇;Titi;梅捷缇克缇;梅捷缇克缇-娜苏图-玛夏耶尔
 摆渡人;Varkáris;赞索斯
 钼铅;Wulfenite;穆丽儿
@@ -259,7 +258,7 @@ Miss.Christine;Miss Christine;Miss. Christine;Ms.Christine;黑猫
 阿纳托利·斯维特拉诺夫·卜捷里宁;小将军;阿纳托利
 阿洛伊泽·戈尔奇科娃;阿洛伊泽;阿洛达
 米拉娜
-谬因;Aphrissa;洛伦茨;缪因
+谬因;Aphrissa;洛伦茨
 妮娜;“妮娜”
 雷狼龙;“雷之主”;雷之主
 一撮毛
@@ -294,7 +293,7 @@ Miss.Christine;Miss Christine;Miss. Christine;Ms.Christine;黑猫
 普罗旺斯;Provence
 蛇屠箱;Cuora
 桃金娘;Myrtle
-因陀罗;Indra;汉娜
+因陀罗;Indra;汉娜;汉娜·“因陀罗”·杰克森
 守林人;Firewatch
 断罪者;Conviction
 火神;Vulcan;火神大姐
@@ -335,7 +334,7 @@ Miss.Christine;Miss Christine;Miss. Christine;Ms.Christine;黑猫
 波登可;Podenco
 孑;Jaye;阿孑
 阿消;Shaw
-梓兰;Orchid;Violet Mizutsune Orchid;焰狐龙梓兰
+梓兰;Orchid;Violet Mizutsune Orchid;梓兰姐;梓兰姐姐;焰狐龙梓兰
 泡普卡;Popukar
 月见夜;Midnight;东夜魔王
 Lancet-2
@@ -429,7 +428,7 @@ PhonoR-0
 乌尔比安;Ul-pianus;Ulpianus
 妮芙;Nymph;妮妮
 菲莱;Philae
-锡人;Tin Man;死魂灵
+锡人;Tin Man
 莫菲丝;Morpheus
 凯瑟琳;Catherine
 瑰盐;Rose Salt;小毛毛;帕斯卡拉
@@ -442,7 +441,7 @@ Mon3tr
 三角初华;Misumi Uika
 祐天寺若麦;Amoris;Yūtenji Nyamu;喵姆亲
 八幡海铃;Yahata Umiri
-蒂比;Tippi;布克
+蒂比;Tippi;布克;蒂比·布克
 蕾缪安;Lemuen;噤声的蕾缪安
 松桐;Matsukiri;森内;森内彻;森内老板
 吉星;Kichisei
@@ -468,7 +467,7 @@ Mechanist;机械师
 絮雨;Whisperain
 水月;Mizuki
 松果;Pinecone;米娜
-骋风;Windscoot
+骋风;Windscoot;阿诚
 阿罗玛;Aroma
 罗宾;Robin
 豆苗;Beanstalk
@@ -495,10 +494,10 @@ Stormeye;风暴眼
 郁金香;Tulip
 Misery
 卡奇·叙光;卡奇
-乔瑟夫·格兰杰;乔瑟夫
+乔瑟夫·格兰杰;乔瑟夫;格兰杰
 玛丽·班纳;玛丽
 菈塔托丝·布朗陶;大夫人;菈塔托丝
-奥马尔·蒙大拿
+奥马尔·蒙大拿;奥马尔
 “疤眼”;疤眼
 克罗绮·砖石;克罗绮
 桑尼·罗马诺;桑尼
@@ -508,11 +507,11 @@ Misery
 克利姆·瓦卢耶夫;克利姆
 黛柯绮·银币;黛柯绮
 苏利文·斯米尔诺夫;苏利文
-格哈德·霍夫曼;格哈德
-洛肯·威廉姆斯;洛肯
-菲利切·高丢
-雷内尔·科瓦尔斯基
-Ace;头儿
+格哈德·霍夫曼;“格哈德”;格哈德
+洛肯·威廉姆斯;“洛肯”;洛肯
+菲利切·高丢;菲利切
+雷内尔·科瓦尔斯基;雷内尔
+Ace
 Alty
 Aya
 D.D.D.;Grace
@@ -530,7 +529,7 @@ Scout
 阿格尼尔;神父
 阿奎拉
 阿丽娜
-阿玛雅
+阿玛雅;先知
 阿蜜
 阿摩斯
 阿涅塞
@@ -541,13 +540,13 @@ Scout
 阿维图斯
 阿祥
 阿雅吉
-阿雅妮;右边的耳机
+阿雅妮
 阿尹
 齐提特-努库尔提
 艾达
 爱德森
 埃克提尔尼尔
-艾伦戴尔
+艾伦戴尔;艾伦
 艾玛
 埃芒加德;“埃芒加德”
 艾丝塔拉
@@ -567,7 +566,7 @@ Scout
 奥卢斯
 奥罗拉
 奥妮拉
-斯特凡诺·托雷格罗萨;修道院主教
+斯特凡诺·托雷格罗萨;修道院主教;斯特凡诺
 巴顿
 巴列罗;多洛雷斯;多洛雷斯·巴列罗
 巴尼特
@@ -604,7 +603,7 @@ Scout
 尤利娅·许勒尔;尤利娅
 马修·托马斯;马修
 艾琳·亨特;艾琳
-大扳手
+大扳手;“大扳手”
 大鲍勃;鲍勃
 大帝
 大祭司;大嘴巴
@@ -639,8 +638,8 @@ Scout
 福尔图娜
 弗莱蒙特;“弗莱蒙特”;倔老头子
 芙蕾达
-盖乌斯
-甘比诺
+盖乌斯;“盖乌斯”
+甘比诺;甘比诺·里奇
 甘特夫人
 高文
 戈尔丁
@@ -763,7 +762,7 @@ Scout
 马丁
 马尔科
 玛吉奶奶;玛吉
-马克维茨
+马克维茨;发言人马克维茨
 玛丽昂
 玛利图斯;“海嗣”
 马里亚姆;玛丽老师
@@ -781,7 +780,7 @@ Scout
 孟铁衣
 米奥
 米拉
-米兰妮
+米兰妮;米兰妮·卢瑟福德
 米莎;米莎姐姐
 米沃什
 米歇尔
@@ -840,7 +839,7 @@ Scout
 尚冢;挑山人
 赦罪师首领
 圣徒卡门;卡门;卡门·伊·伊比利亚
-斯蒂芬
+斯蒂芬;斯蒂芬·奎
 斯凯;安德鲁
 斯科特议员
 斯韦特兰纳;斯韦特兰纳·乌里扬诺娃·卜捷里娜
@@ -857,7 +856,7 @@ Scout
 太尉
 瑭雅;瑭雅·艾利卢耶娃
 特雷西斯;摄政王
-特里波列夫公爵
+特里波列夫公爵;达尼拉;达尼拉·特里波列夫
 提奥
 天田乾
 铁斋
@@ -884,14 +883,14 @@ Scout
 沃尔夫
 沃里克伯爵
 沃伦佐娃伯爵夫人
-伍德洛;伍迪
+伍德洛;伍德洛·比安奇;伍迪
 乌尔苏拉
 乌露露
 无名少年
 希尔达
 西尔弗
 西尔卡
-西尔莎
+西尔莎;西尔莎·凯利
 西尔维娅
 希勒少尉
 西蒙

@@ -1,0 +1,5396 @@
+{
+ "char_v3/char_002_amiya": {
+  "乌萨斯的孩子们": "act10d5",
+  "二次呼吸": "main_3",
+  "你与时间同长": "story_cetsyr_set_1",
+  "你愿意吗": "story_huang_set_1",
+  "分身有术": "story_closur_set_1",
+  "午间逸话": "act7d5",
+  "去咧嘴谷": "act16mini",
+  "反常光谱": "main_16",
+  "同行人": "story_ascln_set_1",
+  "命途": "story_helage_set_1",
+  "天空与流云": "story_cello_set_1",
+  "如我所见": "act8mini",
+  "孤星": "act25side",
+  "局部坏死": "main_6",
+  "巴别塔": "act33side",
+  "异卵同生": "main_2",
+  "忍者之道": "story_yuki_set_1",
+  "怒号光明": "main_8",
+  "急性衰竭": "main_4",
+  "恶兆湍流": "main_13",
+  "惊霆无声": "main_12",
+  "慈悲灯塔": "main_14",
+  "我们明日见": "act18mini",
+  "时间啊，向前！": "act55side",
+  "明日之前": "story_folnic_set_1",
+  "月行水上": "act54side",
+  "欲摘其冠": "story_crosly_set_1",
+  "此地之外": "act15d5",
+  "沉痛转机": "story_savage_set_1",
+  "河水流向眼睛": "story_phonor_set_1",
+  "泰拉饭": "act36side",
+  "洪炉示岁": "act6d5",
+  "淬火尘霾": "main_11",
+  "火蓝之心": "act3d0",
+  "相变临界": "main_17",
+  "破碎日冕": "main_10",
+  "离解复合": "main_15",
+  "红松林": "act9mini",
+  "自有一“派”": "story_savage_set_2",
+  "苦难摇篮": "main_7",
+  "走吧，走吧": "story_glassb_set_1",
+  "跃动的微光": "story_nymph_set_1",
+  "长夜临光": "act13side",
+  "长路至此": "story_kalts_set_1",
+  "难得认真": "story_bldsk_set_2",
+  "难猜的人": "story_svrash_set_1",
+  "靶向药物": "main_5",
+  "风暴瞭望": "main_9",
+  "黑暗时代·上": "main_0",
+  "黑暗时代·下": "main_1"
+ },
+ "char_v3/char_003_kalts": {
+  "众生行记": "act42side",
+  "你愿意吗": "story_huang_set_1",
+  "保护者的本性": "story_billro_set_1",
+  "午间逸话": "act7d5",
+  "反常光谱": "main_16",
+  "同行人": "story_ascln_set_1",
+  "坚固的冰": "story_svrash_set_2",
+  "失水症": "story_glady_set_1",
+  "如我所见": "act8mini",
+  "孤岛风云": "act15d0",
+  "孤星": "act25side",
+  "学医之路": "story_ccheal_set_1",
+  "密林悍将归来": "act12d0",
+  "局部坏死": "main_6",
+  "巴别塔": "act33side",
+  "异卵同生": "main_2",
+  "忍者之道": "story_yuki_set_1",
+  "怒号光明": "main_8",
+  "急性衰竭": "main_4",
+  "恶兆湍流": "main_13",
+  "惊霆无声": "main_12",
+  "愚人号": "act17side",
+  "慈悲灯塔": "main_14",
+  "我们明日见": "act18mini",
+  "我，即是“我”": "story_ghost_set_2",
+  "战地秘闻": "act4d0",
+  "改建计划": "story_flower_set_1",
+  "无处不在": "story_mantra_set_1",
+  "时间啊，向前！": "act55side",
+  "明日之前": "story_folnic_set_1",
+  "欲摘其冠": "story_crosly_set_1",
+  "沉痛转机": "story_savage_set_1",
+  "没写收件人的包裹": "story_aglina_set_1",
+  "泰拉饭": "act36side",
+  "淬火尘霾": "main_11",
+  "火山": "story_amgoat_set_2",
+  "火蓝之心": "act3d0",
+  "灯火微明": "story_irene_set_1",
+  "玩乐之间": "story_popka_set_1",
+  "生于黑夜": "act9d0",
+  "生路": "act34side",
+  "甲板另一侧": "story_noirc_set_1",
+  "直到大地变成一颗酸橙": "act53side",
+  "相变临界": "main_17",
+  "破碎日冕": "main_10",
+  "离解复合": "main_15",
+  "第五类接触": "story_mizuki_set_1",
+  "缄默": "story_mantic_set_1",
+  "自我": "story_ghost2_set_1",
+  "苦难摇篮": "main_7",
+  "覆潮之下": "act18d3",
+  "识字本": "story_frostl_set_1",
+  "跃动的微光": "story_nymph_set_1",
+  "踏寻往昔之风": "act13d0",
+  "遗尘漫步": "act18d0",
+  "长路至此": "story_kalts_set_1",
+  "难得认真": "story_bldsk_set_2",
+  "靶向药物": "main_5",
+  "风暴瞭望": "main_9",
+  "骑兵与猎人": "1stact",
+  "鲜花香水": "story_rope_set_1"
+ },
+ "char_v3/char_009_12fce": {
+  "一些选择": "story_12fce_set_1",
+  "怒号光明": "main_8"
+ },
+ "char_v3/char_010_chen": {
+  "一鼓作气": "story_chen_set_1",
+  "二次呼吸": "main_3",
+  "多索雷斯假日": "act12side",
+  "局部坏死": "main_6",
+  "异卵同生": "main_2",
+  "归属": "story_chen2_set_1",
+  "忍者之道": "story_yuki_set_1",
+  "怒号光明": "main_8",
+  "急性衰竭": "main_4",
+  "恶兆湍流": "main_13",
+  "慈悲灯塔": "main_14",
+  "我们明日见": "act18mini",
+  "时间啊，向前！": "act55side",
+  "此地之外": "act15d5",
+  "洪炉示岁": "act6d5",
+  "淬火尘霾": "main_11",
+  "照我以火": "act22side",
+  "登临意": "act23side",
+  "相见欢": "act40side",
+  "破碎日冕": "main_10",
+  "终局": "story_wang_set_1",
+  "苦难摇篮": "main_7",
+  "辞岁行": "act49side",
+  "道路": "story_chen2_set_2",
+  "靶向药物": "main_5",
+  "风暴瞭望": "main_9"
+ },
+ "char_v3/char_017_huang": {
+  "你愿意吗": "story_huang_set_1",
+  "分身有术": "story_closur_set_1",
+  "午间逸话": "act7d5",
+  "同舟": "story_weedy_set_1",
+  "回家": "story_xingzh_set_1",
+  "如我所见": "act8mini",
+  "孤星": "act25side",
+  "密林悍将归来": "act12d0",
+  "局部坏死": "main_6",
+  "怒号光明": "main_8",
+  "慈悲灯塔": "main_14",
+  "殊途": "story_swllow_set_1",
+  "河水流向眼睛": "story_phonor_set_1",
+  "火蓝之心": "act3d0",
+  "相变临界": "main_17",
+  "相见欢": "act40side",
+  "离解复合": "main_15",
+  "苦难摇篮": "main_7",
+  "装甲与重弩": "story_toddi_set_1",
+  "靶向药物": "main_5",
+  "风暴瞭望": "main_9"
+ },
+ "char_v3/char_101_sora": {
+  "偶像宣传": "story_archet_set_1",
+  "充实的假期": "story_bison_set_1",
+  "午间逸话": "act7d5",
+  "叙拉古人": "act21side",
+  "向舞台前进": "story_sora_set_2",
+  "喧闹法则": "act5d0",
+  "好久不见": "act13mini",
+  "改变中的不变": "story_angel_set_2",
+  "无忧梦呓": "act45side",
+  "来信": "story_angel_set_1",
+  "此地之外": "act15d5",
+  "火蓝之心": "act3d0",
+  "生意场": "story_moeshd_set_1",
+  "距离": "story_sora_set_1"
+ },
+ "char_v3/char_102_texas": {
+  "为你撑伞": "story_judge_set_1",
+  "二次呼吸": "main_3",
+  "使命必达": "story_texas_set_1",
+  "充实的假期": "story_bison_set_1",
+  "叙拉古人": "act21side",
+  "向舞台前进": "story_sora_set_2",
+  "喧闹法则": "act5d0",
+  "好久不见": "act13mini",
+  "异卵同生": "main_2",
+  "急性衰竭": "main_4",
+  "揭幕者们": "act38side",
+  "改变中的不变": "story_angel_set_2",
+  "来信": "story_angel_set_1",
+  "此地之外": "act15d5",
+  "火蓝之心": "act3d0",
+  "距离": "story_sora_set_1"
+ },
+ "char_v3/char_103_angel": {
+  "二次呼吸": "main_3",
+  "众生行记": "act42side",
+  "使命必达": "story_texas_set_1",
+  "偶像宣传": "story_archet_set_1",
+  "充实的假期": "story_bison_set_1",
+  "叙拉古人": "act21side",
+  "喧闹法则": "act5d0",
+  "异卵同生": "main_2",
+  "急性衰竭": "main_4",
+  "改变中的不变": "story_angel_set_2",
+  "旅途的注脚": "story_mostma_set_2",
+  "来信": "story_angel_set_1",
+  "火蓝之心": "act3d0",
+  "生意场": "story_moeshd_set_1",
+  "距离": "story_sora_set_1",
+  "高楼之上": "story_mostma_set_1"
+ },
+ "char_v3/char_106_franka": {
+  "不义之财": "act28side",
+  "二次呼吸": "main_3",
+  "尚待": "story_liskam_set_2",
+  "异卵同生": "main_2",
+  "往日的象征": "story_franka_set_1",
+  "急性衰竭": "main_4",
+  "战地秘闻": "act4d0",
+  "源石尘行动": "act17d0",
+  "源石虫与啤酒花": "story_wyvern_set_1",
+  "苹果派对准备中！": "story_liskam_set_1",
+  "远航": "story_almond_set_1",
+  "驻足": "story_franka_set_2"
+ },
+ "char_v3/char_107_liskam": {
+  "不义之财": "act28side",
+  "二次呼吸": "main_3",
+  "尚待": "story_liskam_set_2",
+  "异卵同生": "main_2",
+  "往日的象征": "story_franka_set_1",
+  "急性衰竭": "main_4",
+  "战地秘闻": "act4d0",
+  "源石尘行动": "act17d0",
+  "缓步前行": "story_jesica_set_1",
+  "苹果派对准备中！": "story_liskam_set_1",
+  "风暴瞭望": "main_9",
+  "驻足": "story_franka_set_2"
+ },
+ "char_v3/char_108_silent": {
+  "何处是我朋友的家": "story_doroth_set_1",
+  "午间逸话": "act7d5",
+  "孤岛风云": "act15d0",
+  "孤星": "act25side",
+  "深暗之梦": "story_plosis_set_1",
+  "绿野幻梦": "act19side",
+  "职场新人": "story_silent_set_1",
+  "许以秘密": "story_kafka_set_1",
+  "走吧，走吧": "story_glassb_set_1",
+  "赴罪": "story_f12yin_set_2",
+  "雪山降临1101": "act46side"
+ },
+ "char_v3/char_109_fmout": {
+  "乌萨斯的孩子们": "act10d5",
+  "占卜": "story_fmout_set_1",
+  "归乡": "story_totter_set_2",
+  "特大号烤饼": "story_cerber_set_1",
+  "眠于树影之中": "act15mini"
+ },
+ "char_v3/char_110_deepcl": {
+  "幽蓝怀想": "story_deepcl_set_1",
+  "蓝调": "story_deepcl_set_2"
+ },
+ "char_v3/char_112_siege": {
+  "分身有术": "story_closur_set_1",
+  "巨轮之下": "story_morgan_set_1",
+  "干员间切磋指南": "story_tiger_set_1",
+  "幻日": "story_siege_set_1",
+  "怒号光明": "main_8",
+  "恶兆湍流": "main_13",
+  "惊霆无声": "main_12",
+  "慈悲灯塔": "main_14",
+  "我们明日见": "act18mini",
+  "时间啊，向前！": "act55side",
+  "星星不愿入睡": "act56side",
+  "淬火尘霾": "main_11",
+  "破碎日冕": "main_10",
+  "离解复合": "main_15",
+  "脚步不停": "story_dagda_set_1",
+  "追迹日落以西": "act37side",
+  "风暴瞭望": "main_9"
+ },
+ "char_v3/char_113_cqbw": {
+  "二次呼吸": "main_3",
+  "如我所见": "act8mini",
+  "巴别塔": "act33side",
+  "异卵同生": "main_2",
+  "怒号光明": "main_8",
+  "急性衰竭": "main_4",
+  "恶兆湍流": "main_13",
+  "惊霆无声": "main_12",
+  "慈悲灯塔": "main_14",
+  "我们明日见": "act18mini",
+  "战地秘闻": "act4d0",
+  "熔炉“还魂”记": "act17mini",
+  "生于黑夜": "act9d0",
+  "破碎日冕": "main_10",
+  "苦难摇篮": "main_7",
+  "追迹日落以西": "act37side",
+  "黑暗时代·下": "main_1"
+ },
+ "char_v3/char_115_headbr": {
+  "乌萨斯的孩子们": "act10d5",
+  "人们，我们": "act51side",
+  "再见以前": "story_glassb_set_2",
+  "号外！号外！": "story_turdus_set_1",
+  "在冬夜里燃烧": "story_headbr_set_2",
+  "大侦探探案集·卷一": "story_mm_set_1",
+  "强中自有强中手": "story_headbr_set_1",
+  "循环": "story_headb2_set_1",
+  "忍者之道": "story_yuki_set_1",
+  "成长": "story_sunbr_set_2",
+  "捉迷藏": "story_leto_set_1",
+  "时间啊，向前！": "act55side",
+  "昨天的明天": "story_poca_set_1",
+  "相变临界": "main_17",
+  "离解复合": "main_15",
+  "缺失的陪伴": "story_sunbr_set_1",
+  "走吧，走吧": "story_glassb_set_1"
+ },
+ "char_v3/char_117_myrrh": {
+  "护身符": "story_myrrh_set_1",
+  "此地之外": "act15d5"
+ },
+ "char_v3/char_118_yuki": {
+  "多索雷斯假日": "act12side",
+  "忍者之道": "story_yuki_set_1",
+  "此地之外": "act15d5"
+ },
+ "char_v3/char_120_hibisc": {
+  "二次冲锋": "story_fang_set_1",
+  "出行计划": "story_forcer_set_1",
+  "午间逸话": "act7d5",
+  "夕阳与朝日": "story_pianst_set_1",
+  "姐妹": "story_lava_set_1",
+  "孤灯": "story_ebnhlz_set_1",
+  "安身之处": "story_clour_set_1",
+  "小队的盾牌": "story_beagle_set_1",
+  "尘影余音": "act18side",
+  "崔林特尔梅之金": "act29side",
+  "我们都一样": "story_lava2_set_1",
+  "护身符": "story_myrrh_set_1",
+  "无名之花": "story_hbisc2_set_1",
+  "看护": "story_lava_set_2",
+  "离解复合": "main_15",
+  "良方": "story_hibisc_set_1",
+  "识字本": "story_frostl_set_1",
+  "走吧，走吧": "story_glassb_set_1",
+  "长夜临光": "act13side",
+  "额外训练": "story_durnar_set_1"
+ },
+ "char_v3/char_121_lava": {
+  "出行计划": "story_forcer_set_1",
+  "千年一叹": "story_nian_set_1",
+  "午间逸话": "act7d5",
+  "姐妹": "story_lava_set_1",
+  "小队的盾牌": "story_beagle_set_1",
+  "尘影余音": "act18side",
+  "怀黍离": "act31side",
+  "我们都一样": "story_lava2_set_1",
+  "洪炉示岁": "act6d5",
+  "画中人": "act16d5",
+  "看护": "story_lava_set_2",
+  "离解复合": "main_15",
+  "走吧，走吧": "story_glassb_set_1",
+  "额外训练": "story_durnar_set_1"
+ },
+ "char_v3/char_122_beagle": {
+  "丛林症结": "act21mini",
+  "二次冲锋": "story_fang_set_1",
+  "午间逸话": "act7d5",
+  "如我所见": "act8mini",
+  "小队的盾牌": "story_beagle_set_1",
+  "慈悲灯塔": "main_14",
+  "画中人": "act16d5",
+  "苹果": "story_kroos_set_1",
+  "蒙眬": "story_kroos2_set_1",
+  "识字本": "story_frostl_set_1",
+  "额外训练": "story_durnar_set_1"
+ },
+ "char_v3/char_123_fang": {
+  "二次冲锋": "story_fang_set_1",
+  "午间逸话": "act7d5",
+  "如我所见": "act8mini",
+  "姐妹": "story_lava_set_1",
+  "小队的盾牌": "story_beagle_set_1",
+  "慈悲灯塔": "main_14",
+  "我们明日见": "act18mini",
+  "离解复合": "main_15",
+  "苹果": "story_kroos_set_1",
+  "蒙眬": "story_kroos2_set_1",
+  "识字本": "story_frostl_set_1",
+  "额外训练": "story_durnar_set_1"
+ },
+ "char_v3/char_124_kroos": {
+  "丛林症结": "act21mini",
+  "二次冲锋": "story_fang_set_1",
+  "午间逸话": "act7d5",
+  "如我所见": "act8mini",
+  "姐妹": "story_lava_set_1",
+  "将进酒": "act15side",
+  "小队的盾牌": "story_beagle_set_1",
+  "慈悲灯塔": "main_14",
+  "暗境求生": "story_lionhd_set_1",
+  "画中人": "act16d5",
+  "芦苇之心": "story_sddrag_set_1",
+  "苹果": "story_kroos_set_1",
+  "蒙眬": "story_kroos2_set_1",
+  "识字本": "story_frostl_set_1",
+  "走出那条长长的走廊": "story_bibeak_set_2",
+  "额外训练": "story_durnar_set_1"
+ },
+ "char_v3/char_126_shotst": {
+  "两难": "story_shotst_set_2",
+  "滚烫旧忆": "story_shotst_set_1"
+ },
+ "char_v3/char_127_estell": {
+  "她的一小步": "story_estell_set_1"
+ },
+ "char_v3/char_128_plosis": {
+  "午间逸话": "act7d5",
+  "深暗之梦": "story_plosis_set_1",
+  "绿野幻梦": "act19side",
+  "职场新人": "story_silent_set_1",
+  "走吧，走吧": "story_glassb_set_1"
+ },
+ "char_v3/char_129_bluep": {
+  "崭新生活": "story_tomimi_set_1",
+  "灯火序曲": "act7mini",
+  "硬核饮品": "story_indigo_set_1",
+  "花期": "story_podego_set_1",
+  "触不可及": "story_bluep_set_1"
+ },
+ "char_v3/char_130_doberm": {
+  "丛林症结": "act21mini",
+  "乌萨斯的孩子们": "act10d5",
+  "二次冲锋": "story_fang_set_1",
+  "勤勉之人": "story_sidero_set_1",
+  "午间逸话": "act7d5",
+  "团队坚盾": "story_blitz_set_1",
+  "在玻利瓦尔以外": "story_doberm_set_1",
+  "坚固的冰": "story_svrash_set_2",
+  "失去的时光": "story_melnte_set_1",
+  "她的一小步": "story_estell_set_1",
+  "姐妹": "story_lava_set_1",
+  "小队的盾牌": "story_beagle_set_1",
+  "干员间切磋指南": "story_tiger_set_1",
+  "异卵同生": "main_2",
+  "忍者之道": "story_yuki_set_1",
+  "怒号光明": "main_8",
+  "战地秘闻": "act4d0",
+  "捉迷藏": "story_leto_set_1",
+  "源石虫与啤酒花": "story_wyvern_set_1",
+  "直到大地变成一颗酸橙": "act53side",
+  "缄默": "story_mantic_set_1",
+  "苦难摇篮": "main_7",
+  "锻造": "story_hpsts_set_1",
+  "额外训练": "story_durnar_set_1",
+  "风雪过境": "act14side",
+  "黑暗时代·上": "main_0",
+  "黑暗时代·下": "main_1"
+ },
+ "char_v3/char_131_flameb": {
+  "出行计划": "story_forcer_set_1",
+  "夜游船": "story_lolxh_set_1",
+  "战地秘闻": "act4d0",
+  "正义号竭诚为您服务！": "story_jnight_set_1"
+ },
+ "char_v3/char_133_mm": {
+  "乌萨斯的孩子们": "act10d5",
+  "在冬夜里燃烧": "story_headbr_set_2",
+  "大侦探探案集·卷一": "story_mm_set_1",
+  "夺包奇遇": "story_snakek_set_1"
+ },
+ "char_v3/char_134_ifrit": {
+  "午间逸话": "act7d5",
+  "孤星": "act25side",
+  "小心火烛": "story_sqrrel_set_1",
+  "小队长": "story_ifrit_set_1",
+  "战地秘闻": "act4d0",
+  "易燃品": "story_sqrrel_set_2",
+  "深暗之梦": "story_plosis_set_1",
+  "火蓝之心": "act3d0",
+  "走吧，走吧": "story_glassb_set_1"
+ },
+ "char_v3/char_135_halo": {
+  "启明": "story_astesi_set_1",
+  "复耀": "story_astesi_set_2",
+  "实验进行中": "story_halo_set_1",
+  "绿野幻梦": "act19side",
+  "蚀清的工牌": "story_serum_set_1",
+  "谢拉格假期": "story_halo2_set_1",
+  "雪山降临1101": "act46side"
+ },
+ "char_v3/char_136_hsguma": {
+  "一鼓作气": "story_chen_set_1",
+  "二次呼吸": "main_3",
+  "他乡故旧": "story_ethan_set_1",
+  "关键人物": "story_strong_set_2",
+  "墟": "act44side",
+  "多索雷斯假日": "act12side",
+  "将错就错": "story_strong_set_1",
+  "就任前夕": "story_swire_set_1",
+  "怒号光明": "main_8",
+  "急性衰竭": "main_4",
+  "抉择过后": "story_hsguma_set_1",
+  "新潮旧浪": "story_lin_set_1",
+  "此地之外": "act15d5",
+  "泰拉饭": "act36side",
+  "洪炉示岁": "act6d5",
+  "苦难摇篮": "main_7",
+  "辞岁行": "act49side",
+  "道路": "story_chen2_set_2",
+  "难行长路": "story_bpipe_set_1",
+  "靶向药物": "main_5"
+ },
+ "char_v3/char_137_brownb": {
+  "乌萨斯的孩子们": "act10d5",
+  "终场铃声": "story_brownb_set_1",
+  "赴罪": "story_f12yin_set_2"
+ },
+ "char_v3/char_140_whitew": {
+  "叙拉古人": "act21side",
+  "喧闹法则": "act5d0",
+  "揭幕者们": "act38side",
+  "未尽篇章": "act11mini",
+  "气味游戏": "story_whitw2_set_1"
+ },
+ "char_v3/char_141_nights": {
+  "“猫猫”": "story_nights_set_1",
+  "夜游船": "story_lolxh_set_1",
+  "女巫夜话": "story_nights_set_2",
+  "小点心": "story_frncat_set_1",
+  "生命的萌芽": "story_quercu_set_2",
+  "阴云火花": "act10mini"
+ },
+ "char_v3/char_143_ghost": {
+  "圣诞快乐！": "story_ghost_set_1",
+  "愚人号": "act17side",
+  "我，即是“我”": "story_ghost_set_2",
+  "昨日海": "act52side",
+  "生路": "act34side",
+  "自我": "story_ghost2_set_1",
+  "覆潮之下": "act18d3",
+  "骑兵与猎人": "1stact"
+ },
+ "char_v3/char_144_red": {
+  "叙拉古人": "act21side",
+  "多索雷斯假日": "act12side",
+  "局部坏死": "main_6",
+  "战地秘闻": "act4d0",
+  "揭幕者们": "act38side",
+  "气味游戏": "story_whitw2_set_1",
+  "离解复合": "main_15"
+ },
+ "char_v3/char_145_prove": {
+  "同事们": "story_prove_set_1",
+  "崎路前行": "story_prove_set_2",
+  "火蓝之心": "act3d0",
+  "远方遗物": "story_skgoat_set_2",
+  "额外的工作": "story_skgoat_set_1"
+ },
+ "char_v3/char_147_shining": {
+  "恶兆湍流": "main_13",
+  "惊霆无声": "main_12",
+  "慈悲灯塔": "main_14",
+  "我们明日见": "act18mini",
+  "淬火尘霾": "main_11",
+  "玛莉娅·临光": "act13d5",
+  "破碎日冕": "main_10",
+  "红松林": "act9mini",
+  "蓝色羽毛与歌": "story_cgbird_set_1",
+  "长夜临光": "act13side",
+  "雨夜": "story_shining_set_1"
+ },
+ "char_v3/char_148_nearl": {
+  "乌萨斯的孩子们": "act10d5",
+  "命途": "story_helage_set_1",
+  "在冬夜里燃烧": "story_headbr_set_2",
+  "心甘情愿": "story_blemsh_set_1",
+  "怒号光明": "main_8",
+  "慈悲灯塔": "main_14",
+  "我们明日见": "act18mini",
+  "日暮寻路": "act12mini",
+  "泡沫": "story_platnm_set_1",
+  "玛莉娅·临光": "act13d5",
+  "红松林": "act9mini",
+  "苦难摇篮": "main_7",
+  "蓝色羽毛与歌": "story_cgbird_set_1",
+  "长夜临光": "act13side",
+  "骑兵与猎人": "1stact",
+  "黑暗时代·上": "main_0",
+  "黑暗时代·下": "main_1"
+ },
+ "char_v3/char_149_scave": {
+  "硬币的意志": "story_scave_set_1"
+ },
+ "char_v3/char_1502_crosly": {
+  "人们，我们": "act51side",
+  "反常光谱": "main_16",
+  "叙拉古人": "act21side",
+  "局部坏死": "main_6",
+  "异卵同生": "main_2",
+  "怒号光明": "main_8",
+  "揭幕者们": "act38side",
+  "时间啊，向前！": "act55side",
+  "欲摘其冠": "story_crosly_set_1",
+  "相变临界": "main_17",
+  "覆录": "story_wintim_set_1",
+  "黑暗时代·上": "main_0",
+  "黑暗时代·下": "main_1"
+ },
+ "char_v3/char_150_snakek": {
+  "夺包奇遇": "story_snakek_set_1",
+  "姐妹": "story_lava_set_1"
+ },
+ "char_v3/char_151_myrtle": {
+  "任务报告填写指南": "story_myrtle_set_1",
+  "苹果派对准备中！": "story_liskam_set_1"
+ },
+ "char_v3/char_154_morgan": {
+  "巨轮之下": "story_morgan_set_1",
+  "干员间切磋指南": "story_tiger_set_1",
+  "幻日": "story_siege_set_1",
+  "恶兆湍流": "main_13",
+  "惊霆无声": "main_12",
+  "慈悲灯塔": "main_14",
+  "我们明日见": "act18mini",
+  "淬火尘霾": "main_11",
+  "破碎日冕": "main_10",
+  "脚步不停": "story_dagda_set_1",
+  "追迹日落以西": "act37side"
+ },
+ "char_v3/char_155_tiger": {
+  "巨轮之下": "story_morgan_set_1",
+  "干员间切磋指南": "story_tiger_set_1",
+  "幻日": "story_siege_set_1",
+  "恶兆湍流": "main_13",
+  "惊霆无声": "main_12",
+  "慈悲灯塔": "main_14",
+  "我们明日见": "act18mini",
+  "淬火尘霾": "main_11",
+  "破碎日冕": "main_10",
+  "脚步不停": "story_dagda_set_1",
+  "追迹日落以西": "act37side"
+ },
+ "char_v3/char_157_dagda": {
+  "幻日": "story_siege_set_1",
+  "恶兆湍流": "main_13",
+  "惊霆无声": "main_12",
+  "慈悲灯塔": "main_14",
+  "我们明日见": "act18mini",
+  "淬火尘霾": "main_11",
+  "破碎日冕": "main_10",
+  "脚步不停": "story_dagda_set_1",
+  "追迹日落以西": "act37side"
+ },
+ "char_v3/char_158_milu": {
+  "在路上": "story_milu_set_1",
+  "炙热冲击！": "story_therex_set_1",
+  "红松林": "act9mini",
+  "苦难摇篮": "main_7",
+  "远大理想": "story_falco_set_1"
+ },
+ "char_v3/char_163_hpsts": {
+  "午间逸话": "act7d5",
+  "愤怒的布洛卡": "story_broca_set_2",
+  "授刀": "story_nblade_set_1",
+  "特大号烤饼": "story_cerber_set_1",
+  "走吧，走吧": "story_glassb_set_1",
+  "锻造": "story_hpsts_set_1"
+ },
+ "char_v3/char_164_nightm": {
+  "改建计划": "story_flower_set_1",
+  "树犹如此": "story_flower_set_2",
+  "鲜花香水": "story_rope_set_1"
+ },
+ "char_v3/char_166_skfire": {
+  "小心火烛": "story_sqrrel_set_1",
+  "易燃品": "story_sqrrel_set_2",
+  "昔日重现": "story_mint_set_1",
+  "泰拉饭": "act36side",
+  "火蓝之心": "act3d0",
+  "老同学": "story_skfire_set_1",
+  "阴云火花": "act10mini"
+ },
+ "char_v3/char_171_bldsk": {
+  "分身有术": "story_closur_set_1",
+  "午间逸话": "act7d5",
+  "反常光谱": "main_16",
+  "同事们": "story_prove_set_1",
+  "圣诞快乐！": "story_ghost_set_1",
+  "姐妹": "story_lava_set_1",
+  "学医之路": "story_ccheal_set_1",
+  "怪物": "story_bldsk_set_1",
+  "明日之前": "story_folnic_set_1",
+  "未完成": "story_orchid_set_1",
+  "直到大地变成一颗酸橙": "act53side",
+  "相变临界": "main_17",
+  "破碎日冕": "main_10",
+  "离解复合": "main_15",
+  "缄默": "story_mantic_set_1",
+  "苦难摇篮": "main_7",
+  "长路至此": "story_kalts_set_1",
+  "难得认真": "story_bldsk_set_2"
+ },
+ "char_v3/char_172_svrash": {
+  "一天": "story_yak_set_1",
+  "健步如飞": "story_blackd_set_2",
+  "午间逸话": "act7d5",
+  "坚固的冰": "story_svrash_set_2",
+  "希瓦艾什的影子": "story_blackd_set_1",
+  "泰拉饭": "act36side",
+  "老兵的义肢": "story_harold_set_1",
+  "银心湖列车": "act30side",
+  "难猜的人": "story_svrash_set_1",
+  "雪山降临1101": "act46side",
+  "风雪过境": "act14side"
+ },
+ "char_v3/char_173_slchan": {
+  "一天": "story_yak_set_1",
+  "崖上之心": "story_slchan_set_1",
+  "新的高峰": "story_slchan_set_2",
+  "月行水上": "act54side",
+  "灯火序曲": "act7mini",
+  "雪山降临1101": "act46side",
+  "风雪过境": "act14side"
+ },
+ "char_v3/char_174_slbell": {
+  "祂所关心的": "story_kjera_set_1",
+  "银心湖列车": "act30side",
+  "雪山外": "story_slbell_set_1",
+  "雪山降临1101": "act46side",
+  "风雪过境": "act14side"
+ },
+ "char_v3/char_179_cgbird": {
+  "恶兆湍流": "main_13",
+  "慈悲灯塔": "main_14",
+  "我们明日见": "act18mini",
+  "玛莉娅·临光": "act13d5",
+  "破碎日冕": "main_10",
+  "红松林": "act9mini",
+  "蓝色羽毛与歌": "story_cgbird_set_1",
+  "长夜临光": "act13side",
+  "雨夜": "story_shining_set_1"
+ },
+ "char_v3/char_180_amgoat": {
+  "多索雷斯假日": "act12side",
+  "夜色中的第一步": "story_agoat2_set_1",
+  "如我所见": "act8mini",
+  "学者之心": "story_amgoat_set_1",
+  "无忧梦呓": "act45side",
+  "火山": "story_amgoat_set_2",
+  "火山旅梦": "act27side",
+  "火蓝之心": "act3d0",
+  "额外的工作": "story_skgoat_set_1"
+ },
+ "char_v3/char_181_flower": {
+  "乌萨斯的孩子们": "act10d5",
+  "她的一小步": "story_estell_set_1",
+  "安身之处": "story_clour_set_1",
+  "改建计划": "story_flower_set_1",
+  "未完成": "story_orchid_set_1",
+  "树犹如此": "story_flower_set_2",
+  "花期": "story_podego_set_1",
+  "识字本": "story_frostl_set_1",
+  "雅赛努斯复仇记": "act48side",
+  "鲜花香水": "story_rope_set_1"
+ },
+ "char_v3/char_183_skgoat": {
+  "她的一小步": "story_estell_set_1",
+  "如我所见": "act8mini",
+  "远方遗物": "story_skgoat_set_2",
+  "额外的工作": "story_skgoat_set_1"
+ },
+ "char_v3/char_185_frncat": {
+  "“猫猫”": "story_nights_set_1",
+  "乌萨斯的孩子们": "act10d5",
+  "在冬夜里燃烧": "story_headbr_set_2",
+  "小点心": "story_frncat_set_1",
+  "踏寻往昔之风": "act13d0"
+ },
+ "char_v3/char_187_ccheal": {
+  "以酒精之名！": "story_gvial2_set_1",
+  "午间逸话": "act7d5",
+  "合格的战士": "story_flint_set_1",
+  "她的一小步": "story_estell_set_1",
+  "学医之路": "story_ccheal_set_1",
+  "密林悍将归来": "act12d0",
+  "密林狂想": "story_zumama_set_1",
+  "崭新生活": "story_tomimi_set_1",
+  "护身符": "story_myrrh_set_1",
+  "理想城：长夏狂欢季": "act20side",
+  "直到大地变成一颗酸橙": "act53side",
+  "装甲与重弩": "story_toddi_set_1",
+  "远大理想": "story_falco_set_1",
+  "长夏未尽": "story_malist_set_1"
+ },
+ "char_v3/char_188_helage": {
+  "命途": "story_helage_set_1",
+  "战地秘闻": "act4d0",
+  "时间啊，向前！": "act55side",
+  "泰拉饭": "act36side",
+  "火蓝之心": "act3d0",
+  "相变临界": "main_17"
+ },
+ "char_v3/char_190_clour": {
+  "安身之处": "story_clour_set_1",
+  "战地秘闻": "act4d0"
+ },
+ "char_v3/char_192_falco": {
+  "月行水上": "act54side",
+  "远大理想": "story_falco_set_1"
+ },
+ "char_v3/char_193_frostl": {
+  "二次冲锋": "story_fang_set_1",
+  "安身之处": "story_clour_set_1",
+  "局部坏死": "main_6",
+  "急性衰竭": "main_4",
+  "战地秘闻": "act4d0",
+  "识字本": "story_frostl_set_1"
+ },
+ "char_v3/char_194_leto": {
+  "乌萨斯的孩子们": "act10d5",
+  "人们，我们": "act51side",
+  "再见以前": "story_glassb_set_2",
+  "号外！号外！": "story_turdus_set_1",
+  "在冬夜里燃烧": "story_headbr_set_2",
+  "强中自有强中手": "story_headbr_set_1",
+  "成长": "story_sunbr_set_2",
+  "捉迷藏": "story_leto_set_1",
+  "时间啊，向前！": "act55side",
+  "昨天的明天": "story_poca_set_1",
+  "离解复合": "main_15",
+  "缺失的陪伴": "story_sunbr_set_1",
+  "走吧，走吧": "story_glassb_set_1",
+  "银心湖列车": "act30side"
+ },
+ "char_v3/char_195_glassb": {
+  "乌萨斯的孩子们": "act10d5",
+  "人们，我们": "act51side",
+  "再见以前": "story_glassb_set_2",
+  "在冬夜里燃烧": "story_headbr_set_2",
+  "夕阳与朝日": "story_pianst_set_1",
+  "大侦探探案集·卷一": "story_mm_set_1",
+  "成长": "story_sunbr_set_2",
+  "捉迷藏": "story_leto_set_1",
+  "时间啊，向前！": "act55side",
+  "昨天的明天": "story_poca_set_1",
+  "暗境求生": "story_lionhd_set_1",
+  "离解复合": "main_15",
+  "缺失的陪伴": "story_sunbr_set_1",
+  "走吧，走吧": "story_glassb_set_1"
+ },
+ "char_v3/char_196_sunbr": {
+  "乌萨斯的孩子们": "act10d5",
+  "人们，我们": "act51side",
+  "再见以前": "story_glassb_set_2",
+  "午间逸话": "act7d5",
+  "在冬夜里燃烧": "story_headbr_set_2",
+  "好久不见": "act13mini",
+  "忍者之道": "story_yuki_set_1",
+  "成长": "story_sunbr_set_2",
+  "捉迷藏": "story_leto_set_1",
+  "撰写光明": "story_greyy2_set_1",
+  "时间啊，向前！": "act55side",
+  "昨天的明天": "story_poca_set_1",
+  "火蓝之心": "act3d0",
+  "特大号烤饼": "story_cerber_set_1",
+  "离解复合": "main_15",
+  "缺失的陪伴": "story_sunbr_set_1",
+  "走吧，走吧": "story_glassb_set_1",
+  "速食食品": "story_cutter_set_1"
+ },
+ "char_v3/char_197_poca": {
+  "乌萨斯的孩子们": "act10d5",
+  "人们，我们": "act51side",
+  "再见以前": "story_glassb_set_2",
+  "反常光谱": "main_16",
+  "向死寻生": "story_absin_set_1",
+  "在冬夜里燃烧": "story_headbr_set_2",
+  "忍者之道": "story_yuki_set_1",
+  "成长": "story_sunbr_set_2",
+  "捉迷藏": "story_leto_set_1",
+  "时间啊，向前！": "act55side",
+  "昨天的明天": "story_poca_set_1",
+  "离解复合": "main_15",
+  "缺失的陪伴": "story_sunbr_set_1",
+  "走吧，走吧": "story_glassb_set_1"
+ },
+ "char_v3/char_198_blackd": {
+  "一天": "story_yak_set_1",
+  "乌萨斯的孩子们": "act10d5",
+  "健步如飞": "story_blackd_set_2",
+  "午间逸话": "act7d5",
+  "崖上之心": "story_slchan_set_1",
+  "希瓦艾什的影子": "story_blackd_set_1",
+  "灯火序曲": "act7mini",
+  "特大号烤饼": "story_cerber_set_1",
+  "老兵的义肢": "story_harold_set_1",
+  "银心湖列车": "act30side",
+  "雪山降临1101": "act46side",
+  "风雪过境": "act14side"
+ },
+ "char_v3/char_199_yak": {
+  "一天": "story_yak_set_1",
+  "乌萨斯的孩子们": "act10d5",
+  "午间逸话": "act7d5",
+  "夜游船": "story_lolxh_set_1",
+  "昨天的明天": "story_poca_set_1",
+  "泰拉饭": "act36side",
+  "灯火序曲": "act7mini",
+  "老兵的义肢": "story_harold_set_1",
+  "速食食品": "story_cutter_set_1",
+  "银心湖列车": "act30side",
+  "锻造": "story_hpsts_set_1",
+  "雪山降临1101": "act46side",
+  "风雪过境": "act14side"
+ },
+ "char_v3/char_2012_typhon": {
+  "眠于树影之中": "act15mini"
+ },
+ "char_v3/char_2013_cerber": {
+  "乌萨斯的孩子们": "act10d5",
+  "勇者的试炼": "story_bubble_set_1",
+  "午间逸话": "act7d5",
+  "密林悍将归来": "act12d0",
+  "泰拉饭": "act36side",
+  "特大号烤饼": "story_cerber_set_1",
+  "离解复合": "main_15",
+  "走吧，走吧": "story_glassb_set_1",
+  "锻造": "story_hpsts_set_1"
+ },
+ "char_v3/char_2014_nian": {
+  "千年一叹": "story_nian_set_1",
+  "将进酒": "act15side",
+  "怀黍离": "act31side",
+  "洪炉示岁": "act6d5",
+  "画中人": "act16d5",
+  "相见欢": "act40side",
+  "终局": "story_wang_set_1",
+  "辞岁行": "act49side",
+  "醒时梦长": "story_ling_set_1"
+ },
+ "char_v3/char_2015_dusk": {
+  "千年一叹": "story_nian_set_1",
+  "大慈恻隐": "story_ncdeer_set_1",
+  "将进酒": "act15side",
+  "怀黍离": "act31side",
+  "旦夕": "story_dusk_set_1",
+  "泰拉饭": "act36side",
+  "洪炉示岁": "act6d5",
+  "画中人": "act16d5",
+  "相见欢": "act40side",
+  "终局": "story_wang_set_1",
+  "辞岁行": "act49side",
+  "醒时梦长": "story_ling_set_1"
+ },
+ "char_v3/char_201_moeshd": {
+  "使命必达": "story_texas_set_1",
+  "充实的假期": "story_bison_set_1",
+  "占卜": "story_fmout_set_1",
+  "叙拉古人": "act21side",
+  "喧闹法则": "act5d0",
+  "好久不见": "act13mini",
+  "密林悍将归来": "act12d0",
+  "改变中的不变": "story_angel_set_2",
+  "无忧梦呓": "act45side",
+  "时髦把戏": "story_utage_set_1",
+  "来信": "story_angel_set_1",
+  "此地之外": "act15d5",
+  "没写收件人的包裹": "story_aglina_set_1",
+  "火蓝之心": "act3d0",
+  "生意场": "story_moeshd_set_1",
+  "直到大地变成一颗酸橙": "act53side",
+  "距离": "story_sora_set_1"
+ },
+ "char_v3/char_2023_ling": {
+  "将进酒": "act15side",
+  "怀黍离": "act31side",
+  "登临意": "act23side",
+  "相见欢": "act40side",
+  "辞岁行": "act49side",
+  "醒时梦长": "story_ling_set_1"
+ },
+ "char_v3/char_2024_chyue": {
+  "何须剑": "story_reckpr_set_1",
+  "怀黍离": "act31side",
+  "昔我往矣": "story_chyue_set_1",
+  "登临意": "act23side",
+  "相见欢": "act40side",
+  "终局": "story_wang_set_1",
+  "辞岁行": "act49side",
+  "镜中集": "act19mini"
+ },
+ "char_v3/char_2025_shu": {
+  "怀黍离": "act31side",
+  "终局": "story_wang_set_1",
+  "谓我何求": "story_shu_set_1",
+  "辞岁行": "act49side"
+ },
+ "char_v3/char_2026_yu": {
+  "百年一日": "story_yu_set_1",
+  "相见欢": "act40side",
+  "终局": "story_wang_set_1",
+  "辞岁行": "act49side"
+ },
+ "char_v3/char_2027_wang": {
+  "怀黍离": "act31side",
+  "相见欢": "act40side",
+  "终局": "story_wang_set_1",
+  "辞岁行": "act49side"
+ },
+ "char_v3/char_202_demkni": {
+  "孤岛风云": "act15d0",
+  "孤星": "act25side",
+  "实验进行中": "story_halo_set_1",
+  "未许之地": "act47side",
+  "沃土": "story_demkni_set_1",
+  "满满的日程表": "story_otter_set_1",
+  "绿野幻梦": "act19side"
+ },
+ "char_v3/char_204_platnm": {
+  "泡沫": "story_platnm_set_1",
+  "玛莉娅·临光": "act13d5",
+  "红松林": "act9mini",
+  "长夜临光": "act13side"
+ },
+ "char_v3/char_206_gnosis": {
+  "起点": "story_gnosis_set_1",
+  "银心湖列车": "act30side",
+  "雪山降临1101": "act46side",
+  "风雪过境": "act14side"
+ },
+ "char_v3/char_208_melan": {
+  "一个涂鸦": "story_medic2_set_1",
+  "午间逸话": "act7d5",
+  "小队长": "story_melan_set_1",
+  "往日的象征": "story_franka_set_1",
+  "身为医者": "story_ansel_set_1",
+  "预备“先知”": "story_adnach_set_1"
+ },
+ "char_v3/char_209_ardign": {
+  "夺包奇遇": "story_snakek_set_1",
+  "绝对能行！": "story_ardign_set_1",
+  "走吧，走吧": "story_glassb_set_1",
+  "身为医者": "story_ansel_set_1",
+  "预备“先知”": "story_adnach_set_1"
+ },
+ "char_v3/char_210_stward": {
+  "午间逸话": "act7d5",
+  "绝对能行！": "story_ardign_set_1",
+  "走吧，走吧": "story_glassb_set_1",
+  "身为医者": "story_ansel_set_1",
+  "预备“先知”": "story_adnach_set_1"
+ },
+ "char_v3/char_211_adnach": {
+  "夺包奇遇": "story_snakek_set_1",
+  "安身之处": "story_clour_set_1",
+  "月行水上": "act54side",
+  "绝对能行！": "story_ardign_set_1",
+  "芦苇之心": "story_sddrag_set_1",
+  "走吧，走吧": "story_glassb_set_1",
+  "踏寻往昔之风": "act13d0",
+  "身为医者": "story_ansel_set_1",
+  "预备“先知”": "story_adnach_set_1"
+ },
+ "char_v3/char_212_ansel": {
+  "午间逸话": "act7d5",
+  "看护": "story_lava_set_2",
+  "缄默": "story_mantic_set_1",
+  "踏寻往昔之风": "act13d0",
+  "身为医者": "story_ansel_set_1",
+  "预备“先知”": "story_adnach_set_1"
+ },
+ "char_v3/char_213_mostma": {
+  "乐园": "story_phenxi_set_1",
+  "众生行记": "act42side",
+  "吾导先路": "act16side",
+  "喧闹法则": "act5d0",
+  "在干净明亮的夜晚": "story_phenxi_set_2",
+  "改变中的不变": "story_angel_set_2",
+  "旅途的注脚": "story_mostma_set_2",
+  "来信": "story_angel_set_1",
+  "熔炉“还魂”记": "act17mini",
+  "高楼之上": "story_mostma_set_1"
+ },
+ "char_v3/char_214_kafka": {
+  "从头来过": "story_pinecn_set_2",
+  "孤岛风云": "act15d0",
+  "展信好": "story_pinecn_set_1",
+  "许以秘密": "story_kafka_set_1"
+ },
+ "char_v3/char_215_mantic": {
+  "缄默": "story_mantic_set_1"
+ },
+ "char_v3/char_219_meteo": {
+  "一星萤火": "story_meteo_set_1",
+  "圣诞快乐！": "story_ghost_set_1",
+  "局部坏死": "main_6",
+  "怒号光明": "main_8",
+  "急性衰竭": "main_4",
+  "踏寻往昔之风": "act13d0"
+ },
+ "char_v3/char_220_grani": {
+  "愚人号": "act17side",
+  "穷途不返": "story_grani_set_1",
+  "终途": "story_quercu_set_1",
+  "阴云火花": "act10mini",
+  "骑兵与猎人": "1stact"
+ },
+ "char_v3/char_222_bpipe": {
+  "一鼓作气": "story_chen_set_1",
+  "怒号光明": "main_8",
+  "恶兆湍流": "main_13",
+  "慈悲灯塔": "main_14",
+  "我们明日见": "act18mini",
+  "改建计划": "story_flower_set_1",
+  "淬火尘霾": "main_11",
+  "照我以火": "act22side",
+  "破碎日冕": "main_10",
+  "追迹日落以西": "act37side",
+  "难行长路": "story_bpipe_set_1",
+  "风暴瞭望": "main_9"
+ },
+ "char_v3/char_225_haak": {
+  "三餐一日": "story_lmlee_set_1",
+  "午间逸话": "act7d5",
+  "好久不见": "act13mini",
+  "惊弓一夜": "story_haak_set_1",
+  "洪炉示岁": "act6d5",
+  "阴谋": "story_hmau_set_2"
+ },
+ "char_v3/char_226_hmau": {
+  "三餐一日": "story_lmlee_set_1",
+  "南墙": "story_hmau_set_1",
+  "好久不见": "act13mini",
+  "小点心": "story_frncat_set_1",
+  "洪炉示岁": "act6d5",
+  "阴谋": "story_hmau_set_2"
+ },
+ "char_v3/char_230_savage": {
+  "去咧嘴谷": "act16mini",
+  "巴别塔": "act33side",
+  "沉痛转机": "story_savage_set_1",
+  "离解复合": "main_15",
+  "自有一“派”": "story_savage_set_2",
+  "速食食品": "story_cutter_set_1"
+ },
+ "char_v3/char_235_jesica": {
+  "一路顺风": "story_coldst_set_1",
+  "不义之财": "act28side",
+  "众生行记": "act42side",
+  "小点心": "story_frncat_set_1",
+  "尚待": "story_liskam_set_2",
+  "局部坏死": "main_6",
+  "徽章": "story_jesca2_set_1",
+  "急性衰竭": "main_4",
+  "战地秘闻": "act4d0",
+  "数字问题": "story_snsant_set_1",
+  "破碎日冕": "main_10",
+  "缓步前行": "story_jesica_set_1",
+  "识字本": "story_frostl_set_1",
+  "远航": "story_almond_set_1",
+  "风暴瞭望": "main_9",
+  "驻足": "story_franka_set_2"
+ },
+ "char_v3/char_236_rope": {
+  "鲜花香水": "story_rope_set_1"
+ },
+ "char_v3/char_237_gravel": {
+  "梦中过往": "story_gravel_set_1",
+  "玛莉娅·临光": "act13d5",
+  "长夜临光": "act13side"
+ },
+ "char_v3/char_240_wyvern": {
+  "午间逸话": "act7d5",
+  "尚待": "story_liskam_set_2",
+  "源石虫与啤酒花": "story_wyvern_set_1",
+  "苹果派对准备中！": "story_liskam_set_1",
+  "飞进窗的羽兽": "story_ctable_set_1",
+  "驻足": "story_franka_set_2"
+ },
+ "char_v3/char_241_panda": {
+  "一落千丈": "story_panda_set_1"
+ },
+ "char_v3/char_242_otter": {
+  "孤岛风云": "act15d0",
+  "深暗之梦": "story_plosis_set_1",
+  "满满的日程表": "story_otter_set_1",
+  "炙热冲击！": "story_therex_set_1",
+  "苹果": "story_kroos_set_1",
+  "走吧，走吧": "story_glassb_set_1",
+  "造物之心": "story_otter_set_2"
+ },
+ "char_v3/char_243_waaifu": {
+  "三餐一日": "story_lmlee_set_1",
+  "关键人物": "story_strong_set_2",
+  "喧闹法则": "act5d0",
+  "好久不见": "act13mini",
+  "将进酒": "act15side",
+  "将错就错": "story_strong_set_1",
+  "小心火烛": "story_sqrrel_set_1",
+  "武为何物": "story_waaifu_set_1",
+  "洪炉示岁": "act6d5",
+  "登临意": "act23side",
+  "相见欢": "act40side",
+  "镜中集": "act19mini"
+ },
+ "char_v3/char_245_cello": {
+  "众生行记": "act42side",
+  "天空与流云": "story_cello_set_1",
+  "崔林特尔梅之金": "act29side",
+  "敌人": "story_excu_set_2",
+  "空想花庭": "act26side"
+ },
+ "char_v3/char_248_mgllan": {
+  "她所见": "story_aurora_set_1",
+  "战地秘闻": "act4d0",
+  "满满的日程表": "story_otter_set_1",
+  "生生不息": "story_mgllan_set_1",
+  "眠于树影之中": "act15mini",
+  "走吧，走吧": "story_glassb_set_1"
+ },
+ "char_v3/char_249_mlyss": {
+  "孤岛风云": "act15d0",
+  "孤星": "act25side",
+  "战地秘闻": "act4d0",
+  "无根之雨": "story_mlyss_set_1",
+  "未许之地": "act47side",
+  "生路": "act34side",
+  "留下的人": "story_ceylon_set_2",
+  "绿野幻梦": "act19side",
+  "谢拉格假期": "story_halo2_set_1",
+  "银心湖列车": "act30side",
+  "雪山降临1101": "act46side"
+ },
+ "char_v3/char_250_phatom": {
+  "合作": "story_phatom_set_1",
+  "很久很久以前": "story_christ_set_1",
+  "红丝绒": "act43side",
+  "踏寻往昔之风": "act13d0"
+ },
+ "char_v3/char_252_bibeak": {
+  "小点心": "story_frncat_set_1",
+  "意外的烦恼": "story_f12yin_set_1",
+  "未完成": "story_orchid_set_1",
+  "破壳": "story_bibeak_set_1",
+  "编织来日": "story_aosta_set_1",
+  "走出那条长长的走廊": "story_bibeak_set_2"
+ },
+ "char_v3/char_253_greyy": {
+  "撰写光明": "story_greyy2_set_1",
+  "此地之外": "act15d5",
+  "绿野幻梦": "act19side",
+  "过滤星星": "story_greyy_set_1",
+  "远方的雪": "story_pudd_set_1"
+ },
+ "char_v3/char_254_vodfox": {
+  "勇者的试炼": "story_bubble_set_1",
+  "无字诅咒": "story_vodfox_set_1",
+  "玩乐之间": "story_popka_set_1",
+  "简单的愿望": "story_bena_set_1",
+  "踏寻往昔之风": "act13d0"
+ },
+ "char_v3/char_258_podego": {
+  "展信好": "story_pinecn_set_1",
+  "改建计划": "story_flower_set_1",
+  "花期": "story_podego_set_1"
+ },
+ "char_v3/char_260_durnar": {
+  "乌萨斯的孩子们": "act10d5",
+  "人们，我们": "act51side",
+  "勤勉之人": "story_sidero_set_1",
+  "团队坚盾": "story_blitz_set_1",
+  "复耀": "story_astesi_set_2",
+  "失去的时光": "story_melnte_set_1",
+  "强中自有强中手": "story_headbr_set_1",
+  "时间啊，向前！": "act55side",
+  "杯中旧事": "story_durnar_set_2",
+  "特大号烤饼": "story_cerber_set_1",
+  "离解复合": "main_15",
+  "额外训练": "story_durnar_set_1"
+ },
+ "char_v3/char_261_sddrag": {
+  "慈悲灯塔": "main_14",
+  "我们明日见": "act18mini",
+  "挽歌燃烧殆尽": "act41side",
+  "淬火尘霾": "main_11",
+  "照我以火": "act22side",
+  "芦苇之心": "story_sddrag_set_1",
+  "风暴瞭望": "main_9"
+ },
+ "char_v3/char_263_skadi": {
+  "不见尽头的旅途": "story_skadi_set_1",
+  "愚人号": "act17side",
+  "我，即是“我”": "story_ghost_set_2",
+  "泰拉饭": "act36side",
+  "生路": "act34side",
+  "自我": "story_ghost2_set_1",
+  "覆潮之下": "act18d3",
+  "骑兵与猎人": "1stact"
+ },
+ "char_v3/char_264_f12yin": {
+  "夜游船": "story_lolxh_set_1",
+  "孤岛风云": "act15d0",
+  "孤星": "act25side",
+  "意外的烦恼": "story_f12yin_set_1",
+  "泰拉饭": "act36side",
+  "赴罪": "story_f12yin_set_2"
+ },
+ "char_v3/char_265_sophia": {
+  "“宛如初见”": "story_ela_set_1",
+  "独家访谈": "story_sophia_set_1",
+  "玛莉娅·临光": "act13d5",
+  "红松林": "act9mini",
+  "长夜临光": "act13side"
+ },
+ "char_v3/char_271_spikes": {
+  "亲爱的兰道尔": "story_spikes_set_1",
+  "踏寻往昔之风": "act13d0"
+ },
+ "char_v3/char_272_strong": {
+  "一落千丈": "story_panda_set_1",
+  "关键人物": "story_strong_set_2",
+  "喧闹法则": "act5d0",
+  "将错就错": "story_strong_set_1",
+  "异乡剑士": "story_akafyu_set_1",
+  "此地之外": "act15d5"
+ },
+ "char_v3/char_274_astesi": {
+  "启明": "story_astesi_set_1",
+  "复耀": "story_astesi_set_2",
+  "崭新生活": "story_tomimi_set_1",
+  "绿野幻梦": "act19side",
+  "谢拉格假期": "story_halo2_set_1",
+  "远大理想": "story_falco_set_1"
+ },
+ "char_v3/char_275_breeze": {
+  "囚徒的幻梦": "story_breeze_set_2",
+  "她的一小步": "story_estell_set_1",
+  "风暖寒林": "story_breeze_set_1"
+ },
+ "char_v3/char_277_sqrrel": {
+  "勇者的试炼": "story_bubble_set_1",
+  "小心火烛": "story_sqrrel_set_1",
+  "易燃品": "story_sqrrel_set_2"
+ },
+ "char_v3/char_278_orchid": {
+  "A6成立的那一天": "story_orchid_set_2",
+  "一封家书": "story_midn_set_1",
+  "分身有术": "story_closur_set_1",
+  "勇者的试炼": "story_bubble_set_1",
+  "午间逸话": "act7d5",
+  "意外的烦恼": "story_f12yin_set_1",
+  "未完成": "story_orchid_set_1",
+  "泡影苍霆": "act50side",
+  "玩乐之间": "story_popka_set_1",
+  "破壳": "story_bibeak_set_1",
+  "离解复合": "main_15",
+  "编织来日": "story_aosta_set_1",
+  "茧房": "story_popka_set_2",
+  "谁是英雄": "story_spot_set_1",
+  "走出那条长长的走廊": "story_bibeak_set_2",
+  "走吧，走吧": "story_glassb_set_1",
+  "踏寻往昔之风": "act13d0",
+  "远大理想": "story_falco_set_1"
+ },
+ "char_v3/char_279_excu": {
+  "众生行记": "act42side",
+  "吾导先路": "act16side",
+  "崔林特尔梅之金": "act29side",
+  "战地秘闻": "act4d0",
+  "敌人": "story_excu_set_2",
+  "空想花庭": "act26side",
+  "蓝色": "story_excu2_set_1",
+  "送葬人": "story_excu_set_1"
+ },
+ "char_v3/char_281_popka": {
+  "A6成立的那一天": "story_orchid_set_2",
+  "勇者的试炼": "story_bubble_set_1",
+  "午间逸话": "act7d5",
+  "泡影苍霆": "act50side",
+  "玩乐之间": "story_popka_set_1",
+  "离解复合": "main_15",
+  "茧房": "story_popka_set_2",
+  "谁是英雄": "story_spot_set_1",
+  "走吧，走吧": "story_glassb_set_1",
+  "踏寻往昔之风": "act13d0"
+ },
+ "char_v3/char_282_catap": {
+  "A6成立的那一天": "story_orchid_set_2",
+  "午间逸话": "act7d5",
+  "挣脱": "story_catap_set_1",
+  "改变": "story_catap_set_2",
+  "水晶箭行动": "act32side",
+  "泡影苍霆": "act50side",
+  "玩乐之间": "story_popka_set_1",
+  "谁是英雄": "story_spot_set_1",
+  "走吧，走吧": "story_glassb_set_1"
+ },
+ "char_v3/char_283_midn": {
+  "A6成立的那一天": "story_orchid_set_2",
+  "一封家书": "story_midn_set_1",
+  "他乡故旧": "story_ethan_set_1",
+  "午间逸话": "act7d5",
+  "忍者之道": "story_yuki_set_1",
+  "泡影苍霆": "act50side",
+  "玩乐之间": "story_popka_set_1",
+  "谁是英雄": "story_spot_set_1"
+ },
+ "char_v3/char_284_spot": {
+  "A6成立的那一天": "story_orchid_set_2",
+  "一封家书": "story_midn_set_1",
+  "乌萨斯的孩子们": "act10d5",
+  "他乡故旧": "story_ethan_set_1",
+  "午间逸话": "act7d5",
+  "泡影苍霆": "act50side",
+  "炙热冲击！": "story_therex_set_1",
+  "谁是英雄": "story_spot_set_1",
+  "走吧，走吧": "story_glassb_set_1"
+ },
+ "char_v3/char_285_medic2": {
+  "一个涂鸦": "story_medic2_set_1",
+  "分身有术": "story_closur_set_1",
+  "好久不见": "act13mini",
+  "密林悍将归来": "act12d0",
+  "密林狂想": "story_zumama_set_1",
+  "正义号竭诚为您服务！": "story_jnight_set_1",
+  "涓滴亦江流": "story_finlpp_set_1",
+  "离解复合": "main_15",
+  "英雄们的叙事诗": "story_erato_set_1"
+ },
+ "char_v3/char_286_cast3": {
+  "不朽": "story_cast3_set_1",
+  "好久不见": "act13mini",
+  "离解复合": "main_15"
+ },
+ "char_v3/char_289_gyuki": {
+  "鬼的逮捕令": "story_gyuki_set_1"
+ },
+ "char_v3/char_290_vigna": {
+  "一个涂鸦": "story_medic2_set_1",
+  "出行计划": "story_forcer_set_1",
+  "无忧梦呓": "act45side",
+  "火蓝之心": "act3d0",
+  "该做的事": "story_vigna_set_1"
+ },
+ "char_v3/char_291_aglina": {
+  "没写收件人的包裹": "story_aglina_set_1",
+  "直到大地变成一颗酸橙": "act53side"
+ },
+ "char_v3/char_293_thorns": {
+  "出苍白海": "act39side",
+  "火蓝之心": "act3d0",
+  "纪念日": "story_thorns_set_1",
+  "踏寻往昔之风": "act13d0"
+ },
+ "char_v3/char_294_ayer": {
+  "暗境求生": "story_lionhd_set_1",
+  "此地之外": "act15d5",
+  "沃伦姆德的薄暮": "act11d0",
+  "自有一“派”": "story_savage_set_2",
+  "黄沙觅迹": "story_ayer_set_1"
+ },
+ "char_v3/char_297_hamoni": {
+  "孤独的舞者": "story_hamoni_set_1",
+  "慈悲灯塔": "main_14",
+  "挽歌燃烧殆尽": "act41side",
+  "淬火尘霾": "main_11",
+  "照我以火": "act22side",
+  "破碎日冕": "main_10",
+  "风暴瞭望": "main_9"
+ },
+ "char_v3/char_298_susuro": {
+  "专业医师": "story_susuro_set_1",
+  "多索雷斯假日": "act12side",
+  "夜游船": "story_lolxh_set_1",
+  "护身符": "story_myrrh_set_1"
+ },
+ "char_v3/char_300_phenxi": {
+  "乐园": "story_phenxi_set_1",
+  "众生行记": "act42side",
+  "吾导先路": "act16side",
+  "喧闹法则": "act5d0",
+  "在干净明亮的夜晚": "story_phenxi_set_2",
+  "改变中的不变": "story_angel_set_2",
+  "熔炉“还魂”记": "act17mini",
+  "高楼之上": "story_mostma_set_1"
+ },
+ "char_v3/char_301_cutter": {
+  "火蓝之心": "act3d0",
+  "速食食品": "story_cutter_set_1"
+ },
+ "char_v3/char_302_glaze": {
+  "圣城晚照": "story_glaze_set_1",
+  "触不可及": "story_bluep_set_1",
+  "踏寻往昔之风": "act13d0"
+ },
+ "char_v3/char_304_zebra": {
+  "不合时宜": "story_zebra_set_1",
+  "战地秘闻": "act4d0",
+  "灯火序曲": "act7mini",
+  "遗尘漫步": "act18d0"
+ },
+ "char_v3/char_306_leizi": {
+  "司雷霆者": "story_leizi_set_1",
+  "将进酒": "act15side",
+  "怀黍离": "act31side",
+  "未尽篇章": "act11mini",
+  "相见欢": "act40side",
+  "辞岁行": "act49side",
+  "镜中集": "act19mini"
+ },
+ "char_v3/char_308_swire": {
+  "一鼓作气": "story_chen_set_1",
+  "墟": "act44side",
+  "多索雷斯假日": "act12side",
+  "就任前夕": "story_swire_set_1",
+  "局部坏死": "main_6",
+  "怒号光明": "main_8",
+  "新潮旧浪": "story_lin_set_1",
+  "此地之外": "act15d5",
+  "洪炉示岁": "act6d5",
+  "火山旅梦": "act27side",
+  "苦难摇篮": "main_7",
+  "道路": "story_chen2_set_2",
+  "阴谋": "story_hmau_set_2",
+  "难行长路": "story_bpipe_set_1",
+  "靶向药物": "main_5"
+ },
+ "char_v3/char_311_mudrok": {
+  "出行计划": "story_forcer_set_1",
+  "在卡兹戴尔": "story_mudrok_set_1",
+  "明日之前": "story_folnic_set_1",
+  "沃伦姆德的薄暮": "act11d0",
+  "泰拉饭": "act36side",
+  "熔炉“还魂”记": "act17mini",
+  "踏寻往昔之风": "act13d0"
+ },
+ "char_v3/char_322_lmlee": {
+  "三餐一日": "story_lmlee_set_1",
+  "南墙": "story_hmau_set_1",
+  "好久不见": "act13mini",
+  "将进酒": "act15side",
+  "惊弓一夜": "story_haak_set_1",
+  "未尽篇章": "act11mini",
+  "武为何物": "story_waaifu_set_1",
+  "登临意": "act23side",
+  "相见欢": "act40side",
+  "镜中集": "act19mini"
+ },
+ "char_v3/char_325_bison": {
+  "健步如飞": "story_blackd_set_2",
+  "充实的假期": "story_bison_set_1",
+  "喧闹法则": "act5d0",
+  "未尽篇章": "act11mini",
+  "此地之外": "act15d5",
+  "火山旅梦": "act27side"
+ },
+ "char_v3/char_326_glacus": {
+  "以我双腿": "story_glacus_set_1",
+  "灯火序曲": "act7mini",
+  "硬核饮品": "story_indigo_set_1",
+  "触不可及": "story_bluep_set_1"
+ },
+ "char_v3/char_328_cammou": {
+  "无人工房": "story_cammou_set_1",
+  "春分": "act14mini",
+  "沃伦姆德的薄暮": "act11d0",
+  "苹果派对准备中！": "story_liskam_set_1"
+ },
+ "char_v3/char_332_archet": {
+  "众生行记": "act42side",
+  "偶像宣传": "story_archet_set_1",
+  "此地之外": "act15d5"
+ },
+ "char_v3/char_333_sidero": {
+  "勤勉之人": "story_sidero_set_1",
+  "多索雷斯假日": "act12side",
+  "速食食品": "story_cutter_set_1"
+ },
+ "char_v3/char_336_folivo": {
+  "二次冲锋": "story_fang_set_1",
+  "苹果": "story_kroos_set_1",
+  "记录者": "story_folivo_set_1"
+ },
+ "char_v3/char_337_utage": {
+  "密林悍将归来": "act12d0",
+  "撰写光明": "story_greyy2_set_1",
+  "无伤通关": "story_kirara_set_2",
+  "时髦把戏": "story_utage_set_1",
+  "此地之外": "act15d5",
+  "缄默": "story_mantic_set_1",
+  "苹果派对准备中！": "story_liskam_set_1",
+  "隐藏结局": "story_kirara_set_1",
+  "鵺切的故事": "story_utage_set_2"
+ },
+ "char_v3/char_338_iris": {
+  "无忧梦呓": "act45side",
+  "星星不愿入睡": "act56side",
+  "此地之外": "act15d5",
+  "简单的愿望": "story_bena_set_1",
+  "糖果屋": "story_iris_set_1"
+ },
+ "char_v3/char_340_shwaz": {
+  "普通的一天": "story_shwaz_set_2",
+  "源石尘行动": "act17d0",
+  "火山旅梦": "act27side",
+  "火蓝之心": "act3d0",
+  "留下的人": "story_ceylon_set_2",
+  "真心的礼物": "story_ceylon_set_1",
+  "离乡之日": "story_shwaz_set_1"
+ },
+ "char_v3/char_341_sntlla": {
+  "吹起未来的雪花": "story_sntlla_set_1",
+  "战地秘闻": "act4d0",
+  "眠于树影之中": "act15mini"
+ },
+ "char_v3/char_343_tknogi": {
+  "同事们": "story_prove_set_1",
+  "寻常夕阳": "story_tknogi_set_1"
+ },
+ "char_v3/char_344_beewax": {
+  "保护者的本性": "story_billro_set_1",
+  "泰拉饭": "act36side",
+  "火蓝之心": "act3d0",
+  "黄沙归途": "story_beewax_set_1"
+ },
+ "char_v3/char_345_folnic": {
+  "合作": "story_phatom_set_1",
+  "启明": "story_astesi_set_1",
+  "圣诞快乐！": "story_ghost_set_1",
+  "明日之前": "story_folnic_set_1",
+  "沃伦姆德的薄暮": "act11d0",
+  "离解复合": "main_15",
+  "遗尘漫步": "act18d0"
+ },
+ "char_v3/char_346_aosta": {
+  "代表作": "story_chiave_set_1",
+  "信任的第一步": "story_broca_set_1",
+  "圣诞快乐！": "story_ghost_set_1",
+  "愤怒的布洛卡": "story_broca_set_2",
+  "此地之外": "act15d5",
+  "编织来日": "story_aosta_set_1",
+  "英雄们的叙事诗": "story_erato_set_1"
+ },
+ "char_v3/char_347_jaksel": {
+  "干员间切磋指南": "story_tiger_set_1",
+  "无价的勋章": "story_jaksel_set_1",
+  "脚步不停": "story_dagda_set_1",
+  "银心湖列车": "act30side"
+ },
+ "char_v3/char_348_ceylon": {
+  "学者之心": "story_amgoat_set_1",
+  "幸运口味冰激凌": "story_buildr_set_2",
+  "普通的一天": "story_shwaz_set_2",
+  "火山旅梦": "act27side",
+  "火蓝之心": "act3d0",
+  "留下的人": "story_ceylon_set_2",
+  "真心的礼物": "story_ceylon_set_1",
+  "离乡之日": "story_shwaz_set_1"
+ },
+ "char_v3/char_349_chiave": {
+  "不朽": "story_cast3_set_1",
+  "代表作": "story_chiave_set_1",
+  "信任的第一步": "story_broca_set_1",
+  "合格的战士": "story_flint_set_1",
+  "圣诞快乐！": "story_ghost_set_1",
+  "好久不见": "act13mini",
+  "愤怒的布洛卡": "story_broca_set_2",
+  "此地之外": "act15d5",
+  "编织来日": "story_aosta_set_1",
+  "英雄们的叙事诗": "story_erato_set_1"
+ },
+ "char_v3/char_350_surtr": {
+  "踏寻往昔之风": "act13d0"
+ },
+ "char_v3/char_355_ethan": {
+  "一个涂鸦": "story_medic2_set_1",
+  "他乡故旧": "story_ethan_set_1",
+  "午间逸话": "act7d5",
+  "好久不见": "act13mini"
+ },
+ "char_v3/char_356_broca": {
+  "代表作": "story_chiave_set_1",
+  "信任的第一步": "story_broca_set_1",
+  "合格的战士": "story_flint_set_1",
+  "愤怒的布洛卡": "story_broca_set_2",
+  "此地之外": "act15d5",
+  "编织来日": "story_aosta_set_1"
+ },
+ "char_v3/char_358_lisa": {
+  "勤勉之人": "story_sidero_set_1",
+  "圣诞快乐！": "story_ghost_set_1",
+  "好久不见": "act13mini",
+  "沃伦姆德的薄暮": "act11d0",
+  "没写收件人的包裹": "story_aglina_set_1",
+  "踏寻往昔之风": "act13d0"
+ },
+ "char_v3/char_362_saga": {
+  "春分": "act14mini",
+  "未必空": "story_saga_set_1",
+  "画中人": "act16d5"
+ },
+ "char_v3/char_363_toddi": {
+  "装甲与重弩": "story_toddi_set_1"
+ },
+ "char_v3/char_365_aprl": {
+  "猎人的视线": "story_aprl_set_1",
+  "自有一“派”": "story_savage_set_2",
+  "踏寻往昔之风": "act13d0"
+ },
+ "char_v3/char_366_acdrop": {
+  "一个涂鸦": "story_medic2_set_1",
+  "一面墙": "story_acdrop_set_1",
+  "二次冲锋": "story_fang_set_1",
+  "展信好": "story_pinecn_set_1"
+ },
+ "char_v3/char_367_swllow": {
+  "局部坏死": "main_6",
+  "殊途": "story_swllow_set_1",
+  "沃伦姆德的薄暮": "act11d0"
+ },
+ "char_v3/char_369_bena": {
+  "无忧梦呓": "act45side",
+  "星星不愿入睡": "act56side",
+  "灯火序曲": "act7mini",
+  "简单的愿望": "story_bena_set_1",
+  "糖果屋": "story_iris_set_1"
+ },
+ "char_v3/char_373_lionhd": {
+  "同事们": "story_prove_set_1",
+  "暗境求生": "story_lionhd_set_1",
+  "此地之外": "act15d5",
+  "直到大地变成一颗酸橙": "act53side",
+  "自有一“派”": "story_savage_set_2",
+  "黄沙觅迹": "story_ayer_set_1"
+ },
+ "char_v3/char_376_therex": {
+  "分身有术": "story_closur_set_1",
+  "好久不见": "act13mini",
+  "炙热冲击！": "story_therex_set_1",
+  "离解复合": "main_15"
+ },
+ "char_v3/char_377_gdglow": {
+  "分身有术": "story_closur_set_1",
+  "生命的萌芽": "story_quercu_set_2",
+  "硬核饮品": "story_indigo_set_1",
+  "纯属意外": "story_gdglow_set_1",
+  "终途": "story_quercu_set_1",
+  "阴云火花": "act10mini"
+ },
+ "char_v3/char_378_asbest": {
+  "去咧嘴谷": "act16mini",
+  "夜晚荒漠上的鳞群": "story_ray_set_1",
+  "奇景": "story_asbest_set_1",
+  "捉迷藏": "story_leto_set_1",
+  "生生不息": "story_mgllan_set_1"
+ },
+ "char_v3/char_379_sesa": {
+  "午休时间": "story_durin_set_1",
+  "致命诱惑": "story_sesa_set_1",
+  "遗尘漫步": "act18d0"
+ },
+ "char_v3/char_381_bubble": {
+  "勇者的试炼": "story_bubble_set_1",
+  "勤勉之人": "story_sidero_set_1",
+  "玩乐之间": "story_popka_set_1"
+ },
+ "char_v3/char_383_snsant": {
+  "数字问题": "story_snsant_set_1",
+  "此地之外": "act15d5",
+  "洪炉示岁": "act6d5",
+  "火山旅梦": "act27side",
+  "飞进窗的羽兽": "story_ctable_set_1"
+ },
+ "char_v3/char_385_finlpp": {
+  "入职邀请": "story_aroma_set_1",
+  "涓滴亦江流": "story_finlpp_set_1",
+  "踏寻往昔之风": "act13d0"
+ },
+ "char_v3/char_388_mint": {
+  "“猫猫”": "story_nights_set_1",
+  "小点心": "story_frncat_set_1",
+  "昔日重现": "story_mint_set_1",
+  "泰拉饭": "act36side",
+  "苦涩的根茎": "story_glider_set_1",
+  "踏寻往昔之风": "act13d0"
+ },
+ "char_v3/char_391_rosmon": {
+  "孤星": "act25side",
+  "局部坏死": "main_6",
+  "怒号光明": "main_8",
+  "此地之外": "act15d5",
+  "离解复合": "main_15",
+  "苦难摇篮": "main_7"
+ },
+ "char_v3/char_393_toledo": {
+  "昨日海": "act52side"
+ },
+ "char_v3/char_394_hadiya": {
+  "去荒野的路": "story_hadiya_set_1",
+  "被抗拒者": "story_hadiya_set_2"
+ },
+ "char_v3/char_4000_jnight": {
+  "容身之所": "story_fartth_set_1",
+  "憧憬": "story_wildmn_set_1",
+  "正义号竭诚为您服务！": "story_jnight_set_1",
+  "离解复合": "main_15",
+  "长夜临光": "act13side"
+ },
+ "char_v3/char_4004_pudd": {
+  "远方的雪": "story_pudd_set_1"
+ },
+ "char_v3/char_4006_melnte": {
+  "失去的时光": "story_melnte_set_1"
+ },
+ "char_v3/char_4009_irene": {
+  "愚人号": "act17side",
+  "昨日海": "act52side",
+  "灯火微明": "story_irene_set_1",
+  "生路": "act34side",
+  "盐漠上的海风": "story_weedy_set_2",
+  "硬核饮品": "story_indigo_set_1",
+  "自我": "story_ghost2_set_1",
+  "覆潮之下": "act18d3"
+ },
+ "char_v3/char_400_weedy": {
+  "你愿意吗": "story_huang_set_1",
+  "入职邀请": "story_aroma_set_1",
+  "出苍白海": "act39side",
+  "同舟": "story_weedy_set_1",
+  "涓滴亦江流": "story_finlpp_set_1",
+  "盐漠上的海风": "story_weedy_set_2",
+  "雨落之前": "story_whispr_set_1"
+ },
+ "char_v3/char_4010_etlchi": {
+  "我们明日见": "act18mini"
+ },
+ "char_v3/char_4011_lessng": {
+  "共同建设乌提卡领": "story_lessng_set_1",
+  "崔林特尔梅之金": "act29side"
+ },
+ "char_v3/char_4013_kjera": {
+  "崖上之心": "story_slchan_set_1",
+  "祂所关心的": "story_kjera_set_1",
+  "银心湖列车": "act30side",
+  "雪山外": "story_slbell_set_1",
+  "雪山降临1101": "act46side",
+  "风雪过境": "act14side"
+ },
+ "char_v3/char_4014_lunacu": {
+  "与人共舞": "story_lunacu_set_1",
+  "叙拉古人": "act21side",
+  "揭幕者们": "act38side"
+ },
+ "char_v3/char_4015_spuria": {
+  "空想花庭": "act26side",
+  "铳声回响": "story_spuria_set_1"
+ },
+ "char_v3/char_4016_kazema": {
+  "在人群之中": "story_kazema_set_2",
+  "应为必为": "story_kazema_set_1",
+  "撰写光明": "story_greyy2_set_1"
+ },
+ "char_v3/char_4017_puzzle": {
+  "旧日歌谣": "story_puzzle_set_1",
+  "正义号竭诚为您服务！": "story_jnight_set_1",
+  "照我以火": "act22side"
+ },
+ "char_v3/char_4019_ncdeer": {
+  "大慈恻隐": "story_ncdeer_set_1"
+ },
+ "char_v3/char_401_elysm": {
+  "出苍白海": "act39side",
+  "反常光谱": "main_16",
+  "怒号光明": "main_8",
+  "愚人号": "act17side",
+  "漫长旅途": "story_elysm_set_1",
+  "火蓝之心": "act3d0",
+  "灯火序曲": "act7mini",
+  "苦难摇篮": "main_7",
+  "踏寻往昔之风": "act13d0"
+ },
+ "char_v3/char_4023_rfalcn": {
+  "未来的痕迹": "story_rfalcn_set_1",
+  "第一道伤疤": "story_rfalcn_set_2"
+ },
+ "char_v3/char_4025_aprot2": {
+  "红丝绒": "act43side",
+  "那一场戏": "story_aprot2_set_1"
+ },
+ "char_v3/char_4026_vulpis": {
+  "揭幕者们": "act38side"
+ },
+ "char_v3/char_4027_heyak": {
+  "孤星": "act25side",
+  "绿野幻梦": "act19side"
+ },
+ "char_v3/char_402_tuye": {
+  "沙漠之虹": "story_tuye_set_1"
+ },
+ "char_v3/char_4031_liesel": {
+  "十字路口": "act20mini",
+  "春日序曲": "story_liesel_set_1"
+ },
+ "char_v3/char_4032_provs": {
+  "假定公正": "story_provs_set_1",
+  "日暮寻路": "act12mini"
+ },
+ "char_v3/char_4036_forcer": {
+  "众生行记": "act42side",
+  "出行计划": "story_forcer_set_1",
+  "吾导先路": "act16side"
+ },
+ "char_v3/char_4037_demetr": {
+  "一个没有家主的家族": "story_demetr_set_1",
+  "十字路口": "act20mini",
+  "双刃剑": "story_vigil_set_2",
+  "叙拉古人": "act21side",
+  "揭幕者们": "act38side"
+ },
+ "char_v3/char_4039_horn": {
+  "孤独的舞者": "story_hamoni_set_1",
+  "幻日": "story_siege_set_1",
+  "恶兆湍流": "main_13",
+  "惊霆无声": "main_12",
+  "慈悲灯塔": "main_14",
+  "我们明日见": "act18mini",
+  "淬火尘霾": "main_11",
+  "独奏曲": "story_horn_set_1",
+  "破碎日冕": "main_10",
+  "追迹日落以西": "act37side",
+  "风暴瞭望": "main_9"
+ },
+ "char_v3/char_4040_rockr": {
+  "六百镑": "story_rockr_set_1",
+  "好久不见": "act13mini",
+  "恶兆湍流": "main_13",
+  "惊霆无声": "main_12",
+  "慈悲灯塔": "main_14",
+  "淬火尘霾": "main_11",
+  "破碎日冕": "main_10",
+  "追迹日落以西": "act37side"
+ },
+ "char_v3/char_4041_chnut": {
+  "黑色石头": "story_chnut_set_1"
+ },
+ "char_v3/char_4042_lumen": {
+  "愚人号": "act17side",
+  "生路": "act34side",
+  "直到灯火明亮": "story_lumen_set_1"
+ },
+ "char_v3/char_4043_erato": {
+  "英雄们的叙事诗": "story_erato_set_1"
+ },
+ "char_v3/char_4045_heidi": {
+  "大侦探探案集·卷一": "story_mm_set_1",
+  "慈悲灯塔": "main_14",
+  "淬火尘霾": "main_11",
+  "破碎日冕": "main_10",
+  "第一封信": "story_heidi_set_1",
+  "追迹日落以西": "act37side",
+  "遗尘漫步": "act18d0"
+ },
+ "char_v3/char_4046_ebnhlz": {
+  "共同建设乌提卡领": "story_lessng_set_1",
+  "孤灯": "story_ebnhlz_set_1",
+  "尘影余音": "act18side",
+  "崔林特尔梅之金": "act29side"
+ },
+ "char_v3/char_4047_pianst": {
+  "夕阳与朝日": "story_pianst_set_1",
+  "孤灯": "story_ebnhlz_set_1",
+  "尘影余音": "act18side",
+  "阳光洒落之前": "story_pianst_set_2"
+ },
+ "char_v3/char_4048_doroth": {
+  "何处是我朋友的家": "story_doroth_set_1",
+  "孤星": "act25side",
+  "沃土": "story_demkni_set_1",
+  "绿野幻梦": "act19side"
+ },
+ "char_v3/char_4052_surfer": {
+  "不义之财": "act28side",
+  "众生行记": "act42side",
+  "顶峰之景": "story_surfer_set_1"
+ },
+ "char_v3/char_4054_malist": {
+  "密林狂想": "story_zumama_set_1",
+  "理想城：长夏狂欢季": "act20side",
+  "长夏未尽": "story_malist_set_1"
+ },
+ "char_v3/char_4055_bgsnow": {
+  "以酒精之名！": "story_gvial2_set_1",
+  "墨迹已落": "story_bgsnow_set_1",
+  "理想城：长夏狂欢季": "act20side",
+  "长夏未尽": "story_malist_set_1"
+ },
+ "char_v3/char_4056_titi": {
+  "太阳甩在身后": "act35side",
+  "雅赛努斯复仇记": "act48side"
+ },
+ "char_v3/char_4058_pepe": {
+  "太阳甩在身后": "act35side"
+ },
+ "char_v3/char_405_absin": {
+  "乌萨斯的孩子们": "act10d5",
+  "人们，我们": "act51side",
+  "反常光谱": "main_16",
+  "向死寻生": "story_absin_set_1",
+  "时间啊，向前！": "act55side",
+  "离解复合": "main_15",
+  "踏寻往昔之风": "act13d0"
+ },
+ "char_v3/char_4062_totter": {
+  "归乡": "story_totter_set_2",
+  "淬火尘霾": "main_11",
+  "计划": "story_totter_set_1"
+ },
+ "char_v3/char_4063_quartz": {
+  "无需遗憾": "story_quartz_set_1"
+ },
+ "char_v3/char_4064_mlynar": {
+  "崔林特尔梅之金": "act29side",
+  "日暮寻路": "act12mini",
+  "玛莉娅·临光": "act13d5",
+  "红松林": "act9mini",
+  "长夜临光": "act13side"
+ },
+ "char_v3/char_4065_judge": {
+  "为你撑伞": "story_judge_set_1",
+  "十字路口": "act20mini",
+  "双刃剑": "story_vigil_set_2",
+  "叙拉古人": "act21side",
+  "揭幕者们": "act38side",
+  "未来将至": "story_vigil_set_1"
+ },
+ "char_v3/char_4067_lolxh": {
+  "夜游船": "story_lolxh_set_1",
+  "好久不见": "act13mini"
+ },
+ "char_v3/char_4071_peper": {
+  "少年雇佣兵": "story_peper_set_1",
+  "恶兆湍流": "main_13",
+  "惊霆无声": "main_12",
+  "慈悲灯塔": "main_14",
+  "我们明日见": "act18mini",
+  "淬火尘霾": "main_11"
+ },
+ "char_v3/char_4072_ironmn": {
+  "啮合不良": "story_ironmn_set_1",
+  "恶兆湍流": "main_13",
+  "惊霆无声": "main_12",
+  "慈悲灯塔": "main_14",
+  "我们明日见": "act18mini",
+  "星星不愿入睡": "act56side",
+  "淬火尘霾": "main_11",
+  "破碎日冕": "main_10",
+  "追迹日落以西": "act37side"
+ },
+ "char_v3/char_4077_palico": {
+  "落叶逐火": "act24side"
+ },
+ "char_v3/char_4078_bdhkgt": {
+  "怀黍离": "act31side",
+  "最后的比武": "story_bdhkgt_set_1",
+  "登临意": "act23side"
+ },
+ "char_v3/char_4079_haini": {
+  "怀有希望之人": "story_haini_set_1",
+  "生路": "act34side"
+ },
+ "char_v3/char_4080_lin": {
+  "一鼓作气": "story_chen_set_1",
+  "三餐一日": "story_lmlee_set_1",
+  "关键人物": "story_strong_set_2",
+  "喧闹法则": "act5d0",
+  "墟": "act44side",
+  "多索雷斯假日": "act12side",
+  "局部坏死": "main_6",
+  "新潮旧浪": "story_lin_set_1",
+  "登临意": "act23side",
+  "苦难摇篮": "main_7",
+  "道路": "story_chen2_set_2",
+  "阴谋": "story_hmau_set_2"
+ },
+ "char_v3/char_4081_warmy": {
+  "再见一面": "story_alanna_set_1",
+  "去咧嘴谷": "act16mini",
+  "夜晚荒漠上的鳞群": "story_ray_set_1",
+  "无忧梦呓": "act45side",
+  "月下舞者": "story_ray_set_2",
+  "未完的结局": "story_warmy_set_1",
+  "离解复合": "main_15"
+ },
+ "char_v3/char_4082_qiubai": {
+  "如冰碎雪融": "story_qiubai_set_1",
+  "春分": "act14mini",
+  "登临意": "act23side"
+ },
+ "char_v3/char_4083_chimes": {
+  "春分": "act14mini",
+  "落叶何归": "story_chimes_set_1",
+  "远方的雪": "story_pudd_set_1"
+ },
+ "char_v3/char_4087_ines": {
+  "巴别塔": "act33side",
+  "恶兆湍流": "main_13",
+  "惊霆无声": "main_12",
+  "慈悲灯塔": "main_14",
+  "我们明日见": "act18mini",
+  "生于黑夜": "act9d0",
+  "白纸黑字": "story_mitm_set_1"
+ },
+ "char_v3/char_4088_hodrer": {
+  "如我所见": "act8mini",
+  "恶兆湍流": "main_13",
+  "惊霆无声": "main_12",
+  "慈悲灯塔": "main_14",
+  "我们明日见": "act18mini",
+  "有始有终": "story_mitm_set_2",
+  "淬火尘霾": "main_11",
+  "生于黑夜": "act9d0",
+  "白纸黑字": "story_mitm_set_1",
+  "破碎日冕": "main_10",
+  "跃动的微光": "story_nymph_set_1"
+ },
+ "char_v3/char_4093_frston": {
+  "分身有术": "story_closur_set_1",
+  "孤星": "act25side",
+  "慈悲灯塔": "main_14",
+  "留下的人": "story_ceylon_set_2",
+  "离解复合": "main_15"
+ },
+ "char_v3/char_4098_vvana": {
+  "不写诗的诗人": "story_vvana_set_1",
+  "崔林特尔梅之金": "act29side",
+  "挣脱": "story_catap_set_1",
+  "长夜临光": "act13side"
+ },
+ "char_v3/char_4100_caper": {
+  "快乐之地": "story_caper_set_1"
+ },
+ "char_v3/char_4102_threye": {
+  "慈悲灯塔": "main_14",
+  "泰拉饭": "act36side",
+  "眠于树影之中": "act15mini"
+ },
+ "char_v3/char_4104_coldst": {
+  "一路顺风": "story_coldst_set_1",
+  "不义之财": "act28side",
+  "众生行记": "act42side",
+  "徽章": "story_jesca2_set_1"
+ },
+ "char_v3/char_4105_almond": {
+  "不义之财": "act28side",
+  "远航": "story_almond_set_1",
+  "驻足": "story_franka_set_2"
+ },
+ "char_v3/char_4106_bryota": {
+  "火山旅梦": "act27side",
+  "风情街的日与夜": "story_bryota_set_1"
+ },
+ "char_v3/char_4107_vrdant": {
+  "小草的呼喊": "story_vrdant_set_1"
+ },
+ "char_v3/char_4109_baslin": {
+  "众生行记": "act42side",
+  "崔林特尔梅之金": "act29side",
+  "晚霞下的演奏": "story_baslin_set_1",
+  "被折射的星光": "story_kaitou_set_1"
+ },
+ "char_v3/char_4110_delphn": {
+  "幻日": "story_siege_set_1",
+  "恶兆湍流": "main_13",
+  "惊霆无声": "main_12",
+  "慈悲灯塔": "main_14",
+  "我们明日见": "act18mini",
+  "追迹日落以西": "act37side"
+ },
+ "char_v3/char_4114_harold": {
+  "老兵的义肢": "story_harold_set_1",
+  "银心湖列车": "act30side",
+  "雪山降临1101": "act46side"
+ },
+ "char_v3/char_4116_blkkgt": {
+  "希瓦艾什的影子": "story_blackd_set_1",
+  "老兵的义肢": "story_harold_set_1",
+  "银心湖列车": "act30side",
+  "难猜的人": "story_svrash_set_1",
+  "雪山降临1101": "act46side",
+  "风雪过境": "act14side",
+  "骑士的旅程": "story_blkkgt_set_1"
+ },
+ "char_v3/char_4117_ray": {
+  "去咧嘴谷": "act16mini",
+  "夜晚荒漠上的鳞群": "story_ray_set_1",
+  "月下舞者": "story_ray_set_2",
+  "离解复合": "main_15"
+ },
+ "char_v3/char_4119_wanqin": {
+  "怀黍离": "act31side",
+  "谓我何求": "story_shu_set_1",
+  "问道": "story_wanqin_set_1"
+ },
+ "char_v3/char_411_tomimi": {
+  "以酒精之名！": "story_gvial2_set_1",
+  "启明": "story_astesi_set_1",
+  "她的一小步": "story_estell_set_1",
+  "密林悍将归来": "act12d0",
+  "崭新生活": "story_tomimi_set_1",
+  "理想城：长夏狂欢季": "act20side",
+  "被抗拒者": "story_hadiya_set_2"
+ },
+ "char_v3/char_4121_zuole": {
+  "将进酒": "act15side",
+  "怀黍离": "act31side",
+  "未尽篇章": "act11mini",
+  "登临意": "act23side",
+  "相见欢": "act40side",
+  "辞岁行": "act49side",
+  "镜中集": "act19mini"
+ },
+ "char_v3/char_4122_grabds": {
+  "怀黍离": "act31side",
+  "旧梦重温": "story_grabds_set_1",
+  "问道": "story_wanqin_set_1"
+ },
+ "char_v3/char_4123_ela": {
+  "“宛如初见”": "story_ela_set_1",
+  "梦醒时分": "story_fuze_set_1",
+  "水晶箭行动": "act32side",
+  "源石尘行动": "act17d0"
+ },
+ "char_v3/char_4124_iana": {
+  "探求明天": "story_iana_set_1",
+  "水晶箭行动": "act32side",
+  "源石尘行动": "act17d0"
+ },
+ "char_v3/char_4125_rdoc": {
+  "嗝尽所能": "story_tmslot_set_1",
+  "探求明天": "story_iana_set_1",
+  "梦醒时分": "story_fuze_set_1",
+  "模糊的面容": "story_rdoc_set_1",
+  "止痛药": "story_branch_set_1",
+  "水晶箭行动": "act32side",
+  "登临意": "act23side"
+ },
+ "char_v3/char_4126_fuze": {
+  "探求明天": "story_iana_set_1",
+  "梦醒时分": "story_fuze_set_1",
+  "水晶箭行动": "act32side"
+ },
+ "char_v3/char_4130_luton": {
+  "阳光映照之下": "story_luton_set_1"
+ },
+ "char_v3/char_4131_odda": {
+  "巴别塔": "act33side",
+  "慈悲灯塔": "main_14"
+ },
+ "char_v3/char_4132_ascln": {
+  "同行人": "story_ascln_set_1",
+  "如我所见": "act8mini",
+  "孤星": "act25side",
+  "巴别塔": "act33side",
+  "恶兆湍流": "main_13",
+  "惊霆无声": "main_12",
+  "慈悲灯塔": "main_14",
+  "淬火尘霾": "main_11",
+  "破碎日冕": "main_10",
+  "离解复合": "main_15",
+  "追迹日落以西": "act37side"
+ },
+ "char_v3/char_4133_logos": {
+  "你愿意吗": "story_huang_set_1",
+  "分身有术": "story_closur_set_1",
+  "姐妹": "story_lava_set_1",
+  "孤星": "act25side",
+  "巴别塔": "act33side",
+  "恶兆湍流": "main_13",
+  "惊霆无声": "main_12",
+  "慈悲灯塔": "main_14",
+  "我们明日见": "act18mini",
+  "淬火尘霾": "main_11",
+  "离解复合": "main_15"
+ },
+ "char_v3/char_4134_cetsyr": {
+  "你与时间同长": "story_cetsyr_set_1",
+  "慈悲灯塔": "main_14",
+  "相变临界": "main_17",
+  "离解复合": "main_15"
+ },
+ "char_v3/char_4136_phonor": {
+  "分身有术": "story_closur_set_1",
+  "河水流向眼睛": "story_phonor_set_1"
+ },
+ "char_v3/char_4137_udflow": {
+  "X103号模块": "story_udflow_set_1",
+  "生路": "act34side",
+  "离解复合": "main_15"
+ },
+ "char_v3/char_4138_narant": {
+  "何处寻宝藏": "story_narant_set_1",
+  "太阳甩在身后": "act35side"
+ },
+ "char_v3/char_4139_papyrs": {
+  "太阳甩在身后": "act35side",
+  "玻璃窗外": "story_papyrs_set_1"
+ },
+ "char_v3/char_4140_lasher": {
+  "太阳甩在身后": "act35side",
+  "遗失之物": "story_lasher_set_1"
+ },
+ "char_v3/char_4141_marcil": {
+  "泰拉饭": "act36side"
+ },
+ "char_v3/char_4143_sensi": {
+  "泰拉饭": "act36side"
+ },
+ "char_v3/char_4144_chilc": {
+  "泰拉饭": "act36side"
+ },
+ "char_v3/char_4145_ulpia": {
+  "X103号模块": "story_udflow_set_1",
+  "愚人号": "act17side",
+  "生路": "act34side"
+ },
+ "char_v3/char_4146_nymph": {
+  "心火": "story_nymph_set_2",
+  "有始有终": "story_mitm_set_2",
+  "熔炉“还魂”记": "act17mini",
+  "跃动的微光": "story_nymph_set_1"
+ },
+ "char_v3/char_4147_mitm": {
+  "有始有终": "story_mitm_set_2",
+  "熔炉“还魂”记": "act17mini",
+  "白纸黑字": "story_mitm_set_1",
+  "跃动的微光": "story_nymph_set_1"
+ },
+ "char_v3/char_4148_philae": {
+  "新生": "story_philae_set_1"
+ },
+ "char_v3/char_4151_tinman": {
+  "孤星": "act25side",
+  "慈悲灯塔": "main_14",
+  "最后一案": "story_tinman_set_1",
+  "未许之地": "act47side",
+  "熔炉“还魂”记": "act17mini",
+  "生路": "act34side"
+ },
+ "char_v3/char_4152_morphs": {
+  "无忧梦呓": "act45side",
+  "星星不愿入睡": "act56side"
+ },
+ "char_v3/char_4155_talr": {
+  "体面的本分": "story_talr_set_1",
+  "揭幕者们": "act38side"
+ },
+ "char_v3/char_415_flint": {
+  "合格的战士": "story_flint_set_1",
+  "密林悍将归来": "act12d0",
+  "英雄们的叙事诗": "story_erato_set_1"
+ },
+ "char_v3/char_4162_cathy": {
+  "啮合不良": "story_ironmn_set_1",
+  "惊霆无声": "main_12",
+  "慈悲灯塔": "main_14",
+  "我们明日见": "act18mini",
+  "日色温柔": "story_cathy_set_1",
+  "星星不愿入睡": "act56side",
+  "淬火尘霾": "main_11",
+  "追迹日落以西": "act37side"
+ },
+ "char_v3/char_4163_rosesa": {
+  "出苍白海": "act39side",
+  "梦想中的好生活": "story_rosesa_set_1"
+ },
+ "char_v3/char_4164_tecno": {
+  "共舞": "story_tecno_set_1",
+  "水晶箭行动": "act32side"
+ },
+ "char_v3/char_4165_ctrail": {
+  "迁徙前日": "story_ctrail_set_1"
+ },
+ "char_v3/char_4166_varkis": {
+  "雅赛努斯复仇记": "act48side"
+ },
+ "char_v3/char_416_zumama": {
+  "以酒精之名！": "story_gvial2_set_1",
+  "合格的战士": "story_flint_set_1",
+  "密林悍将归来": "act12d0",
+  "密林狂想": "story_zumama_set_1",
+  "泰拉饭": "act36side",
+  "理想城：长夏狂欢季": "act20side",
+  "装甲与重弩": "story_toddi_set_1"
+ },
+ "char_v3/char_4171_wulfen": {
+  "最后一次探险": "story_wulfen_set_1"
+ },
+ "char_v3/char_4172_xingzh": {
+  "回家": "story_xingzh_set_1",
+  "相见欢": "act40side",
+  "辞岁行": "act49side"
+ },
+ "char_v3/char_4173_nowell": {
+  "当我们人生开始时": "story_nowell_set_1",
+  "恶兆湍流": "main_13",
+  "我们明日见": "act18mini"
+ },
+ "char_v3/char_4177_brigid": {
+  "临行日": "story_brigid_set_1",
+  "挽歌燃烧殆尽": "act41side"
+ },
+ "char_v3/char_4178_alanna": {
+  "再见一面": "story_alanna_set_1",
+  "去咧嘴谷": "act16mini",
+  "夜晚荒漠上的鳞群": "story_ray_set_1",
+  "月下舞者": "story_ray_set_2",
+  "未完的结局": "story_warmy_set_1",
+  "离解复合": "main_15"
+ },
+ "char_v3/char_4179_monstr": {
+  "众生行记": "act42side",
+  "反常光谱": "main_16",
+  "如我所见": "act8mini",
+  "孤星": "act25side",
+  "局部坏死": "main_6",
+  "巴别塔": "act33side",
+  "恶兆湍流": "main_13",
+  "惊霆无声": "main_12",
+  "愚人号": "act17side",
+  "慈悲灯塔": "main_14",
+  "泰拉饭": "act36side",
+  "淬火尘霾": "main_11",
+  "火蓝之心": "act3d0",
+  "生路": "act34side",
+  "相变临界": "main_17",
+  "破碎日冕": "main_10",
+  "离解复合": "main_15",
+  "苦难摇篮": "main_7",
+  "追迹日落以西": "act37side",
+  "遗尘漫步": "act18d0",
+  "风暴瞭望": "main_9"
+ },
+ "char_v3/char_4182_oblvns": {
+  "无忧梦呓": "act45side"
+ },
+ "char_v3/char_4183_mortis": {
+  "无忧梦呓": "act45side"
+ },
+ "char_v3/char_4184_dolris": {
+  "无忧梦呓": "act45side"
+ },
+ "char_v3/char_4185_amoris": {
+  "无忧梦呓": "act45side"
+ },
+ "char_v3/char_4186_tmoris": {
+  "无忧梦呓": "act45side"
+ },
+ "char_v3/char_4187_graceb": {
+  "众生行记": "act42side",
+  "砸碎一抹微笑": "story_graceb_set_1"
+ },
+ "char_v3/char_4188_confes": {
+  "不是盥洗室！": "story_confes_set_1"
+ },
+ "char_v3/char_4191_tippi": {
+  "红丝绒": "act43side",
+  "获奖感言": "story_tippi_set_1"
+ },
+ "char_v3/char_4193_lemuen": {
+  "众生行记": "act42side",
+  "吾导先路": "act16side",
+  "在干净明亮的夜晚": "story_phenxi_set_2",
+  "改变中的不变": "story_angel_set_2",
+  "空想花庭": "act26side",
+  "铳声回响": "story_spuria_set_1",
+  "预备“先知”": "story_adnach_set_1",
+  "高楼之上": "story_mostma_set_1"
+ },
+ "char_v3/char_4194_rmixer": {
+  "乐园": "story_phenxi_set_1",
+  "众生行记": "act42side",
+  "在干净明亮的夜晚": "story_phenxi_set_2",
+  "月行水上": "act54side",
+  "砸碎一抹微笑": "story_graceb_set_1"
+ },
+ "char_v3/char_4195_radian": {
+  "反常光谱": "main_16",
+  "时间啊，向前！": "act55side",
+  "相变临界": "main_17",
+  "离解复合": "main_15"
+ },
+ "char_v3/char_4196_reckpr": {
+  "何须剑": "story_reckpr_set_1",
+  "怀黍离": "act31side",
+  "登临意": "act23side",
+  "辞岁行": "act49side",
+  "镜中集": "act19mini"
+ },
+ "char_v3/char_4198_christ": {
+  "“猫猫”": "story_nights_set_1",
+  "合作": "story_phatom_set_1",
+  "很久很久以前": "story_christ_set_1",
+  "红丝绒": "act43side",
+  "踏寻往昔之风": "act13d0"
+ },
+ "char_v3/char_4199_makiri": {
+  "墟": "act44side",
+  "好运相伴": "story_kichi_set_1",
+  "新茉莉酒馆": "story_makiri_set_1"
+ },
+ "char_v3/char_4202_haruka": {
+  "墟": "act44side"
+ },
+ "char_v3/char_4203_kichi": {
+  "墟": "act44side",
+  "好运相伴": "story_kichi_set_1"
+ },
+ "char_v3/char_4204_mantra": {
+  "反常光谱": "main_16",
+  "巴别塔": "act33side",
+  "无处不在": "story_mantra_set_1",
+  "时间啊，向前！": "act55side",
+  "离解复合": "main_15"
+ },
+ "char_v3/char_4207_branch": {
+  "反常光谱": "main_16",
+  "时间啊，向前！": "act55side",
+  "止痛药": "story_branch_set_1",
+  "相变临界": "main_17"
+ },
+ "char_v3/char_4208_wintim": {
+  "反常光谱": "main_16",
+  "覆录": "story_wintim_set_1"
+ },
+ "char_v3/char_420_flamtl": {
+  "像火一样燃烧": "story_flamtl_set_1",
+  "容身之所": "story_fartth_set_1",
+  "憧憬": "story_wildmn_set_1",
+  "日暮寻路": "act12mini",
+  "玛莉娅·临光": "act13d5",
+  "红松林": "act9mini",
+  "长夜临光": "act13side"
+ },
+ "char_v3/char_4211_snhunt": {
+  "射向群山的最后一箭": "story_snhunt_set_1",
+  "谢拉格假期": "story_halo2_set_1",
+  "雪山降临1101": "act46side"
+ },
+ "char_v3/char_4212_nasti": {
+  "孤星": "act25side",
+  "慈悲灯塔": "main_14",
+  "未许之地": "act47side",
+  "沃土": "story_demkni_set_1",
+  "生路": "act34side"
+ },
+ "char_v3/char_4213_skybx": {
+  "未许之地": "act47side",
+  "红气球，蓝气球": "story_skybx_set_1"
+ },
+ "char_v3/char_4214_cairn": {
+  "未许之地": "act47side"
+ },
+ "char_v3/char_4217_makoto": {
+  "月行水上": "act54side"
+ },
+ "char_v3/char_4218_aigis": {
+  "月行水上": "act54side"
+ },
+ "char_v3/char_4219_yukari": {
+  "月行水上": "act54side"
+ },
+ "char_v3/char_421_crow": {
+  "丛林症结": "act21mini",
+  "坚韧的羽毛": "story_crow_set_1",
+  "多索雷斯假日": "act12side"
+ },
+ "char_v3/char_4220_kormr": {
+  "月行水上": "act54side"
+ },
+ "char_v3/char_4221_ju": {
+  "奇石": "story_ju_set_1",
+  "辞岁行": "act49side"
+ },
+ "char_v3/char_4222_taraxa": {
+  "辞岁行": "act49side"
+ },
+ "char_v3/char_4223_botany": {
+  "人们，我们": "act51side",
+  "发声": "story_botany_set_1",
+  "时间啊，向前！": "act55side"
+ },
+ "char_v3/char_4224_turdus": {
+  "人们，我们": "act51side",
+  "号外！号外！": "story_turdus_set_1",
+  "时间啊，向前！": "act55side"
+ },
+ "char_v3/char_4228_closur": {
+  "不朽": "story_cast3_set_1",
+  "冷暖自知": "story_robin_set_1",
+  "分身有术": "story_closur_set_1",
+  "反常光谱": "main_16",
+  "同舟": "story_weedy_set_1",
+  "如我所见": "act8mini",
+  "密林悍将归来": "act12d0",
+  "巴别塔": "act33side",
+  "忍者之道": "story_yuki_set_1",
+  "怒号光明": "main_8",
+  "恶兆湍流": "main_13",
+  "惊霆无声": "main_12",
+  "慈悲灯塔": "main_14",
+  "我们明日见": "act18mini",
+  "我，即是“我”": "story_ghost_set_2",
+  "战地秘闻": "act4d0",
+  "数字问题": "story_snsant_set_1",
+  "有用无用": "story_windft_set_2",
+  "正义号竭诚为您服务！": "story_jnight_set_1",
+  "河水流向眼睛": "story_phonor_set_1",
+  "洪炉示岁": "act6d5",
+  "淬火尘霾": "main_11",
+  "满满的日程表": "story_otter_set_1",
+  "灯火序曲": "act7mini",
+  "炙热冲击！": "story_therex_set_1",
+  "生于黑夜": "act9d0",
+  "直到大地变成一颗酸橙": "act53side",
+  "相变临界": "main_17",
+  "破碎日冕": "main_10",
+  "离解复合": "main_15",
+  "良方": "story_hibisc_set_1",
+  "花期": "story_podego_set_1",
+  "苹果": "story_kroos_set_1",
+  "蓝色": "story_excu2_set_1",
+  "造物之心": "story_otter_set_2",
+  "锻造": "story_hpsts_set_1",
+  "长路至此": "story_kalts_set_1",
+  "风暴瞭望": "main_9",
+  "鲜花香水": "story_rope_set_1"
+ },
+ "char_v3/char_4229_aphris": {
+  "丛林症结": "act21mini"
+ },
+ "char_v3/char_422_aurora": {
+  "她所见": "story_aurora_set_1",
+  "风雪过境": "act14side"
+ },
+ "char_v3/char_4231_clemnt": {
+  "昨日海": "act52side",
+  "生路": "act34side"
+ },
+ "char_v3/char_4232_hbound": {
+  "昨日海": "act52side"
+ },
+ "char_v3/char_4234_pedro": {
+  "丛林症结": "act21mini"
+ },
+ "char_v3/char_4235_thumpy": {
+  "直到大地变成一颗酸橙": "act53side"
+ },
+ "char_v3/char_4236_tmslot": {
+  "嗝尽所能": "story_tmslot_set_1",
+  "直到大地变成一颗酸橙": "act53side"
+ },
+ "char_v3/char_4237_jcinta": {
+  "嗝尽所能": "story_tmslot_set_1",
+  "直到大地变成一颗酸橙": "act53side",
+  "破土而出": "story_jcinta_set_1"
+ },
+ "char_v3/char_423_blemsh": {
+  "心甘情愿": "story_blemsh_set_1",
+  "愚人号": "act17side",
+  "玛莉娅·临光": "act13d5",
+  "红松林": "act9mini",
+  "长夜临光": "act13side"
+ },
+ "char_v3/char_4240_roland": {
+  "星星不愿入睡": "act56side"
+ },
+ "char_v3/char_4241_renatu": {
+  "星星不愿入睡": "act56side",
+  "星空下的归途": "story_renatu_set_1"
+ },
+ "char_v3/char_4244_tocka": {
+  "人们，我们": "act51side",
+  "怒号光明": "main_8",
+  "时间啊，向前！": "act55side",
+  "相变临界": "main_17"
+ },
+ "char_v3/char_4245_alga": {
+  "人们，我们": "act51side",
+  "时间啊，向前！": "act55side"
+ },
+ "char_v3/char_4246_dminon": {
+  "无名尸": "story_dminon_set_1",
+  "时间啊，向前！": "act55side"
+ },
+ "char_v3/char_4247_oxi": {
+  "反常光谱": "main_16",
+  "命途": "story_helage_set_1",
+  "局部坏死": "main_6",
+  "异卵同生": "main_2",
+  "怒号光明": "main_8",
+  "急性衰竭": "main_4",
+  "恶兆湍流": "main_13",
+  "惊霆无声": "main_12",
+  "慈悲灯塔": "main_14",
+  "我们明日见": "act18mini",
+  "时间啊，向前！": "act55side",
+  "生于黑夜": "act9d0",
+  "相变临界": "main_17",
+  "破碎日冕": "main_10",
+  "苦难摇篮": "main_7",
+  "辞岁行": "act49side",
+  "风暴瞭望": "main_9",
+  "黑暗时代·上": "main_0",
+  "黑暗时代·下": "main_1"
+ },
+ "char_v3/char_426_billro": {
+  "保护者的本性": "story_billro_set_1",
+  "灯火序曲": "act7mini",
+  "黄沙归途": "story_beewax_set_1"
+ },
+ "char_v3/char_427_vigil": {
+  "一个没有家主的家族": "story_demetr_set_1",
+  "为你撑伞": "story_judge_set_1",
+  "十字路口": "act20mini",
+  "双刃剑": "story_vigil_set_2",
+  "叙拉古人": "act21side",
+  "揭幕者们": "act38side",
+  "未来将至": "story_vigil_set_1"
+ },
+ "char_v3/char_430_fartth": {
+  "像火一样燃烧": "story_flamtl_set_1",
+  "容身之所": "story_fartth_set_1",
+  "红松林": "act9mini",
+  "长夜临光": "act13side"
+ },
+ "char_v3/char_431_ashlok": {
+  "像火一样燃烧": "story_flamtl_set_1",
+  "决斗": "story_ashlok_set_1",
+  "容身之所": "story_fartth_set_1",
+  "日暮寻路": "act12mini",
+  "玛莉娅·临光": "act13d5",
+  "红松林": "act9mini",
+  "长夜临光": "act13side"
+ },
+ "char_v3/char_433_windft": {
+  "有用无用": "story_windft_set_2",
+  "老工厂里的一支舞": "story_windft_set_1"
+ },
+ "char_v3/char_436_whispr": {
+  "合作": "story_phatom_set_1",
+  "雨落之前": "story_whispr_set_1"
+ },
+ "char_v3/char_437_mizuki": {
+  "多索雷斯假日": "act12side",
+  "第五类接触": "story_mizuki_set_1"
+ },
+ "char_v3/char_440_pinecn": {
+  "从头来过": "story_pinecn_set_2",
+  "孤岛风云": "act15d0",
+  "展信好": "story_pinecn_set_1",
+  "走出那条长长的走廊": "story_bibeak_set_2"
+ },
+ "char_v3/char_445_wscoot": {
+  "只待天明": "story_wscoot_set_1"
+ },
+ "char_v3/char_446_aroma": {
+  "入职邀请": "story_aroma_set_1"
+ },
+ "char_v3/char_449_glider": {
+  "失去的时光": "story_melnte_set_1",
+  "无伤通关": "story_kirara_set_2",
+  "暗境求生": "story_lionhd_set_1",
+  "苦涩的根茎": "story_glider_set_1",
+  "雨落之前": "story_whispr_set_1"
+ },
+ "char_v3/char_451_robin": {
+  "冷暖自知": "story_robin_set_1",
+  "孤岛风云": "act15d0",
+  "雨落之前": "story_whispr_set_1"
+ },
+ "char_v3/char_452_bstalk": {
+  "呼唤荒野": "story_bstalk_set_1",
+  "拂晓的乐声": "story_ctable_set_2",
+  "改建计划": "story_flower_set_1",
+  "此地之外": "act15d5",
+  "飞进窗的羽兽": "story_ctable_set_1"
+ },
+ "char_v3/char_455_nothin": {
+  "将进酒": "act15side",
+  "画中人": "act16d5",
+  "落水人": "story_nothin_set_1",
+  "蒙眬": "story_kroos2_set_1"
+ },
+ "char_v3/char_456_ash": {
+  "团队坚盾": "story_blitz_set_1",
+  "旅伴": "story_ash_set_1",
+  "水晶箭行动": "act32side",
+  "源石尘行动": "act17d0"
+ },
+ "char_v3/char_457_blitz": {
+  "团队坚盾": "story_blitz_set_1",
+  "探求明天": "story_iana_set_1",
+  "梦醒时分": "story_fuze_set_1",
+  "水晶箭行动": "act32side",
+  "源石尘行动": "act17d0"
+ },
+ "char_v3/char_458_rfrost": {
+  "团队坚盾": "story_blitz_set_1",
+  "寻乡": "story_rfrost_set_1",
+  "水晶箭行动": "act32side",
+  "源石尘行动": "act17d0"
+ },
+ "char_v3/char_459_tachak": {
+  "一如既往": "story_tachak_set_1",
+  "团队坚盾": "story_blitz_set_1",
+  "探求明天": "story_iana_set_1",
+  "水晶箭行动": "act32side",
+  "源石尘行动": "act17d0"
+ },
+ "char_v3/char_464_cement": {
+  "矿井里的太阳": "story_cement_set_1"
+ },
+ "char_v3/char_466_qanik": {
+  "风雪代为传达": "story_qanik_set_1"
+ },
+ "char_v3/char_469_indigo": {
+  "灯火序曲": "act7mini",
+  "硬核饮品": "story_indigo_set_1"
+ },
+ "char_v3/char_472_pasngr": {
+  "致命诱惑": "story_sesa_set_1",
+  "遗尘漫步": "act18d0"
+ },
+ "char_v3/char_473_mberry": {
+  "将进酒": "act15side",
+  "平安祈愿": "story_mberry_set_1",
+  "昔日重现": "story_mint_set_1",
+  "春分": "act14mini",
+  "涓滴亦江流": "story_finlpp_set_1",
+  "荒地生灵": "story_blkngt_set_1",
+  "赏金猎人转行后": "story_blkngt_set_2"
+ },
+ "char_v3/char_474_glady": {
+  "失水症": "story_glady_set_1",
+  "愚人号": "act17side",
+  "慈悲灯塔": "main_14",
+  "我，即是“我”": "story_ghost_set_2",
+  "昨日海": "act52side",
+  "生路": "act34side",
+  "第五类接触": "story_mizuki_set_1",
+  "自我": "story_ghost2_set_1",
+  "覆潮之下": "act18d3"
+ },
+ "char_v3/char_475_akafyu": {
+  "异乡剑士": "story_akafyu_set_1",
+  "无伤通关": "story_kirara_set_2",
+  "隐藏结局": "story_kirara_set_1"
+ },
+ "char_v3/char_476_blkngt": {
+  "将进酒": "act15side",
+  "荒地生灵": "story_blkngt_set_1",
+  "赏金猎人转行后": "story_blkngt_set_2"
+ },
+ "char_v3/char_478_kirara": {
+  "夜游船": "story_lolxh_set_1",
+  "无伤通关": "story_kirara_set_2",
+  "灯火序曲": "act7mini",
+  "隐藏结局": "story_kirara_set_1",
+  "鵺切的故事": "story_utage_set_2"
+ },
+ "char_v3/char_479_sleach": {
+  "一双羽兽": "story_sleach_set_1",
+  "风暴瞭望": "main_9",
+  "鬓旁的花": "story_sleach_set_2"
+ },
+ "char_v3/char_484_robrta": {
+  "入职邀请": "story_aroma_set_1",
+  "挽歌": "story_robrta_set_1"
+ },
+ "char_v3/char_485_pallas": {
+  "树犹如此": "story_flower_set_2",
+  "灯火序曲": "act7mini",
+  "英雄们的叙事诗": "story_erato_set_1",
+  "雅赛努斯复仇记": "act48side"
+ },
+ "char_v3/char_486_takila": {
+  "丛林症结": "act21mini",
+  "坚韧的羽毛": "story_crow_set_1",
+  "多索雷斯假日": "act12side",
+  "尖刺的滋味": "story_takila_set_1",
+  "水晶箭行动": "act32side",
+  "第五类接触": "story_mizuki_set_1"
+ },
+ "char_v3/char_487_bobb": {
+  "谁与同行": "story_bobb_set_1",
+  "追迹日落以西": "act37side"
+ },
+ "char_v3/char_488_buildr": {
+  "复还的羽兽": "story_buildr_set_1",
+  "幸运口味冰激凌": "story_buildr_set_2",
+  "火山旅梦": "act27side"
+ },
+ "char_v3/char_489_serum": {
+  "蚀清的工牌": "story_serum_set_1"
+ },
+ "char_v3/char_491_humus": {
+  "荒地巧匠": "story_humus_set_1"
+ },
+ "char_v3/char_492_quercu": {
+  "生命的萌芽": "story_quercu_set_2",
+  "终途": "story_quercu_set_1",
+  "阴云火花": "act10mini"
+ },
+ "char_v3/char_493_firwhl": {
+  "独行之人": "story_firwhl_set_1"
+ },
+ "char_v3/char_494_vendla": {
+  "恶兆湍流": "main_13",
+  "新东西": "story_vendla_set_1"
+ },
+ "char_v3/char_496_wildmn": {
+  "像火一样燃烧": "story_flamtl_set_1",
+  "容身之所": "story_fartth_set_1",
+  "憧憬": "story_wildmn_set_1",
+  "正义号竭诚为您服务！": "story_jnight_set_1",
+  "红松林": "act9mini",
+  "长夜临光": "act13side"
+ },
+ "char_v3/char_497_ctable": {
+  "拂晓的乐声": "story_ctable_set_2",
+  "飞进窗的羽兽": "story_ctable_set_1"
+ },
+ "char_v3/char_498_inside": {
+  "众生行记": "act42side",
+  "吾导先路": "act16side",
+  "圣城晚照": "story_glaze_set_1",
+  "机密任务": "story_inside_set_1",
+  "空想花庭": "act26side"
+ },
+ "char_v3/char_499_kaitou": {
+  "被折射的星光": "story_kaitou_set_1"
+ },
+ "char_v3/char_500_noirc": {
+  "如我所见": "act8mini",
+  "授刀": "story_nblade_set_1",
+  "深暗之梦": "story_plosis_set_1",
+  "甲板另一侧": "story_noirc_set_1",
+  "落叶逐火": "act24side"
+ },
+ "char_v3/char_501_durin": {
+  "午休时间": "story_durin_set_1",
+  "授刀": "story_nblade_set_1"
+ },
+ "char_v3/char_502_nblade": {
+  "如我所见": "act8mini",
+  "授刀": "story_nblade_set_1",
+  "落叶逐火": "act24side"
+ },
+ "char_v3/char_503_rang": {
+  "一些选择": "story_12fce_set_1",
+  "午休时间": "story_durin_set_1",
+  "授刀": "story_nblade_set_1",
+  "深暗之梦": "story_plosis_set_1",
+  "源石尘行动": "act17d0"
+ },
+ "char_v3/char_509_acast": {
+  "姐妹": "story_lava_set_1",
+  "巴别塔": "act33side",
+  "怒号光明": "main_8",
+  "慈悲灯塔": "main_14",
+  "看护": "story_lava_set_2",
+  "离解复合": "main_15"
+ },
+ "char_v3/char_510_amedic": {
+  "慈悲灯塔": "main_14",
+  "相变临界": "main_17",
+  "相见欢": "act40side",
+  "离解复合": "main_15",
+  "长夜临光": "act13side"
+ },
+ "char_v3/char_609_acguad": {
+  "慈悲灯塔": "main_14",
+  "离解复合": "main_15",
+  "银心湖列车": "act30side",
+  "雪山降临1101": "act46side",
+  "风雪过境": "act14side"
+ },
+ "char_v3/char_610_acfend": {
+  "你愿意吗": "story_huang_set_1",
+  "分身有术": "story_closur_set_1",
+  "小队的盾牌": "story_beagle_set_1",
+  "河水流向眼睛": "story_phonor_set_1",
+  "相变临界": "main_17",
+  "相见欢": "act40side",
+  "离解复合": "main_15",
+  "绿野幻梦": "act19side"
+ },
+ "char_v3/char_611_acnipe": {
+  "源石尘行动": "act17d0",
+  "离解复合": "main_15",
+  "缄默": "story_mantic_set_1"
+ },
+ "char_v3/char_615_acspec": {
+  "恶兆湍流": "main_13",
+  "惊霆无声": "main_12",
+  "慈悲灯塔": "main_14",
+  "我们明日见": "act18mini",
+  "河水流向眼睛": "story_phonor_set_1",
+  "淬火尘霾": "main_11",
+  "破碎日冕": "main_10",
+  "离解复合": "main_15",
+  "风暴瞭望": "main_9"
+ },
+ "char_v3/extended_char_0050ab": {
+  "叙拉古人": "act21side",
+  "揭幕者们": "act38side"
+ },
+ "char_v3/extended_char_036fb9": {
+  "理想城：长夏狂欢季": "act20side"
+ },
+ "char_v3/extended_char_04c892": {
+  "最后一案": "story_tinman_set_1"
+ },
+ "char_v3/extended_char_0565a2": {
+  "绿野幻梦": "act19side"
+ },
+ "char_v3/extended_char_0c1da6": {
+  "未尽篇章": "act11mini",
+  "银心湖列车": "act30side",
+  "雪山降临1101": "act46side",
+  "风雪过境": "act14side"
+ },
+ "char_v3/extended_char_1c8651": {
+  "巴别塔": "act33side"
+ },
+ "char_v3/extended_char_292b3c": {
+  "反常光谱": "main_16",
+  "时间啊，向前！": "act55side",
+  "相变临界": "main_17"
+ },
+ "char_v3/extended_char_2cc593": {
+  "密林狂想": "story_zumama_set_1",
+  "理想城：长夏狂欢季": "act20side",
+  "长夏未尽": "story_malist_set_1"
+ },
+ "char_v3/extended_char_312d56": {
+  "吾导先路": "act16side"
+ },
+ "char_v3/extended_char_336509": {
+  "何处是我朋友的家": "story_doroth_set_1",
+  "孤星": "act25side",
+  "慈悲灯塔": "main_14",
+  "未许之地": "act47side",
+  "绿野幻梦": "act19side"
+ },
+ "char_v3/extended_char_36ed71": {
+  "绿野幻梦": "act19side"
+ },
+ "char_v3/extended_char_371d32": {
+  "崔林特尔梅之金": "act29side"
+ },
+ "char_v3/extended_char_431263": {
+  "沃伦姆德的薄暮": "act11d0"
+ },
+ "char_v3/extended_char_503ab3": {
+  "体面的本分": "story_talr_set_1",
+  "揭幕者们": "act38side"
+ },
+ "char_v3/extended_char_55896c": {
+  "一个没有家主的家族": "story_demetr_set_1",
+  "叙拉古人": "act21side",
+  "未来将至": "story_vigil_set_1"
+ },
+ "char_v3/extended_char_5892e6": {
+  "孤星": "act25side",
+  "无根之雨": "story_mlyss_set_1",
+  "未许之地": "act47side",
+  "沃土": "story_demkni_set_1"
+ },
+ "char_v3/extended_char_5ad787": {
+  "昨日已死": "story_tanya_set_1",
+  "空想花庭": "act26side"
+ },
+ "char_v3/extended_char_60fa2e": {
+  "崔林特尔梅之金": "act29side"
+ },
+ "char_v3/extended_char_64b5c2": {
+  "崔林特尔梅之金": "act29side",
+  "空想花庭": "act26side"
+ },
+ "char_v3/extended_char_68764b": {
+  "人们，我们": "act51side",
+  "时间啊，向前！": "act55side",
+  "相变临界": "main_17"
+ },
+ "char_v3/extended_char_6a2d01": {
+  "相变临界": "main_17"
+ },
+ "char_v3/extended_char_7aec75": {
+  "以酒精之名！": "story_gvial2_set_1",
+  "墨迹已落": "story_bgsnow_set_1",
+  "密林狂想": "story_zumama_set_1",
+  "理想城：长夏狂欢季": "act20side",
+  "长夏未尽": "story_malist_set_1"
+ },
+ "char_v3/extended_char_7d359f": {
+  "无处不在": "story_mantra_set_1"
+ },
+ "char_v3/extended_char_80eacc": {
+  "崔林特尔梅之金": "act29side"
+ },
+ "char_v3/extended_char_8af9ec": {
+  "人们，我们": "act51side",
+  "反常光谱": "main_16",
+  "怒号光明": "main_8",
+  "时间啊，向前！": "act55side",
+  "相变临界": "main_17",
+  "遗尘漫步": "act18d0"
+ },
+ "char_v3/extended_char_8e4131": {
+  "独家访谈": "story_sophia_set_1",
+  "玛莉娅·临光": "act13d5",
+  "长夜临光": "act13side"
+ },
+ "char_v3/extended_char_91b78b": {
+  "孤星": "act25side",
+  "留下的人": "story_ceylon_set_2"
+ },
+ "char_v3/extended_char_96e16f": {
+  "月行水上": "act54side"
+ },
+ "char_v3/extended_char_9b0a87": {
+  "幻日": "story_siege_set_1",
+  "慈悲灯塔": "main_14",
+  "淬火尘霾": "main_11",
+  "破碎日冕": "main_10",
+  "追迹日落以西": "act37side"
+ },
+ "char_v3/extended_char_9d2b63": {
+  "“宛如初见”": "story_ela_set_1",
+  "水晶箭行动": "act32side"
+ },
+ "char_v3/extended_char_9efa34": {
+  "丛林症结": "act21mini",
+  "坚韧的羽毛": "story_crow_set_1",
+  "多索雷斯假日": "act12side",
+  "尖刺的滋味": "story_takila_set_1",
+  "水晶箭行动": "act32side",
+  "道路": "story_chen2_set_2"
+ },
+ "char_v3/extended_char_Ace": {
+  "你愿意吗": "story_huang_set_1",
+  "同行人": "story_ascln_set_1",
+  "如我所见": "act8mini",
+  "孤星": "act25side",
+  "局部坏死": "main_6",
+  "巴别塔": "act33side",
+  "慈悲灯塔": "main_14",
+  "相见欢": "act40side",
+  "黑暗时代·上": "main_0",
+  "黑暗时代·下": "main_1"
+ },
+ "char_v3/extended_char_Alty": {
+  "密林悍将归来": "act12d0",
+  "愚人号": "act17side",
+  "火蓝之心": "act3d0"
+ },
+ "char_v3/extended_char_Aya": {
+  "密林悍将归来": "act12d0",
+  "愚人号": "act17side",
+  "火蓝之心": "act3d0"
+ },
+ "char_v3/extended_char_D.D.D.": {
+  "多索雷斯假日": "act12side",
+  "火蓝之心": "act3d0"
+ },
+ "char_v3/extended_char_Dijkstra": {
+  "风暴瞭望": "main_9"
+ },
+ "char_v3/extended_char_Guard": {
+  "怒号光明": "main_8",
+  "恶兆湍流": "main_13",
+  "苦难摇篮": "main_7",
+  "阴云火花": "act10mini",
+  "风暴瞭望": "main_9"
+ },
+ "char_v3/extended_char_Outcast": {
+  "慈悲灯塔": "main_14",
+  "芦苇之心": "story_sddrag_set_1",
+  "风暴瞭望": "main_9"
+ },
+ "char_v3/extended_char_Scout": {
+  "命途": "story_helage_set_1",
+  "如我所见": "act8mini",
+  "孤星": "act25side",
+  "局部坏死": "main_6",
+  "巴别塔": "act33side",
+  "战地秘闻": "act4d0",
+  "生于黑夜": "act9d0",
+  "相见欢": "act40side",
+  "苦难摇篮": "main_7"
+ },
+ "char_v3/extended_char_a0a860": {
+  "就任前夕": "story_swire_set_1",
+  "火山旅梦": "act27side"
+ },
+ "char_v3/extended_char_a460c5": {
+  "以酒精之名！": "story_gvial2_set_1",
+  "理想城：长夏狂欢季": "act20side",
+  "长夏未尽": "story_malist_set_1"
+ },
+ "char_v3/extended_char_a790d6": {
+  "泡影苍霆": "act50side"
+ },
+ "char_v3/extended_char_a_bu_na": {
+  "红丝绒": "act43side"
+ },
+ "char_v3/extended_char_a_de_song_zhang_lao": {
+  "雪山降临1101": "act46side"
+ },
+ "char_v3/extended_char_a_er_bei_ta": {
+  "雪山降临1101": "act46side"
+ },
+ "char_v3/extended_char_a_er_wa": {
+  "一面墙": "story_acdrop_set_1",
+  "丛林症结": "act21mini"
+ },
+ "char_v3/extended_char_a_fa": {
+  "一鼓作气": "story_chen_set_1",
+  "抉择过后": "story_hsguma_set_1",
+  "靶向药物": "main_5"
+ },
+ "char_v3/extended_char_a_ge_la_ya": {
+  "时间啊，向前！": "act55side"
+ },
+ "char_v3/extended_char_a_ge_ni_er": {
+  "众生行记": "act42side",
+  "叙拉古人": "act21side",
+  "揭幕者们": "act38side"
+ },
+ "char_v3/extended_char_a_kui_la": {
+  "昨日海": "act52side"
+ },
+ "char_v3/extended_char_a_li_na": {
+  "怒号光明": "main_8",
+  "时间啊，向前！": "act55side"
+ },
+ "char_v3/extended_char_a_ma_ya": {
+  "愚人号": "act17side",
+  "直到灯火明亮": "story_lumen_set_1"
+ },
+ "char_v3/extended_char_a_mi": {
+  "第一道伤疤": "story_rfalcn_set_2"
+ },
+ "char_v3/extended_char_a_mo_si": {
+  "众生行记": "act42side"
+ },
+ "char_v3/extended_char_a_nie_sai": {
+  "与人共舞": "story_lunacu_set_1",
+  "揭幕者们": "act38side"
+ },
+ "char_v3/extended_char_a_qi": {
+  "星星不愿入睡": "act56side",
+  "星空下的归途": "story_renatu_set_1"
+ },
+ "char_v3/extended_char_a_sen": {
+  "抉择过后": "story_hsguma_set_1"
+ },
+ "char_v3/extended_char_a_shen_dun": {
+  "直到大地变成一颗酸橙": "act53side"
+ },
+ "char_v3/extended_char_a_shi": {
+  "纯属意外": "story_gdglow_set_1",
+  "阴云火花": "act10mini"
+ },
+ "char_v3/extended_char_a_si_pa_qi_ya": {
+  "太阳甩在身后": "act35side"
+ },
+ "char_v3/extended_char_a_wei_tu_si": {
+  "生路": "act34side"
+ },
+ "char_v3/extended_char_a_xiang": {
+  "抉择过后": "story_hsguma_set_1"
+ },
+ "char_v3/extended_char_a_ya_ji": {
+  "太阳甩在身后": "act35side"
+ },
+ "char_v3/extended_char_a_ya_ni": {
+  "太阳甩在身后": "act35side"
+ },
+ "char_v3/extended_char_a_yin": {
+  "蒙眬": "story_kroos2_set_1"
+ },
+ "char_v3/extended_char_abcfc3": {
+  "时间啊，向前！": "act55side",
+  "相变临界": "main_17"
+ },
+ "char_v3/extended_char_ae4e60": {
+  "幻日": "story_siege_set_1",
+  "恶兆湍流": "main_13",
+  "慈悲灯塔": "main_14",
+  "我们明日见": "act18mini",
+  "淬火尘霾": "main_11",
+  "追迹日落以西": "act37side"
+ },
+ "char_v3/extended_char_af1722": {
+  "心火": "story_nymph_set_2"
+ },
+ "char_v3/extended_char_ai_da": {
+  "X103号模块": "story_udflow_set_1"
+ },
+ "char_v3/extended_char_ai_de_sen": {
+  "从头来过": "story_pinecn_set_2"
+ },
+ "char_v3/extended_char_ai_guo_zhe": {
+  "命途": "story_helage_set_1",
+  "局部坏死": "main_6",
+  "怒号光明": "main_8",
+  "急性衰竭": "main_4",
+  "战地秘闻": "act4d0",
+  "时间啊，向前！": "act55side",
+  "生于黑夜": "act9d0",
+  "苦难摇篮": "main_7"
+ },
+ "char_v3/extended_char_ai_ke_ti_er_ni_er": {
+  "慈悲灯塔": "main_14",
+  "眠于树影之中": "act15mini"
+ },
+ "char_v3/extended_char_ai_li_nuo": {
+  "我们明日见": "act18mini",
+  "追迹日落以西": "act37side"
+ },
+ "char_v3/extended_char_ai_lun_dai_er": {
+  "空想花庭": "act26side"
+ },
+ "char_v3/extended_char_ai_ma": {
+  "挽歌燃烧殆尽": "act41side",
+  "鬓旁的花": "story_sleach_set_2"
+ },
+ "char_v3/extended_char_ai_mang_jia_de": {
+  "众生行记": "act42side",
+  "崔林特尔梅之金": "act29side",
+  "恶兆湍流": "main_13",
+  "惊霆无声": "main_12",
+  "慈悲灯塔": "main_14",
+  "有始有终": "story_mitm_set_2",
+  "熔炉“还魂”记": "act17mini"
+ },
+ "char_v3/extended_char_ai_si_ta_la": {
+  "空想花庭": "act26side"
+ },
+ "char_v3/extended_char_an_de_lie": {
+  "乌萨斯的孩子们": "act10d5",
+  "生于黑夜": "act9d0",
+  "阴云火花": "act10mini"
+ },
+ "char_v3/extended_char_an_dong_ni_ao": {
+  "失水症": "story_glady_set_1",
+  "揭幕者们": "act38side",
+  "此地之外": "act15d5"
+ },
+ "char_v3/extended_char_an_duo_en": {
+  "众生行记": "act42side",
+  "吾导先路": "act16side",
+  "在干净明亮的夜晚": "story_phenxi_set_2"
+ },
+ "char_v3/extended_char_an_na_si_ta_xi_ao": {
+  "出苍白海": "act39side"
+ },
+ "char_v3/extended_char_an_ni": {
+  "灯火序曲": "act7mini",
+  "简单的愿望": "story_bena_set_1"
+ },
+ "char_v3/extended_char_an_ni_ta": {
+  "泰拉饭": "act36side",
+  "覆潮之下": "act18d3"
+ },
+ "char_v3/extended_char_an_tuo": {
+  "沃伦姆德的薄暮": "act11d0"
+ },
+ "char_v3/extended_char_an_tuo_sha": {
+  "人们，我们": "act51side",
+  "怪物": "story_bldsk_set_1",
+  "时间啊，向前！": "act55side"
+ },
+ "char_v3/extended_char_ang_si_te": {
+  "老同学": "story_skfire_set_1",
+  "阴云火花": "act10mini"
+ },
+ "char_v3/extended_char_ao_bi_na": {
+  "不写诗的诗人": "story_vvana_set_1"
+ },
+ "char_v3/extended_char_ao_ke_fen": {
+  "源石尘行动": "act17d0"
+ },
+ "char_v3/extended_char_ao_ke_li": {
+  "未许之地": "act47side"
+ },
+ "char_v3/extended_char_ao_lie_ge": {
+  "时间啊，向前！": "act55side",
+  "相变临界": "main_17"
+ },
+ "char_v3/extended_char_ao_lu_si": {
+  "出苍白海": "act39side",
+  "昨日海": "act52side",
+  "空想花庭": "act26side"
+ },
+ "char_v3/extended_char_ao_lun": {
+  "吾导先路": "act16side",
+  "离解复合": "main_15",
+  "空想花庭": "act26side",
+  "追迹日落以西": "act37side"
+ },
+ "char_v3/extended_char_ao_luo_la": {
+  "众生行记": "act42side",
+  "砸碎一抹微笑": "story_graceb_set_1"
+ },
+ "char_v3/extended_char_ao_ni_la": {
+  "时间啊，向前！": "act55side"
+ },
+ "char_v3/extended_char_b08aae": {
+  "崖上之心": "story_slchan_set_1",
+  "银心湖列车": "act30side",
+  "雪山降临1101": "act46side",
+  "风雪过境": "act14side"
+ },
+ "char_v3/extended_char_b6a906": {
+  "吾导先路": "act16side",
+  "未尽篇章": "act11mini",
+  "银心湖列车": "act30side",
+  "雪山降临1101": "act46side",
+  "风雪过境": "act14side"
+ },
+ "char_v3/extended_char_b9a6cf": {
+  "空想花庭": "act26side"
+ },
+ "char_v3/extended_char_ba_dun": {
+  "孤岛风云": "act15d0",
+  "直到大地变成一颗酸橙": "act53side"
+ },
+ "char_v3/extended_char_ba_lie_luo": {
+  "丛林症结": "act21mini"
+ },
+ "char_v3/extended_char_ba_ni_te": {
+  "直到大地变成一颗酸橙": "act53side"
+ },
+ "char_v3/extended_char_ba_pu_luo_wei_qi": {
+  "人们，我们": "act51side"
+ },
+ "char_v3/extended_char_bai_e": {
+  "孤灯": "story_ebnhlz_set_1",
+  "尘影余音": "act18side"
+ },
+ "char_v3/extended_char_bai_e_de_ye_ye": {
+  "尘影余音": "act18side"
+ },
+ "char_v3/extended_char_bai_jin": {
+  "镜中集": "act19mini"
+ },
+ "char_v3/extended_char_bai_sheng_ming": {
+  "落叶逐火": "act24side"
+ },
+ "char_v3/extended_char_bai_sheng_yi_gang": {
+  "落叶逐火": "act24side"
+ },
+ "char_v3/extended_char_bai_song_de_guan_jia": {
+  "喧闹法则": "act5d0"
+ },
+ "char_v3/extended_char_ban_jie_ming_yi_yuan": {
+  "女巫夜话": "story_nights_set_2"
+ },
+ "char_v3/extended_char_ban_mi_luo": {
+  "泡影苍霆": "act50side"
+ },
+ "char_v3/extended_char_bao_bao": {
+  "出苍白海": "act39side"
+ },
+ "char_v3/extended_char_bao_wu_jia": {
+  "泡影苍霆": "act50side"
+ },
+ "char_v3/extended_char_bei_er_de": {
+  "巨轮之下": "story_morgan_set_1",
+  "惊霆无声": "main_12",
+  "慈悲灯塔": "main_14",
+  "脚步不停": "story_dagda_set_1",
+  "追迹日落以西": "act37side"
+ },
+ "char_v3/extended_char_bei_he_nu": {
+  "雅赛努斯复仇记": "act48side"
+ },
+ "char_v3/extended_char_bei_luo_ni_cun_zhang": {
+  "踏寻往昔之风": "act13d0"
+ },
+ "char_v3/extended_char_bei_xi_man": {
+  "阴云火花": "act10mini"
+ },
+ "char_v3/extended_char_ben_ni": {
+  "不义之财": "act28side"
+ },
+ "char_v3/extended_char_bi_de_man": {
+  "沃伦姆德的薄暮": "act11d0"
+ },
+ "char_v3/extended_char_bi_en": {
+  "纯属意外": "story_gdglow_set_1",
+  "阴云火花": "act10mini"
+ },
+ "char_v3/extended_char_bian_xing_zhe_ji_qun": {
+  "恶兆湍流": "main_13",
+  "惊霆无声": "main_12",
+  "慈悲灯塔": "main_14",
+  "淬火尘霾": "main_11",
+  "破碎日冕": "main_10"
+ },
+ "char_v3/extended_char_bian_xing_zhe_wang_ting_xin_shi": {
+  "破碎日冕": "main_10"
+ },
+ "char_v3/extended_char_bie_ge_lei": {
+  "尘影余音": "act18side",
+  "崔林特尔梅之金": "act29side"
+ },
+ "char_v3/extended_char_bo_de": {
+  "火山旅梦": "act27side"
+ },
+ "char_v3/extended_char_bo_shi": {
+  "“猫猫”": "story_nights_set_1",
+  "一个涂鸦": "story_medic2_set_1",
+  "不朽": "story_cast3_set_1",
+  "乌萨斯的孩子们": "act10d5",
+  "二次呼吸": "main_3",
+  "任务报告填写指南": "story_myrtle_set_1",
+  "众生行记": "act42side",
+  "你与时间同长": "story_cetsyr_set_1",
+  "分身有术": "story_closur_set_1",
+  "勤勉之人": "story_sidero_set_1",
+  "午间逸话": "act7d5",
+  "去咧嘴谷": "act16mini",
+  "反常光谱": "main_16",
+  "合格的战士": "story_flint_set_1",
+  "同行人": "story_ascln_set_1",
+  "坚固的冰": "story_svrash_set_2",
+  "好久不见": "act13mini",
+  "如我所见": "act8mini",
+  "孤星": "act25side",
+  "安身之处": "story_clour_set_1",
+  "密林悍将归来": "act12d0",
+  "局部坏死": "main_6",
+  "巴别塔": "act33side",
+  "异卵同生": "main_2",
+  "往日的象征": "story_franka_set_1",
+  "忍者之道": "story_yuki_set_1",
+  "怒号光明": "main_8",
+  "急性衰竭": "main_4",
+  "恶兆湍流": "main_13",
+  "惊霆无声": "main_12",
+  "慈悲灯塔": "main_14",
+  "我们明日见": "act18mini",
+  "我，即是“我”": "story_ghost_set_2",
+  "战地秘闻": "act4d0",
+  "撰写光明": "story_greyy2_set_1",
+  "改建计划": "story_flower_set_1",
+  "时间啊，向前！": "act55side",
+  "月行水上": "act54side",
+  "梦中过往": "story_gravel_set_1",
+  "没写收件人的包裹": "story_aglina_set_1",
+  "泡沫": "story_platnm_set_1",
+  "泰拉饭": "act36side",
+  "洪炉示岁": "act6d5",
+  "淬火尘霾": "main_11",
+  "火蓝之心": "act3d0",
+  "灯火序曲": "act7mini",
+  "炙热冲击！": "story_therex_set_1",
+  "生于黑夜": "act9d0",
+  "生路": "act34side",
+  "甲板另一侧": "story_noirc_set_1",
+  "直到大地变成一颗酸橙": "act53side",
+  "相变临界": "main_17",
+  "破碎日冕": "main_10",
+  "离解复合": "main_15",
+  "第五类接触": "story_mizuki_set_1",
+  "绿野幻梦": "act19side",
+  "缄默": "story_mantic_set_1",
+  "编织来日": "story_aosta_set_1",
+  "缺失的陪伴": "story_sunbr_set_1",
+  "自有一“派”": "story_savage_set_2",
+  "芦苇之心": "story_sddrag_set_1",
+  "苦难摇篮": "main_7",
+  "英雄们的叙事诗": "story_erato_set_1",
+  "荒地生灵": "story_blkngt_set_1",
+  "蓝色": "story_excu2_set_1",
+  "蚀清的工牌": "story_serum_set_1",
+  "触不可及": "story_bluep_set_1",
+  "走吧，走吧": "story_glassb_set_1",
+  "踏寻往昔之风": "act13d0",
+  "远大理想": "story_falco_set_1",
+  "遗尘漫步": "act18d0",
+  "银心湖列车": "act30side",
+  "长夏未尽": "story_malist_set_1",
+  "长夜临光": "act13side",
+  "长路至此": "story_kalts_set_1",
+  "难得认真": "story_bldsk_set_2",
+  "难猜的人": "story_svrash_set_1",
+  "靶向药物": "main_5",
+  "风雪过境": "act14side",
+  "鲜花香水": "story_rope_set_1",
+  "鵺切的故事": "story_utage_set_2",
+  "黑暗时代·上": "main_0",
+  "黑暗时代·下": "main_1"
+ },
+ "char_v3/extended_char_bu_lai_ke": {
+  "孤星": "act25side"
+ },
+ "char_v3/extended_char_bu_lan_dou_si": {
+  "生路": "act34side"
+ },
+ "char_v3/extended_char_c199ba": {
+  "谁与同行": "story_bobb_set_1"
+ },
+ "char_v3/extended_char_c22eac": {
+  "不义之财": "act28side",
+  "众生行记": "act42side",
+  "顶峰之景": "story_surfer_set_1"
+ },
+ "char_v3/extended_char_c3c0f9": {
+  "共舞": "story_tecno_set_1",
+  "水晶箭行动": "act32side"
+ },
+ "char_v3/extended_char_c9a17c": {
+  "时间啊，向前！": "act55side",
+  "昨日已死": "story_tanya_set_1",
+  "相变临界": "main_17"
+ },
+ "char_v3/extended_char_ca94a2": {
+  "相变临界": "main_17"
+ },
+ "char_v3/extended_char_cb618f": {
+  "时间啊，向前！": "act55side",
+  "长夜临光": "act13side"
+ },
+ "char_v3/extended_char_chen_mo_de_qiao_fu": {
+  "怀黍离": "act31side"
+ },
+ "char_v3/extended_char_chen_xiu_qing": {
+  "何须剑": "story_reckpr_set_1"
+ },
+ "char_v3/extended_char_chen_zhao_qian": {
+  "辞岁行": "act49side"
+ },
+ "char_v3/extended_char_chuan_zhang_a_fang_suo": {
+  "愚人号": "act17side"
+ },
+ "char_v3/extended_char_chun": {
+  "辞岁行": "act49side"
+ },
+ "char_v3/extended_char_d035cb": {
+  "理想城：长夏狂欢季": "act20side"
+ },
+ "char_v3/extended_char_d05fb9": {
+  "崔林特尔梅之金": "act29side"
+ },
+ "char_v3/extended_char_d1f8dc": {
+  "孤星": "act25side",
+  "未许之地": "act47side",
+  "沃土": "story_demkni_set_1",
+  "红丝绒": "act43side"
+ },
+ "char_v3/extended_char_d27430": {
+  "获奖感言": "story_tippi_set_1",
+  "追迹日落以西": "act37side",
+  "雪山降临1101": "act46side"
+ },
+ "char_v3/extended_char_d65a97": {
+  "女巫夜话": "story_nights_set_2",
+  "获奖感言": "story_tippi_set_1"
+ },
+ "char_v3/extended_char_da_ban_shou": {
+  "我们明日见": "act18mini"
+ },
+ "char_v3/extended_char_da_bao_bo": {
+  "在卡兹戴尔": "story_mudrok_set_1",
+  "泰拉饭": "act36side",
+  "骑兵与猎人": "1stact"
+ },
+ "char_v3/extended_char_da_di": {
+  "使命必达": "story_texas_set_1",
+  "叙拉古人": "act21side",
+  "向舞台前进": "story_sora_set_2",
+  "喧闹法则": "act5d0",
+  "好久不见": "act13mini",
+  "揭幕者们": "act38side",
+  "改变中的不变": "story_angel_set_2",
+  "来信": "story_angel_set_1",
+  "此地之外": "act15d5",
+  "火山旅梦": "act27side",
+  "火蓝之心": "act3d0"
+ },
+ "char_v3/extended_char_da_fu": {
+  "愚人号": "act17side"
+ },
+ "char_v3/extended_char_da_ji_si": {
+  "密林悍将归来": "act12d0",
+  "密林狂想": "story_zumama_set_1",
+  "揭幕者们": "act38side",
+  "泰拉饭": "act36side",
+  "理想城：长夏狂欢季": "act20side"
+ },
+ "char_v3/extended_char_da_nv_wu_ge_lan_te": {
+  "女巫夜话": "story_nights_set_2"
+ },
+ "char_v3/extended_char_da_shen_pan_guan_da_li_ao": {
+  "愚人号": "act17side",
+  "灯火微明": "story_irene_set_1",
+  "覆潮之下": "act18d3"
+ },
+ "char_v3/extended_char_da_tou": {
+  "抉择过后": "story_hsguma_set_1"
+ },
+ "char_v3/extended_char_da_zui_mo_bu": {
+  "像火一样燃烧": "story_flamtl_set_1",
+  "玛莉娅·临光": "act13d5",
+  "红松林": "act9mini",
+  "银心湖列车": "act30side",
+  "长夜临光": "act13side"
+ },
+ "char_v3/extended_char_dai_an": {
+  "追迹日落以西": "act37side"
+ },
+ "char_v3/extended_char_dan_bu_lang": {
+  "叙拉古人": "act21side"
+ },
+ "char_v3/extended_char_dao_er_dun": {
+  "红丝绒": "act43side"
+ },
+ "char_v3/extended_char_dcf2ec": {
+  "恶兆湍流": "main_13",
+  "惊霆无声": "main_12",
+  "慈悲灯塔": "main_14",
+  "我们明日见": "act18mini",
+  "挽歌燃烧殆尽": "act41side",
+  "照我以火": "act22side"
+ },
+ "char_v3/extended_char_de_er_fei_na": {
+  "空想花庭": "act26side"
+ },
+ "char_v3/extended_char_de_lu_qi": {
+  "源石尘行动": "act17d0"
+ },
+ "char_v3/extended_char_de_lu_sha": {
+  "昨日海": "act52side"
+ },
+ "char_v3/extended_char_df664e": {
+  "时间啊，向前！": "act55side"
+ },
+ "char_v3/extended_char_dfa58c": {
+  "时间啊，向前！": "act55side",
+  "相变临界": "main_17"
+ },
+ "char_v3/extended_char_di_lun": {
+  "如我所见": "act8mini",
+  "密林悍将归来": "act12d0",
+  "甲板另一侧": "story_noirc_set_1"
+ },
+ "char_v3/extended_char_di_luo_fu_bo_jue": {
+  "日暮寻路": "act12mini"
+ },
+ "char_v3/extended_char_di_qi": {
+  "出苍白海": "act39side"
+ },
+ "char_v3/extended_char_di_ya_ge": {
+  "愚人号": "act17side",
+  "直到灯火明亮": "story_lumen_set_1"
+ },
+ "char_v3/extended_char_diao_ling_qi_shi": {
+  "玛莉娅·临光": "act13d5",
+  "长夜临光": "act13side"
+ },
+ "char_v3/extended_char_dong_a_bo": {
+  "喧闹法则": "act5d0",
+  "抉择过后": "story_hsguma_set_1"
+ },
+ "char_v3/extended_char_dong_ling_lao_ren": {
+  "沃伦姆德的薄暮": "act11d0"
+ },
+ "char_v3/extended_char_du_hun_jian": {
+  "镜中集": "act19mini"
+ },
+ "char_v3/extended_char_du_ma": {
+  "冷暖自知": "story_robin_set_1",
+  "孤岛风云": "act15d0",
+  "赴罪": "story_f12yin_set_2"
+ },
+ "char_v3/extended_char_du_yao_ye": {
+  "将进酒": "act15side",
+  "未尽篇章": "act11mini",
+  "登临意": "act23side"
+ },
+ "char_v3/extended_char_dun_wei": {
+  "命途": "story_helage_set_1",
+  "怒号光明": "main_8",
+  "时间啊，向前！": "act55side",
+  "苦难摇篮": "main_7"
+ },
+ "char_v3/extended_char_duo_la": {
+  "午间逸话": "act7d5",
+  "此地之外": "act15d5"
+ },
+ "char_v3/extended_char_duo_la_de_fu_mu": {
+  "此地之外": "act15d5"
+ },
+ "char_v3/extended_char_duo_li": {
+  "揭幕者们": "act38side",
+  "火山旅梦": "act27side"
+ },
+ "char_v3/extended_char_e0924e": {
+  "反常光谱": "main_16",
+  "发声": "story_botany_set_1",
+  "时间啊，向前！": "act55side",
+  "相变临界": "main_17"
+ },
+ "char_v3/extended_char_e_er_su_la": {
+  "巴别塔": "act33side",
+  "恶兆湍流": "main_13",
+  "慈悲灯塔": "main_14"
+ },
+ "char_v3/extended_char_fa_jie_yi": {
+  "人们，我们": "act51side"
+ },
+ "char_v3/extended_char_fa_yan_ren_qia_er_nei": {
+  "泡沫": "story_platnm_set_1",
+  "玛莉娅·临光": "act13d5",
+  "长夜临光": "act13side"
+ },
+ "char_v3/extended_char_fan_li_ni": {
+  "众生行记": "act42side",
+  "月行水上": "act54side",
+  "砸碎一抹微笑": "story_graceb_set_1"
+ },
+ "char_v3/extended_char_fang": {
+  "终局": "story_wang_set_1",
+  "辞岁行": "act49side"
+ },
+ "char_v3/extended_char_fang_xiao_shi": {
+  "春分": "act14mini"
+ },
+ "char_v3/extended_char_fei_dai_la": {
+  "昨日海": "act52side"
+ },
+ "char_v3/extended_char_fei_er_di_nan": {
+  "何处是我朋友的家": "story_doroth_set_1",
+  "孤岛风云": "act15d0",
+  "孤星": "act25side",
+  "实验进行中": "story_halo_set_1",
+  "未许之地": "act47side",
+  "沃土": "story_demkni_set_1",
+  "生路": "act34side",
+  "绿野幻梦": "act19side"
+ },
+ "char_v3/extended_char_fu_ai_la": {
+  "未许之地": "act47side"
+ },
+ "char_v3/extended_char_fu_bai_qi_shi": {
+  "玛莉娅·临光": "act13d5",
+  "长夜临光": "act13side"
+ },
+ "char_v3/extended_char_fu_er_tu_na": {
+  "空想花庭": "act26side",
+  "铳声回响": "story_spuria_set_1"
+ },
+ "char_v3/extended_char_fu_ge_wa_er_de": {
+  "日暮寻路": "act12mini",
+  "玛莉娅·临光": "act13d5",
+  "长夜临光": "act13side"
+ },
+ "char_v3/extended_char_fu_lai_meng_te": {
+  "众生行记": "act42side",
+  "崔林特尔梅之金": "act29side",
+  "慈悲灯塔": "main_14",
+  "熔炉“还魂”记": "act17mini"
+ },
+ "char_v3/extended_char_fu_lei_da": {
+  "恶兆湍流": "main_13"
+ },
+ "char_v3/extended_char_fu_shi_de": {
+  "局部坏死": "main_6",
+  "怒号光明": "main_8",
+  "殊途": "story_swllow_set_1",
+  "靶向药物": "main_5",
+  "黑暗时代·上": "main_0"
+ },
+ "char_v3/extended_char_gai_wu_si": {
+  "昨日海": "act52side"
+ },
+ "char_v3/extended_char_gan_bi_nuo": {
+  "十字路口": "act20mini",
+  "叙拉古人": "act21side",
+  "喧闹法则": "act5d0",
+  "揭幕者们": "act38side",
+  "未尽篇章": "act11mini"
+ },
+ "char_v3/extended_char_gan_te_fu_ren": {
+  "有用无用": "story_windft_set_2"
+ },
+ "char_v3/extended_char_gao_duo_ting_gong_jue": {
+  "恶兆湍流": "main_13",
+  "慈悲灯塔": "main_14",
+  "追迹日落以西": "act37side"
+ },
+ "char_v3/extended_char_gao_wen": {
+  "幻日": "story_siege_set_1"
+ },
+ "char_v3/extended_char_ge_er_ding": {
+  "惊霆无声": "main_12",
+  "淬火尘霾": "main_11",
+  "第一封信": "story_heidi_set_1"
+ },
+ "char_v3/extended_char_ge_lei_ke": {
+  "一个没有家主的家族": "story_demetr_set_1"
+ },
+ "char_v3/extended_char_ge_lei_na_di_de_zu_mu": {
+  "红松林": "act9mini"
+ },
+ "char_v3/extended_char_ge_lei_ta": {
+  "红丝绒": "act43side"
+ },
+ "char_v3/extended_char_ge_luo_mo_fu": {
+  "人们，我们": "act51side"
+ },
+ "char_v3/extended_char_ge_rui_si_jiao_guan": {
+  "乌萨斯的孩子们": "act10d5",
+  "二次冲锋": "story_fang_set_1",
+  "午间逸话": "act7d5",
+  "团队坚盾": "story_blitz_set_1",
+  "小队的盾牌": "story_beagle_set_1",
+  "蒙眬": "story_kroos2_set_1"
+ },
+ "char_v3/extended_char_ge_te_lu_de": {
+  "尘影余音": "act18side",
+  "阳光洒落之前": "story_pianst_set_2"
+ },
+ "char_v3/extended_char_geng_sha": {
+  "墟": "act44side"
+ },
+ "char_v3/extended_char_gong_jiang_mao": {
+  "落叶逐火": "act24side"
+ },
+ "char_v3/extended_char_gu_luo": {
+  "银心湖列车": "act30side",
+  "雪山降临1101": "act46side",
+  "风雪过境": "act14side"
+ },
+ "char_v3/extended_char_gu_quan": {
+  "相见欢": "act40side"
+ },
+ "char_v3/extended_char_gu_si_ta_fu": {
+  "未许之地": "act47side",
+  "红气球，蓝气球": "story_skybx_set_1"
+ },
+ "char_v3/extended_char_guang_tou_ma_ding": {
+  "日暮寻路": "act12mini",
+  "梦中过往": "story_gravel_set_1",
+  "玛莉娅·临光": "act13d5",
+  "长夜临光": "act13side"
+ },
+ "char_v3/extended_char_ha_lan_du_han": {
+  "太阳甩在身后": "act35side"
+ },
+ "char_v3/extended_char_ha_li": {
+  "火山旅梦": "act27side",
+  "风情街的日与夜": "story_bryota_set_1"
+ },
+ "char_v3/extended_char_ha_mu": {
+  "日暮寻路": "act12mini"
+ },
+ "char_v3/extended_char_ha_wei_er": {
+  "出苍白海": "act39side"
+ },
+ "char_v3/extended_char_han_ke": {
+  "丛林症结": "act21mini",
+  "在玻利瓦尔以外": "story_doberm_set_1"
+ },
+ "char_v3/extended_char_han_mi_er_dun_shang_xiao": {
+  "风暴瞭望": "main_9"
+ },
+ "char_v3/extended_char_he_er_man": {
+  "普通的一天": "story_shwaz_set_2",
+  "未尽篇章": "act11mini",
+  "火山旅梦": "act27side",
+  "火蓝之心": "act3d0",
+  "真心的礼物": "story_ceylon_set_1",
+  "离乡之日": "story_shwaz_set_1"
+ },
+ "char_v3/extended_char_he_ka_de_mo": {
+  "雅赛努斯复仇记": "act48side"
+ },
+ "char_v3/extended_char_he_la_ti_ya": {
+  "X103号模块": "story_udflow_set_1",
+  "昨日海": "act52side",
+  "生路": "act34side"
+ },
+ "char_v3/extended_char_he_lin_ma_te": {
+  "崔林特尔梅之金": "act29side",
+  "晚霞下的演奏": "story_baslin_set_1"
+ },
+ "char_v3/extended_char_he_man": {
+  "空想花庭": "act26side"
+ },
+ "char_v3/extended_char_he_sai": {
+  "丛林症结": "act21mini",
+  "尖刺的滋味": "story_takila_set_1",
+  "此地之外": "act15d5",
+  "覆潮之下": "act18d3"
+ },
+ "char_v3/extended_char_he_ye": {
+  "落叶逐火": "act24side"
+ },
+ "char_v3/extended_char_hou_shou": {
+  "辞岁行": "act49side"
+ },
+ "char_v3/extended_char_hu_an": {
+  "丛林症结": "act21mini",
+  "愚人号": "act17side"
+ },
+ "char_v3/extended_char_hu_an_na": {
+  "出苍白海": "act39side"
+ },
+ "char_v3/extended_char_hu_jun": {
+  "镜中集": "act19mini"
+ },
+ "char_v3/extended_char_huai_tian_pei": {
+  "怀黍离": "act31side",
+  "武为何物": "story_waaifu_set_1",
+  "登临意": "act23side",
+  "镜中集": "act19mini"
+ },
+ "char_v3/extended_char_huang_di_de_li_ren": {
+  "人们，我们": "act51side",
+  "反常光谱": "main_16",
+  "怒号光明": "main_8",
+  "时间啊，向前！": "act55side",
+  "相变临界": "main_17",
+  "遗尘漫步": "act18d0"
+ },
+ "char_v3/extended_char_hui_li_mao": {
+  "恶兆湍流": "main_13",
+  "惊霆无声": "main_12",
+  "慈悲灯塔": "main_14",
+  "我们明日见": "act18mini",
+  "银心湖列车": "act30side",
+  "雪山降临1101": "act46side"
+ },
+ "char_v3/extended_char_huo_li": {
+  "反常光谱": "main_16"
+ },
+ "char_v3/extended_char_ji": {
+  "怀黍离": "act31side",
+  "相见欢": "act40side",
+  "终局": "story_wang_set_1",
+  "辞岁行": "act49side"
+ },
+ "char_v3/extended_char_ji_a_da": {
+  "月行水上": "act54side"
+ },
+ "char_v3/extended_char_ji_la": {
+  "去咧嘴谷": "act16mini",
+  "夜晚荒漠上的鳞群": "story_ray_set_1"
+ },
+ "char_v3/extended_char_ji_li_an": {
+  "丛林症结": "act21mini"
+ },
+ "char_v3/extended_char_ji_mu_si": {
+  "纯属意外": "story_gdglow_set_1",
+  "阴云火花": "act10mini"
+ },
+ "char_v3/extended_char_jia_lei_si": {
+  "灯火序曲": "act7mini",
+  "阴云火花": "act10mini"
+ },
+ "char_v3/extended_char_jiao_shi": {
+  "出苍白海": "act39side",
+  "幽蓝怀想": "story_deepcl_set_1",
+  "此地之外": "act15d5",
+  "泰拉饭": "act36side",
+  "直到灯火明亮": "story_lumen_set_1",
+  "空想花庭": "act26side",
+  "纪念日": "story_thorns_set_1"
+ },
+ "char_v3/extended_char_jie": {
+  "终局": "story_wang_set_1",
+  "辞岁行": "act49side"
+ },
+ "char_v3/extended_char_jie_ke_xun": {
+  "孤星": "act25side",
+  "未许之地": "act47side",
+  "雪山降临1101": "act46side"
+ },
+ "char_v3/extended_char_jie_la_er_de": {
+  "空想花庭": "act26side"
+ },
+ "char_v3/extended_char_jie_li": {
+  "去咧嘴谷": "act16mini",
+  "夜晚荒漠上的鳞群": "story_ray_set_1",
+  "未完成": "story_orchid_set_1"
+ },
+ "char_v3/extended_char_jie_mi": {
+  "长夜临光": "act13side"
+ },
+ "char_v3/extended_char_jie_si_dun": {
+  "孤岛风云": "act15d0",
+  "未尽篇章": "act11mini"
+ },
+ "char_v3/extended_char_jie_zhen": {
+  "司雷霆者": "story_leizi_set_1",
+  "相见欢": "act40side"
+ },
+ "char_v3/extended_char_jing_bei_dui_zhang": {
+  "阴云火花": "act10mini"
+ },
+ "char_v3/extended_char_jiu": {
+  "一鼓作气": "story_chen_set_1",
+  "反常光谱": "main_16",
+  "局部坏死": "main_6",
+  "怒号光明": "main_8",
+  "恶兆湍流": "main_13",
+  "惊霆无声": "main_12",
+  "慈悲灯塔": "main_14",
+  "我们明日见": "act18mini",
+  "时间啊，向前！": "act55side",
+  "相变临界": "main_17",
+  "破碎日冕": "main_10",
+  "阴云火花": "act10mini",
+  "风暴瞭望": "main_9"
+ },
+ "char_v3/extended_char_jun": {
+  "终局": "story_wang_set_1",
+  "辞岁行": "act49side"
+ },
+ "char_v3/extended_char_ka_de_er": {
+  "时间啊，向前！": "act55side"
+ },
+ "char_v3/extended_char_ka_duo_er": {
+  "惊霆无声": "main_12",
+  "追迹日落以西": "act37side"
+ },
+ "char_v3/extended_char_ka_en": {
+  "火山旅梦": "act27side"
+ },
+ "char_v3/extended_char_ka_la": {
+  "月行水上": "act54side"
+ },
+ "char_v3/extended_char_ka_lai_sha": {
+  "熔炉“还魂”记": "act17mini"
+ },
+ "char_v3/extended_char_ka_li_ka": {
+  "慈悲灯塔": "main_14"
+ },
+ "char_v3/extended_char_ka_li_tuo": {
+  "盐漠上的海风": "story_weedy_set_2"
+ },
+ "char_v3/extended_char_ka_lu_suo": {
+  "一个没有家主的家族": "story_demetr_set_1"
+ },
+ "char_v3/extended_char_ka_luo_lin": {
+  "雪山降临1101": "act46side"
+ },
+ "char_v3/extended_char_ka_mei_luo": {
+  "丛林症结": "act21mini"
+ },
+ "char_v3/extended_char_ka_peng": {
+  "十字路口": "act20mini",
+  "叙拉古人": "act21side",
+  "喧闹法则": "act5d0",
+  "揭幕者们": "act38side",
+  "未尽篇章": "act11mini"
+ },
+ "char_v3/extended_char_ka_shan_zhuo_la": {
+  "雅赛努斯复仇记": "act48side"
+ },
+ "char_v3/extended_char_ka_xi_ya": {
+  "生路": "act34side"
+ },
+ "char_v3/extended_char_kai_la": {
+  "月行水上": "act54side"
+ },
+ "char_v3/extended_char_kai_lei": {
+  "火山旅梦": "act27side"
+ },
+ "char_v3/extended_char_kai_sa": {
+  "揭幕者们": "act38side",
+  "气味游戏": "story_whitw2_set_1"
+ },
+ "char_v3/extended_char_kai_si_te_gong_jue": {
+  "恶兆湍流": "main_13",
+  "惊霆无声": "main_12",
+  "慈悲灯塔": "main_14",
+  "挽歌燃烧殆尽": "act41side",
+  "照我以火": "act22side",
+  "追迹日落以西": "act37side",
+  "雪山降临1101": "act46side"
+ },
+ "char_v3/extended_char_kan_nuo_te": {
+  "如我所见": "act8mini",
+  "阴云火花": "act10mini"
+ },
+ "char_v3/extended_char_kang_ni": {
+  "女巫夜话": "story_nights_set_2"
+ },
+ "char_v3/extended_char_ke_di": {
+  "星星不愿入睡": "act56side"
+ },
+ "char_v3/extended_char_ke_la": {
+  "天空与流云": "story_cello_set_1",
+  "崔林特尔梅之金": "act29side"
+ },
+ "char_v3/extended_char_ke_la_la": {
+  "日色温柔": "story_cathy_set_1"
+ },
+ "char_v3/extended_char_ke_lu_zi": {
+  "出苍白海": "act39side"
+ },
+ "char_v3/extended_char_ke_lun_ni": {
+  "有始有终": "story_mitm_set_2",
+  "熔炉“还魂”记": "act17mini"
+ },
+ "char_v3/extended_char_ke_luo_ning": {
+  "火蓝之心": "act3d0",
+  "离乡之日": "story_shwaz_set_1"
+ },
+ "char_v3/extended_char_ke_luo_wei_xi_ya": {
+  "恶兆湍流": "main_13",
+  "惊霆无声": "main_12",
+  "我们明日见": "act18mini",
+  "淬火尘霾": "main_11",
+  "破碎日冕": "main_10",
+  "追迹日落以西": "act37side"
+ },
+ "char_v3/extended_char_ke_luo_yi": {
+  "离解复合": "main_15"
+ },
+ "char_v3/extended_char_ke_si_da": {
+  "复还的羽兽": "story_buildr_set_1",
+  "火山旅梦": "act27side"
+ },
+ "char_v3/extended_char_ke_wa_er": {
+  "玛莉娅·临光": "act13d5",
+  "长夜临光": "act13side"
+ },
+ "char_v3/extended_char_ke_xi_qie": {
+  "众生行记": "act42side",
+  "反常光谱": "main_16",
+  "怒号光明": "main_8",
+  "时间啊，向前！": "act55side",
+  "相变临界": "main_17",
+  "破碎日冕": "main_10",
+  "苦难摇篮": "main_7"
+ },
+ "char_v3/extended_char_ke_yi_de_li_bo_li": {
+  "眠于树影之中": "act15mini"
+ },
+ "char_v3/extended_char_ku_gen": {
+  "在人群之中": "story_kazema_set_2",
+  "应为必为": "story_kazema_set_1",
+  "生命的萌芽": "story_quercu_set_2",
+  "纯属意外": "story_gdglow_set_1",
+  "终途": "story_quercu_set_1",
+  "阴云火花": "act10mini"
+ },
+ "char_v3/extended_char_ku_lin": {
+  "挽歌燃烧殆尽": "act41side"
+ },
+ "char_v3/extended_char_kui_sa_tu_shen_ta": {
+  "巴别塔": "act33side",
+  "恶兆湍流": "main_13",
+  "慈悲灯塔": "main_14"
+ },
+ "char_v3/extended_char_la_er_sen": {
+  "星星不愿入睡": "act56side"
+ },
+ "char_v3/extended_char_la_fu_lian": {
+  "时间啊，向前！": "act55side"
+ },
+ "char_v3/extended_char_la_he_man": {
+  "尘影余音": "act18side",
+  "阳光洒落之前": "story_pianst_set_2"
+ },
+ "char_v3/extended_char_la_lie_ya": {
+  "人们，我们": "act51side"
+ },
+ "char_v3/extended_char_la_ma_lian": {
+  "巴别塔": "act33side",
+  "慈悲灯塔": "main_14",
+  "未许之地": "act47side",
+  "河水流向眼睛": "story_phonor_set_1"
+ },
+ "char_v3/extended_char_lai_meng_de": {
+  "空想花庭": "act26side",
+  "铳声回响": "story_spuria_set_1"
+ },
+ "char_v3/extended_char_lai_tuo_zhong_xiao": {
+  "恶兆湍流": "main_13",
+  "惊霆无声": "main_12",
+  "淬火尘霾": "main_11"
+ },
+ "char_v3/extended_char_lan_ke": {
+  "镜中集": "act19mini"
+ },
+ "char_v3/extended_char_lao_gan_te": {
+  "有用无用": "story_windft_set_2"
+ },
+ "char_v3/extended_char_lao_la": {
+  "红丝绒": "act43side"
+ },
+ "char_v3/extended_char_lao_tian_shi": {
+  "怀黍离": "act31side",
+  "相见欢": "act40side",
+  "辞岁行": "act49side",
+  "镜中集": "act19mini"
+ },
+ "char_v3/extended_char_lao_xiu_shi": {
+  "银心湖列车": "act30side"
+ },
+ "char_v3/extended_char_lao_yi_xin": {
+  "遗尘漫步": "act18d0"
+ },
+ "char_v3/extended_char_lao_zu_zhang": {
+  "春分": "act14mini"
+ },
+ "char_v3/extended_char_lei_de": {
+  "反常光谱": "main_16",
+  "恶兆湍流": "main_13",
+  "惊霆无声": "main_12",
+  "我们明日见": "act18mini",
+  "时间啊，向前！": "act55side",
+  "欲摘其冠": "story_crosly_set_1",
+  "相变临界": "main_17",
+  "阴云火花": "act10mini"
+ },
+ "char_v3/extended_char_lei_er_jin": {
+  "反常光谱": "main_16",
+  "无名尸": "story_dminon_set_1",
+  "时间啊，向前！": "act55side"
+ },
+ "char_v3/extended_char_li": {
+  "泰拉饭": "act36side",
+  "画中人": "act16d5"
+ },
+ "char_v3/extended_char_li_ang": {
+  "不义之财": "act28side"
+ },
+ "char_v3/extended_char_li_ao": {
+  "星星不愿入睡": "act56side",
+  "第一封信": "story_heidi_set_1"
+ },
+ "char_v3/extended_char_li_di_ya": {
+  "雅赛努斯复仇记": "act48side"
+ },
+ "char_v3/extended_char_li_li_ya": {
+  "孤星": "act25side",
+  "遗尘漫步": "act18d0"
+ },
+ "char_v3/extended_char_li_si": {
+  "有始有终": "story_mitm_set_2",
+  "白纸黑字": "story_mitm_set_1"
+ },
+ "char_v3/extended_char_li_teng_yu": {
+  "落叶逐火": "act24side"
+ },
+ "char_v3/extended_char_li_tian_shi_xue_tu": {
+  "未必空": "story_saga_set_1"
+ },
+ "char_v3/extended_char_liang": {
+  "辞岁行": "act49side",
+  "镜中集": "act19mini"
+ },
+ "char_v3/extended_char_liang_xun": {
+  "将进酒": "act15side",
+  "未尽篇章": "act11mini",
+  "登临意": "act23side",
+  "相见欢": "act40side",
+  "辞岁行": "act49side"
+ },
+ "char_v3/extended_char_lie_ang_ni_de": {
+  "人们，我们": "act51side"
+ },
+ "char_v3/extended_char_lie_hu": {
+  "在玻利瓦尔以外": "story_doberm_set_1",
+  "春分": "act14mini",
+  "空想花庭": "act26side"
+ },
+ "char_v3/extended_char_lie_wei": {
+  "源石尘行动": "act17d0"
+ },
+ "char_v3/extended_char_ling": {
+  "墟": "act44side"
+ },
+ "char_v3/extended_char_ling_wu_si": {
+  "未许之地": "act47side"
+ },
+ "char_v3/extended_char_long_ju_wei_lai": {
+  "落叶逐火": "act24side"
+ },
+ "char_v3/extended_char_long_ju_ying": {
+  "落叶逐火": "act24side"
+ },
+ "char_v3/extended_char_lu_bi_ao": {
+  "叙拉古人": "act21side",
+  "未来将至": "story_vigil_set_1"
+ },
+ "char_v3/extended_char_lu_bi_na": {
+  "十字路口": "act20mini"
+ },
+ "char_v3/extended_char_lu_bu_liao_fu": {
+  "生于黑夜": "act9d0"
+ },
+ "char_v3/extended_char_lu_fei_na": {
+  "昨日海": "act52side"
+ },
+ "char_v3/extended_char_lu_ji_na": {
+  "昨日已死": "story_tanya_set_1"
+ },
+ "char_v3/extended_char_lu_jia_sa_er_gu_si": {
+  "太阳甩在身后": "act35side"
+ },
+ "char_v3/extended_char_lu_si": {
+  "出苍白海": "act39side"
+ },
+ "char_v3/extended_char_lun_dao_er": {
+  "孤岛风云": "act15d0"
+ },
+ "char_v3/extended_char_luo_ji_ang": {
+  "时间啊，向前！": "act55side"
+ },
+ "char_v3/extended_char_luo_ke": {
+  "一个没有家主的家族": "story_demetr_set_1"
+ },
+ "char_v3/extended_char_luo_sai_la": {
+  "吾导先路": "act16side"
+ },
+ "char_v3/extended_char_luo_yi": {
+  "未尽篇章": "act11mini",
+  "泡沫": "story_platnm_set_1",
+  "长夜临光": "act13side"
+ },
+ "char_v3/extended_char_lv_ke_yi_ang": {
+  "雅赛努斯复仇记": "act48side"
+ },
+ "char_v3/extended_char_ma_di_na": {
+  "直到大地变成一颗酸橙": "act53side"
+ },
+ "char_v3/extended_char_ma_ding": {
+  "丛林症结": "act21mini",
+  "日暮寻路": "act12mini",
+  "梦中过往": "story_gravel_set_1",
+  "玛莉娅·临光": "act13d5",
+  "长夜临光": "act13side",
+  "风暴瞭望": "main_9"
+ },
+ "char_v3/extended_char_ma_er_ke": {
+  "如我所见": "act8mini"
+ },
+ "char_v3/extended_char_ma_ji_nai_nai": {
+  "老工厂里的一支舞": "story_windft_set_1"
+ },
+ "char_v3/extended_char_ma_ke_wei_ci": {
+  "泡沫": "story_platnm_set_1",
+  "玛莉娅·临光": "act13d5",
+  "红松林": "act9mini",
+  "长夜临光": "act13side"
+ },
+ "char_v3/extended_char_ma_li_ang": {
+  "红丝绒": "act43side"
+ },
+ "char_v3/extended_char_ma_li_tu_si": {
+  "昨日海": "act52side",
+  "生路": "act34side"
+ },
+ "char_v3/extended_char_ma_li_ya_mu": {
+  "未许之地": "act47side",
+  "眠于树影之中": "act15mini"
+ },
+ "char_v3/extended_char_ma_sai_la": {
+  "春日序曲": "story_liesel_set_1"
+ },
+ "char_v3/extended_char_ma_te_ao": {
+  "丛林症结": "act21mini",
+  "共舞": "story_tecno_set_1",
+  "水晶箭行动": "act32side"
+ },
+ "char_v3/extended_char_ma_te_wei": {
+  "人们，我们": "act51side",
+  "时间啊，向前！": "act55side"
+ },
+ "char_v3/extended_char_mai_er_si": {
+  "不义之财": "act28side",
+  "徽章": "story_jesca2_set_1"
+ },
+ "char_v3/extended_char_mai_ji": {
+  "不写诗的诗人": "story_vvana_set_1",
+  "长夜临光": "act13side"
+ },
+ "char_v3/extended_char_mai_ke_er": {
+  "红丝绒": "act43side"
+ },
+ "char_v3/extended_char_man_de_la": {
+  "独奏曲": "story_horn_set_1",
+  "破碎日冕": "main_10",
+  "风暴瞭望": "main_9"
+ },
+ "char_v3/extended_char_man_fu_lei_de": {
+  "巴别塔": "act33side",
+  "恶兆湍流": "main_13",
+  "惊霆无声": "main_12",
+  "慈悲灯塔": "main_14",
+  "我们明日见": "act18mini",
+  "淬火尘霾": "main_11",
+  "熔炉“还魂”记": "act17mini",
+  "破碎日冕": "main_10",
+  "离解复合": "main_15"
+ },
+ "char_v3/extended_char_mei_fei_si_te": {
+  "乌萨斯的孩子们": "act10d5",
+  "局部坏死": "main_6",
+  "怒号光明": "main_8",
+  "急性衰竭": "main_4",
+  "红松林": "act9mini",
+  "苦难摇篮": "main_7",
+  "靶向药物": "main_5",
+  "黑暗时代·上": "main_0",
+  "黑暗时代·下": "main_1"
+ },
+ "char_v3/extended_char_mei_sen_shu": {
+  "有用无用": "story_windft_set_2",
+  "老工厂里的一支舞": "story_windft_set_1"
+ },
+ "char_v3/extended_char_mei_wei": {
+  "星星不愿入睡": "act56side"
+ },
+ "char_v3/extended_char_mei_xi_ya": {
+  "未许之地": "act47side"
+ },
+ "char_v3/extended_char_meng_tie_yi": {
+  "昔我往矣": "story_chyue_set_1",
+  "树犹如此": "story_flower_set_2",
+  "登临意": "act23side"
+ },
+ "char_v3/extended_char_mi_ao": {
+  "太阳甩在身后": "act35side",
+  "遗失之物": "story_lasher_set_1",
+  "雅赛努斯复仇记": "act48side"
+ },
+ "char_v3/extended_char_mi_la": {
+  "女巫夜话": "story_nights_set_2"
+ },
+ "char_v3/extended_char_mi_lan_ni": {
+  "红丝绒": "act43side"
+ },
+ "char_v3/extended_char_mi_sha": {
+  "二次呼吸": "main_3",
+  "异卵同生": "main_2"
+ },
+ "char_v3/extended_char_mi_wo_shen": {
+  "“宛如初见”": "story_ela_set_1",
+  "水晶箭行动": "act32side"
+ },
+ "char_v3/extended_char_mi_ya_luo": {
+  "源石尘行动": "act17d0"
+ },
+ "char_v3/extended_char_mo_bu_fu": {
+  "相见欢": "act40side"
+ },
+ "char_v3/extended_char_mo_lan": {
+  "我们明日见": "act18mini",
+  "挽歌燃烧殆尽": "act41side",
+  "照我以火": "act22side"
+ },
+ "char_v3/extended_char_mo_li": {
+  "尖刺的滋味": "story_takila_set_1",
+  "惊霆无声": "main_12",
+  "星星不愿入睡": "act56side",
+  "淬火尘霾": "main_11",
+  "第一封信": "story_heidi_set_1",
+  "追迹日落以西": "act37side"
+ },
+ "char_v3/extended_char_mo_li_er_bo_jue": {
+  "追迹日落以西": "act37side"
+ },
+ "char_v3/extended_char_mo_ni_ke": {
+  "未尽篇章": "act11mini",
+  "长夜临光": "act13side"
+ },
+ "char_v3/extended_char_mo_si_bi_jing_tan": {
+  "最后一案": "story_tinman_set_1"
+ },
+ "char_v3/extended_char_mo_ti": {
+  "无字诅咒": "story_vodfox_set_1",
+  "玩乐之间": "story_popka_set_1",
+  "简单的愿望": "story_bena_set_1",
+  "踏寻往昔之风": "act13d0"
+ },
+ "char_v3/extended_char_mo_xi": {
+  "银心湖列车": "act30side",
+  "雪山降临1101": "act46side",
+  "风雪过境": "act14side"
+ },
+ "char_v3/extended_char_mo_yi": {
+  "辞岁行": "act49side",
+  "镜中集": "act19mini"
+ },
+ "char_v3/extended_char_mo_yi_la": {
+  "红丝绒": "act43side"
+ },
+ "char_v3/extended_char_na_di": {
+  "谁与同行": "story_bobb_set_1"
+ },
+ "char_v3/extended_char_na_jia": {
+  "反常光谱": "main_16"
+ },
+ "char_v3/extended_char_na_jie_ri_da": {
+  "相变临界": "main_17"
+ },
+ "char_v3/extended_char_na_si_ta_xia": {
+  "时间啊，向前！": "act55side",
+  "相变临界": "main_17"
+ },
+ "char_v3/extended_char_na_ting": {
+  "慈悲灯塔": "main_14",
+  "追迹日落以西": "act37side"
+ },
+ "char_v3/extended_char_nan_duo": {
+  "昨日海": "act52side"
+ },
+ "char_v3/extended_char_ni_ka": {
+  "人们，我们": "act51side"
+ },
+ "char_v3/extended_char_ni_ke_tuo": {
+  "人们，我们": "act51side",
+  "反常光谱": "main_16",
+  "时间啊，向前！": "act55side"
+ },
+ "char_v3/extended_char_nie_ci_lei": {
+  "巴别塔": "act33side",
+  "恶兆湍流": "main_13",
+  "慈悲灯塔": "main_14",
+  "我们明日见": "act18mini",
+  "熔炉“还魂”记": "act17mini",
+  "破碎日冕": "main_10"
+ },
+ "char_v3/extended_char_nie_mei_si": {
+  "临行日": "story_brigid_set_1",
+  "挽歌燃烧殆尽": "act41side"
+ },
+ "char_v3/extended_char_ning_ci_qiu": {
+  "将进酒": "act15side",
+  "怀黍离": "act31side",
+  "未尽篇章": "act11mini",
+  "相见欢": "act40side",
+  "辞岁行": "act49side"
+ },
+ "char_v3/extended_char_ning_shu": {
+  "相见欢": "act40side"
+ },
+ "char_v3/extended_char_nuo_ai_mi": {
+  "揭幕者们": "act38side"
+ },
+ "char_v3/extended_char_ou_e_er": {
+  "偶像宣传": "story_archet_set_1",
+  "充实的假期": "story_bison_set_1",
+  "喧闹法则": "act5d0",
+  "未尽篇章": "act11mini",
+  "此地之外": "act15d5",
+  "火山旅梦": "act27side"
+ },
+ "char_v3/extended_char_pa_di_ya": {
+  "众生行记": "act42side",
+  "吾导先路": "act16side"
+ },
+ "char_v3/extended_char_pa_er_wei_si": {
+  "何处是我朋友的家": "story_doroth_set_1",
+  "孤星": "act25side",
+  "绿野幻梦": "act19side",
+  "职场新人": "story_silent_set_1"
+ },
+ "char_v3/extended_char_pa_fu_luo_nan_jue": {
+  "人们，我们": "act51side"
+ },
+ "char_v3/extended_char_pa_you_ka_ka": {
+  "我们明日见": "act18mini"
+ },
+ "char_v3/extended_char_pan_ge_ni_ni": {
+  "众生行记": "act42side",
+  "砸碎一抹微笑": "story_graceb_set_1"
+ },
+ "char_v3/extended_char_pan_qiao": {
+  "丛林症结": "act21mini",
+  "坚韧的羽毛": "story_crow_set_1",
+  "多索雷斯假日": "act12side",
+  "尖刺的滋味": "story_takila_set_1"
+ },
+ "char_v3/extended_char_pei_li_an_de_luo_si": {
+  "雅赛努斯复仇记": "act48side"
+ },
+ "char_v3/extended_char_pei_li_pei": {
+  "普通的一天": "story_shwaz_set_2",
+  "火山旅梦": "act27side"
+ },
+ "char_v3/extended_char_pei_te_la_nai_nai": {
+  "覆潮之下": "act18d3"
+ },
+ "char_v3/extended_char_pi_jia_er": {
+  "源石尘行动": "act17d0"
+ },
+ "char_v3/extended_char_pi_ta": {
+  "直到大地变成一颗酸橙": "act53side"
+ },
+ "char_v3/extended_char_po_la": {
+  "月行水上": "act54side"
+ },
+ "char_v3/extended_char_po_qian_wa_er": {
+  "恶兆湍流": "main_13",
+  "惊霆无声": "main_12",
+  "追迹日落以西": "act37side"
+ },
+ "char_v3/extended_char_pu_rui_sai_si": {
+  "众生行记": "act42side",
+  "反常光谱": "main_16",
+  "孤星": "act25side",
+  "巴别塔": "act33side",
+  "慈悲灯塔": "main_14",
+  "相变临界": "main_17",
+  "离解复合": "main_15"
+ },
+ "char_v3/extended_char_pu_xian_sheng": {
+  "辞岁行": "act49side",
+  "镜中集": "act19mini"
+ },
+ "char_v3/extended_char_qi_fa": {
+  "众生行记": "act42side"
+ },
+ "char_v3/extended_char_qi_ke": {
+  "登临意": "act23side"
+ },
+ "char_v3/extended_char_qiao_wan_na": {
+  "叙拉古人": "act21side",
+  "揭幕者们": "act38side"
+ },
+ "char_v3/extended_char_qie_si_bai": {
+  "日暮寻路": "act12mini"
+ },
+ "char_v3/extended_char_qie_si_te": {
+  "银心湖列车": "act30side",
+  "雪山降临1101": "act46side",
+  "风雪过境": "act14side"
+ },
+ "char_v3/extended_char_qiu_li_ao": {
+  "月行水上": "act54side"
+ },
+ "char_v3/extended_char_qu_guang_zhe": {
+  "离解复合": "main_15"
+ },
+ "char_v3/extended_char_ran_bing_tao_fan": {
+  "此地之外": "act15d5"
+ },
+ "char_v3/extended_char_ri_luo_ji_shi": {
+  "密林悍将归来": "act12d0",
+  "愚人号": "act17side"
+ },
+ "char_v3/extended_char_rong_wan_qing": {
+  "怀黍离": "act31side"
+ },
+ "char_v3/extended_char_rui_en": {
+  "泰拉饭": "act36side"
+ },
+ "char_v3/extended_char_sa_er_wa_duo": {
+  "昨日海": "act52side"
+ },
+ "char_v3/extended_char_sa_ka_zi_guo_lu_gong": {
+  "如我所见": "act8mini",
+  "离解复合": "main_15"
+ },
+ "char_v3/extended_char_sa_lu_si": {
+  "恶兆湍流": "main_13",
+  "慈悲灯塔": "main_14",
+  "淬火尘霾": "main_11"
+ },
+ "char_v3/extended_char_sai_er_meng": {
+  "照我以火": "act22side"
+ },
+ "char_v3/extended_char_sai_qian_li_ya": {
+  "众生行记": "act42side",
+  "出行计划": "story_forcer_set_1",
+  "吾导先路": "act16side"
+ },
+ "char_v3/extended_char_san_chuan_guang_ping": {
+  "墟": "act44side"
+ },
+ "char_v3/extended_char_sha_lei": {
+  "十字路口": "act20mini"
+ },
+ "char_v3/extended_char_shan_an_feng_hua": {
+  "月行水上": "act54side"
+ },
+ "char_v3/extended_char_shang_zhong": {
+  "将进酒": "act15side",
+  "未尽篇章": "act11mini"
+ },
+ "char_v3/extended_char_she_zui_shi_shou_ling": {
+  "淬火尘霾": "main_11",
+  "破碎日冕": "main_10"
+ },
+ "char_v3/extended_char_shen_lou": {
+  "将进酒": "act15side",
+  "未尽篇章": "act11mini",
+  "辞岁行": "act49side"
+ },
+ "char_v3/extended_char_sheng_tu_ka_men": {
+  "愚人号": "act17side",
+  "昨日海": "act52side",
+  "灯火微明": "story_irene_set_1",
+  "生路": "act34side"
+ },
+ "char_v3/extended_char_shi_ren_wei_lian_mu_si": {
+  "风暴瞭望": "main_9"
+ },
+ "char_v3/extended_char_shu_wang": {
+  "一鼓作气": "story_chen_set_1",
+  "三餐一日": "story_lmlee_set_1",
+  "他乡故旧": "story_ethan_set_1",
+  "偶像宣传": "story_archet_set_1",
+  "喧闹法则": "act5d0",
+  "多索雷斯假日": "act12side",
+  "将错就错": "story_strong_set_1",
+  "怒号光明": "main_8",
+  "抉择过后": "story_hsguma_set_1",
+  "新潮旧浪": "story_lin_set_1",
+  "未尽篇章": "act11mini",
+  "画中人": "act16d5",
+  "登临意": "act23side",
+  "苦难摇篮": "main_7"
+ },
+ "char_v3/extended_char_shuang_xing": {
+  "局部坏死": "main_6",
+  "怒号光明": "main_8",
+  "急性衰竭": "main_4",
+  "慈悲灯塔": "main_14",
+  "时间啊，向前！": "act55side",
+  "苦难摇篮": "main_7"
+ },
+ "char_v3/extended_char_si_di_fen": {
+  "红丝绒": "act43side"
+ },
+ "char_v3/extended_char_si_kai": {
+  "未许之地": "act47side",
+  "沃土": "story_demkni_set_1"
+ },
+ "char_v3/extended_char_si_ke_te_yi_yuan": {
+  "谁与同行": "story_bobb_set_1"
+ },
+ "char_v3/extended_char_si_wei_te_lan_na": {
+  "时间啊，向前！": "act55side",
+  "相变临界": "main_17"
+ },
+ "char_v3/extended_char_su_fei": {
+  "女巫夜话": "story_nights_set_2"
+ },
+ "char_v3/extended_char_su_liao_qi_shi": {
+  "日暮寻路": "act12mini",
+  "玛莉娅·临光": "act13d5",
+  "红松林": "act9mini",
+  "长夜临光": "act13side"
+ },
+ "char_v3/extended_char_sui_gu": {
+  "二次呼吸": "main_3",
+  "异卵同生": "main_2"
+ },
+ "char_v3/extended_char_suo_mo_er": {
+  "揭幕者们": "act38side"
+ },
+ "char_v3/extended_char_ta_ji_yang_na": {
+  "捉迷藏": "story_leto_set_1",
+  "银心湖列车": "act30side"
+ },
+ "char_v3/extended_char_ta_jia_na": {
+  "沃伦姆德的薄暮": "act11d0"
+ },
+ "char_v3/extended_char_ta_la_si": {
+  "时间啊，向前！": "act55side"
+ },
+ "char_v3/extended_char_ta_xi_ta": {
+  "昨日海": "act52side"
+ },
+ "char_v3/extended_char_ta_yi_xi_ya": {
+  "时间啊，向前！": "act55side"
+ },
+ "char_v3/extended_char_tai_fu": {
+  "将进酒": "act15side",
+  "怀黍离": "act31side",
+  "未尽篇章": "act11mini",
+  "登临意": "act23side",
+  "相见欢": "act40side",
+  "辞岁行": "act49side"
+ },
+ "char_v3/extended_char_tai_he": {
+  "司雷霆者": "story_leizi_set_1",
+  "将进酒": "act15side",
+  "局部坏死": "main_6",
+  "未尽篇章": "act11mini",
+  "登临意": "act23side",
+  "相见欢": "act40side",
+  "辞岁行": "act49side"
+ },
+ "char_v3/extended_char_tai_wei": {
+  "怀黍离": "act31side",
+  "相见欢": "act40side",
+  "辞岁行": "act49side"
+ },
+ "char_v3/extended_char_tang_ya": {
+  "昨日已死": "story_tanya_set_1",
+  "相变临界": "main_17"
+ },
+ "char_v3/extended_char_te_lei_xi_si": {
+  "同行人": "story_ascln_set_1",
+  "巴别塔": "act33side",
+  "恶兆湍流": "main_13",
+  "惊霆无声": "main_12",
+  "慈悲灯塔": "main_14",
+  "淬火尘霾": "main_11",
+  "生于黑夜": "act9d0",
+  "破碎日冕": "main_10",
+  "离解复合": "main_15",
+  "苦难摇篮": "main_7",
+  "风暴瞭望": "main_9"
+ },
+ "char_v3/extended_char_te_lei_xi_ya": {
+  "同行人": "story_ascln_set_1",
+  "天空与流云": "story_cello_set_1",
+  "如我所见": "act8mini",
+  "孤星": "act25side",
+  "巴别塔": "act33side",
+  "恶兆湍流": "main_13",
+  "惊霆无声": "main_12",
+  "慈悲灯塔": "main_14",
+  "我们明日见": "act18mini",
+  "无处不在": "story_mantra_set_1",
+  "淬火尘霾": "main_11",
+  "生于黑夜": "act9d0",
+  "破碎日冕": "main_10",
+  "离解复合": "main_15",
+  "难得认真": "story_bldsk_set_2"
+ },
+ "char_v3/extended_char_te_li_bo_lie_fu_gong_jue": {
+  "人们，我们": "act51side"
+ },
+ "char_v3/extended_char_ti_ao": {
+  "挽歌燃烧殆尽": "act41side"
+ },
+ "char_v3/extended_char_tian_tian_qian": {
+  "月行水上": "act54side"
+ },
+ "char_v3/extended_char_tie_zhai": {
+  "墟": "act44side"
+ },
+ "char_v3/extended_char_tuo_lan": {
+  "日暮寻路": "act12mini",
+  "长夜临光": "act13side"
+ },
+ "char_v3/extended_char_tuo_xi_ya": {
+  "十字路口": "act20mini"
+ },
+ "char_v3/extended_char_wa_er_wa_la": {
+  "人们，我们": "act51side"
+ },
+ "char_v3/extended_char_wa_gu": {
+  "揭幕者们": "act38side",
+  "气味游戏": "story_whitw2_set_1"
+ },
+ "char_v3/extended_char_wa_la_he": {
+  "叙拉古人": "act21side"
+ },
+ "char_v3/extended_char_wa_lai_si": {
+  "银心湖列车": "act30side",
+  "风雪过境": "act14side"
+ },
+ "char_v3/extended_char_wa_lian_ting": {
+  "时间啊，向前！": "act55side"
+ },
+ "char_v3/extended_char_wa_lie_li": {
+  "乌萨斯的孩子们": "act10d5"
+ },
+ "char_v3/extended_char_wa_lie_li_ao": {
+  "昨日海": "act52side"
+ },
+ "char_v3/extended_char_wan_ni_ya_da_gong": {
+  "遗尘漫步": "act18d0"
+ },
+ "char_v3/extended_char_wan_qin_cheng": {
+  "怀黍离": "act31side"
+ },
+ "char_v3/extended_char_wang_qiu": {
+  "梦想中的好生活": "story_rosesa_set_1",
+  "第一道伤疤": "story_rfalcn_set_2"
+ },
+ "char_v3/extended_char_wei_en": {
+  "照我以火": "act22side"
+ },
+ "char_v3/extended_char_wei_er_li_fu": {
+  "众生行记": "act42side",
+  "吾导先路": "act16side",
+  "在干净明亮的夜晚": "story_phenxi_set_2",
+  "新的高峰": "story_slchan_set_2",
+  "月行水上": "act54side"
+ },
+ "char_v3/extended_char_wei_lian_shu": {
+  "有用无用": "story_windft_set_2"
+ },
+ "char_v3/extended_char_wei_ling_dun_gong_jue": {
+  "恶兆湍流": "main_13",
+  "惊霆无声": "main_12",
+  "慈悲灯塔": "main_14",
+  "我们明日见": "act18mini",
+  "淬火尘霾": "main_11",
+  "照我以火": "act22side"
+ },
+ "char_v3/extended_char_wei_ren_xing_jing": {
+  "墟": "act44side"
+ },
+ "char_v3/extended_char_wei_wei_ta": {
+  "月行水上": "act54side"
+ },
+ "char_v3/extended_char_wei_yan_wu": {
+  "一鼓作气": "story_chen_set_1",
+  "喧闹法则": "act5d0",
+  "多索雷斯假日": "act12side",
+  "小心火烛": "story_sqrrel_set_1",
+  "就任前夕": "story_swire_set_1",
+  "局部坏死": "main_6",
+  "异卵同生": "main_2",
+  "怒号光明": "main_8",
+  "抉择过后": "story_hsguma_set_1",
+  "新潮旧浪": "story_lin_set_1",
+  "洪炉示岁": "act6d5",
+  "火山旅梦": "act27side",
+  "登临意": "act23side",
+  "相见欢": "act40side",
+  "苦难摇篮": "main_7",
+  "辞岁行": "act49side",
+  "靶向药物": "main_5"
+ },
+ "char_v3/extended_char_wen_de_mi_er_gong_jue": {
+  "恶兆湍流": "main_13",
+  "惊霆无声": "main_12"
+ },
+ "char_v3/extended_char_wen_sen_te_bo_jue": {
+  "遗尘漫步": "act18d0"
+ },
+ "char_v3/extended_char_wen_yue": {
+  "三餐一日": "story_lmlee_set_1",
+  "墟": "act44side",
+  "多索雷斯假日": "act12side",
+  "局部坏死": "main_6",
+  "忍者之道": "story_yuki_set_1",
+  "怒号光明": "main_8",
+  "此地之外": "act15d5",
+  "洪炉示岁": "act6d5",
+  "相见欢": "act40side",
+  "苦难摇篮": "main_7",
+  "靶向药物": "main_5"
+ },
+ "char_v3/extended_char_weng_bei_tuo": {
+  "体面的本分": "story_talr_set_1",
+  "揭幕者们": "act38side"
+ },
+ "char_v3/extended_char_wo_ao": {
+  "太阳甩在身后": "act35side",
+  "遗失之物": "story_lasher_set_1"
+ },
+ "char_v3/extended_char_wo_er_fu": {
+  "无忧梦呓": "act45side",
+  "星星不愿入睡": "act56side"
+ },
+ "char_v3/extended_char_wo_li_ke_bo_jue": {
+  "照我以火": "act22side"
+ },
+ "char_v3/extended_char_wo_lun_zuo_wa_bo_jue_fu_ren": {
+  "人们，我们": "act51side"
+ },
+ "char_v3/extended_char_wu_de_luo": {
+  "不义之财": "act28side",
+  "众生行记": "act42side",
+  "徽章": "story_jesca2_set_1"
+ },
+ "char_v3/extended_char_wu_er_su_la": {
+  "尘影余音": "act18side",
+  "阳光洒落之前": "story_pianst_set_2"
+ },
+ "char_v3/extended_char_wu_lu_lu": {
+  "直到大地变成一颗酸橙": "act53side"
+ },
+ "char_v3/extended_char_wu_ming_shao_nian": {
+  "春分": "act14mini"
+ },
+ "char_v3/extended_char_xi_er_da": {
+  "众生行记": "act42side",
+  "反常光谱": "main_16",
+  "时间啊，向前！": "act55side",
+  "相变临界": "main_17",
+  "离解复合": "main_15"
+ },
+ "char_v3/extended_char_xi_er_fu": {
+  "出苍白海": "act39side"
+ },
+ "char_v3/extended_char_xi_er_ka": {
+  "时间啊，向前！": "act55side",
+  "相变临界": "main_17"
+ },
+ "char_v3/extended_char_xi_er_sha": {
+  "风暴瞭望": "main_9"
+ },
+ "char_v3/extended_char_xi_er_wei_ya": {
+  "不义之财": "act28side"
+ },
+ "char_v3/extended_char_xi_lei_shao_wei": {
+  "恶兆湍流": "main_13",
+  "慈悲灯塔": "main_14",
+  "我们明日见": "act18mini",
+  "追迹日落以西": "act37side"
+ },
+ "char_v3/extended_char_xi_meng": {
+  "星星不愿入睡": "act56side"
+ },
+ "char_v3/extended_char_xi_ni_si_ka": {
+  "雅赛努斯复仇记": "act48side"
+ },
+ "char_v3/extended_char_xi_si": {
+  "拂晓的乐声": "story_ctable_set_2"
+ },
+ "char_v3/extended_char_xi_xi_li_fu_ren": {
+  "众生行记": "act42side",
+  "叙拉古人": "act21side",
+  "未来将至": "story_vigil_set_1"
+ },
+ "char_v3/extended_char_xiang_bei": {
+  "泰拉饭": "act36side",
+  "眠于树影之中": "act15mini"
+ },
+ "char_v3/extended_char_xiao_bai_sha": {
+  "女巫夜话": "story_nights_set_2"
+ },
+ "char_v3/extended_char_xiao_guan": {
+  "恶兆湍流": "main_13",
+  "惊霆无声": "main_12",
+  "慈悲灯塔": "main_14",
+  "我们明日见": "act18mini",
+  "挽歌燃烧殆尽": "act41side",
+  "照我以火": "act22side"
+ },
+ "char_v3/extended_char_xiao_sha_di_shou": {
+  "夜晚荒漠上的鳞群": "story_ray_set_1",
+  "月下舞者": "story_ray_set_2"
+ },
+ "char_v3/extended_char_xiao_yu": {
+  "未必空": "story_saga_set_1"
+ },
+ "char_v3/extended_char_xie_er_gai": {
+  "反常光谱": "main_16",
+  "局部坏死": "main_6",
+  "怒号光明": "main_8",
+  "苦难摇篮": "main_7",
+  "遗尘漫步": "act18d0"
+ },
+ "char_v3/extended_char_xie_er_ge": {
+  "人们，我们": "act51side",
+  "时间啊，向前！": "act55side"
+ },
+ "char_v3/extended_char_xie_li": {
+  "红丝绒": "act43side"
+ },
+ "char_v3/extended_char_xing_ban": {
+  "尘影余音": "act18side",
+  "无名之花": "story_hbisc2_set_1"
+ },
+ "char_v3/extended_char_xue_guai_xiao_dui": {
+  "局部坏死": "main_6"
+ },
+ "char_v3/extended_char_xue_mo_da_jun": {
+  "巴别塔": "act33side",
+  "恶兆湍流": "main_13",
+  "慈悲灯塔": "main_14",
+  "淬火尘霾": "main_11",
+  "破碎日冕": "main_10"
+ },
+ "char_v3/extended_char_xue_qi_shi": {
+  "未尽篇章": "act11mini",
+  "长夜临光": "act13side"
+ },
+ "char_v3/extended_char_ya": {
+  "登临意": "act23side",
+  "相见欢": "act40side",
+  "辞岁行": "act49side"
+ },
+ "char_v3/extended_char_ya_luo_mi_er": {
+  "时间啊，向前！": "act55side"
+ },
+ "char_v3/extended_char_ya_na": {
+  "丛林症结": "act21mini"
+ },
+ "char_v3/extended_char_ya_si_peng": {
+  "未许之地": "act47side"
+ },
+ "char_v3/extended_char_ye_fu_gen_ni": {
+  "时间啊，向前！": "act55side",
+  "相变临界": "main_17"
+ },
+ "char_v3/extended_char_ye_lie_mei": {
+  "人们，我们": "act51side"
+ },
+ "char_v3/extended_char_yi": {
+  "终局": "story_wang_set_1",
+  "辞岁行": "act49side",
+  "镜中集": "act19mini"
+ },
+ "char_v3/extended_char_yi_an": {
+  "日色温柔": "story_cathy_set_1"
+ },
+ "char_v3/extended_char_yi_di_da": {
+  "众生行记": "act42side",
+  "月行水上": "act54side",
+  "砸碎一抹微笑": "story_graceb_set_1"
+ },
+ "char_v3/extended_char_yi_jing": {
+  "泡影苍霆": "act50side"
+ },
+ "char_v3/extended_char_yi_la": {
+  "灯火序曲": "act7mini"
+ },
+ "char_v3/extended_char_yi_lei_ni": {
+  "十字路口": "act20mini",
+  "揭幕者们": "act38side",
+  "欲摘其冠": "story_crosly_set_1"
+ },
+ "char_v3/extended_char_yi_li_ya": {
+  "反常光谱": "main_16",
+  "局部坏死": "main_6",
+  "怒号光明": "main_8",
+  "相变临界": "main_17",
+  "遗尘漫步": "act18d0"
+ },
+ "char_v3/extended_char_yi_na_la": {
+  "直到大地变成一颗酸橙": "act53side"
+ },
+ "char_v3/extended_char_yi_na_mu": {
+  "以酒精之名！": "story_gvial2_set_1",
+  "合格的战士": "story_flint_set_1",
+  "奇景": "story_asbest_set_1",
+  "密林悍将归来": "act12d0",
+  "密林狂想": "story_zumama_set_1",
+  "火山旅梦": "act27side",
+  "理想城：长夏狂欢季": "act20side"
+ },
+ "char_v3/extended_char_yi_si": {
+  "众生行记": "act42side",
+  "喧闹法则": "act5d0",
+  "高楼之上": "story_mostma_set_1"
+ },
+ "char_v3/extended_char_yi_wan": {
+  "眠于树影之中": "act15mini"
+ },
+ "char_v3/extended_char_yi_wan_jie_li_si_ta_shi_yi_shi": {
+  "众生行记": "act42side",
+  "吾导先路": "act16side",
+  "天空与流云": "story_cello_set_1",
+  "崔林特尔梅之金": "act29side",
+  "慈悲灯塔": "main_14",
+  "我们明日见": "act18mini",
+  "月行水上": "act54side",
+  "离解复合": "main_15",
+  "空想花庭": "act26side"
+ },
+ "char_v3/extended_char_yi_wei_ge_na_de": {
+  "众生行记": "act42side",
+  "崔林特尔梅之金": "act29side",
+  "晚霞下的演奏": "story_baslin_set_1"
+ },
+ "char_v3/extended_char_yi_zuo_mao": {
+  "直到大地变成一颗酸橙": "act53side"
+ },
+ "char_v3/extended_char_you_ka_tan": {
+  "吾导先路": "act16side",
+  "未尽篇章": "act11mini",
+  "银心湖列车": "act30side",
+  "雪山降临1101": "act46side",
+  "风雪过境": "act14side"
+ },
+ "char_v3/extended_char_you_la": {
+  "人们，我们": "act51side"
+ },
+ "char_v3/extended_char_you_li_ye": {
+  "巴别塔": "act33side"
+ },
+ "char_v3/extended_char_you_ling": {
+  "众生行记": "act42side",
+  "离解复合": "main_15"
+ },
+ "char_v3/extended_char_yu_cheng": {
+  "相见欢": "act40side"
+ },
+ "char_v3/extended_char_ze_nuo": {
+  "日暮寻路": "act12mini"
+ },
+ "char_v3/extended_char_zha_luo": {
+  "叙拉古人": "act21side",
+  "揭幕者们": "act38side",
+  "气味游戏": "story_whitw2_set_1"
+ },
+ "char_v3/extended_char_zhang_nu": {
+  "追迹日落以西": "act37side"
+ },
+ "char_v3/extended_char_zhe_ye": {
+  "墟": "act44side"
+ },
+ "char_v3/extended_char_zhen_long": {
+  "相见欢": "act40side",
+  "辞岁行": "act49side"
+ },
+ "char_v3/extended_char_zheng_chou": {
+  "镜中集": "act19mini"
+ },
+ "char_v3/extended_char_zheng_qing_yue": {
+  "将进酒": "act15side",
+  "未尽篇章": "act11mini",
+  "武为何物": "story_waaifu_set_1"
+ },
+ "char_v3/extended_char_zheng_zong": {
+  "泡影苍霆": "act50side"
+ },
+ "char_v3/extended_char_zhu_jiao": {
+  "崔林特尔梅之金": "act29side",
+  "愚人号": "act17side",
+  "此地之外": "act15d5",
+  "离解复合": "main_15",
+  "空想花庭": "act26side",
+  "覆潮之下": "act18d3"
+ },
+ "char_v3/extended_char_zhu_li_ji_qi_ren_0429": {
+  "理想城：长夏狂欢季": "act20side"
+ },
+ "char_v3/extended_char_zhu_yan_qi_shi": {
+  "心甘情愿": "story_blemsh_set_1",
+  "长夜临光": "act13side"
+ },
+ "char_v3/extended_char_zu_bai_er": {
+  "太阳甩在身后": "act35side"
+ },
+ "char_v3/extended_char_zui_hou_de_qi_shi": {
+  "愚人号": "act17side",
+  "生路": "act34side"
+ },
+ "char_v3/extended_char_zuo_jia": {
+  "挽歌燃烧殆尽": "act41side"
+ },
+ "char_v3/extended_char_zuo_xuan_liao": {
+  "怀黍离": "act31side",
+  "昔我往矣": "story_chyue_set_1",
+  "最后的比武": "story_bdhkgt_set_1",
+  "登临意": "act23side",
+  "相见欢": "act40side",
+  "辞岁行": "act49side",
+  "镜中集": "act19mini"
+ },
+ "stories/act16d5": {
+  "洪炉示岁": "act6d5"
+ },
+ "stories/act54side": {
+  "众生行记": "act42side"
+ },
+ "stories/act55side": {
+  "乌萨斯的孩子们": "act10d5",
+  "人们，我们": "act51side",
+  "反常光谱": "main_16",
+  "相变临界": "main_17",
+  "离解复合": "main_15"
+ }
+}

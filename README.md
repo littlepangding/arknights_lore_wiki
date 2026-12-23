@@ -10,7 +10,36 @@
 - [最新角色数据](data/char_v3/) · [最新活动与密录数据](data/stories/)
 - [角色总表（展示页）](docs/char_index.md) · [活动总表（展示页）](docs/story_index.md)
 
-`data/` 保存已发布的 Wiki 文本及配套生成提示词；`docs/` 保存 Markdown 展示页与索引。2026 年 7 月 21 日起的以下更新已同步至 `data/`，对应展示页尚未同步，因此近期更新记录直接链接到最新文本。
+`data/` 保存已发布的 Wiki 文本；`data/provenance/` 保存每页、每句对应的官方原文出处（JSON）；`docs/` 保存 Markdown 展示页与索引。自 2026-12-23 起，展示页已与 `data/` 全部同步。
+
+## 2026-12-23 · 全面翻新数据源
+
+本次没有新增剧情，而是把整套数据源从头翻新：剧情 Wiki、角色活动总结和角色主页全部依据官方原文重新生成，每一句都标注了原文出处，并逐层做了核对。
+
+### 重新生成了什么
+
+- **剧情 Wiki**：重新生成 476 页（2026-09 之前生成的全部活动、主线和干员密录）；此后生成的 20 页本已经过逐条核对，保持不变。
+- **角色活动总结**（各角色主页依据的"角色 × 活动"总结）：按活动重新生成，共 3,532 个块。生成时一次读完整个活动的原文，先写剧情 Wiki，再为该活动中的每个角色写总结，篇幅按角色在该活动中的戏份确定。
+- **角色主页**：932 页依据官方档案和已核实的活动总结重新生成，不再参考旧页面。
+- **原文出处**：新增 `data/provenance/`，记录每段文字对应的官方原文文件和行号，方便核对。
+
+### 修正了哪些系统性问题
+
+- **角色身份**：整理了一份统一的身份表，把代号、本名、异格名、称号、伪装名、剧情中的称呼对应到同一个人。过去以本名出场的角色（如出苍白海中的伊西多＝棘刺、崔林特尔梅之金中的费德里科＝送葬人、银心湖列车中的恩希欧迪斯＝银灰）会漏掉相关活动，这次全部补上。
+- **同名不同人**：区分了泡影国将军月见夜与 A6 小队的月见夜、三个不同的吉拉、近卫局的盾卫与整合运动的盾卫等；"赦罪师""天灾信使""医生"等泛称不再被当成某个具体角色。
+- **重复页面**：同一人物原有两个页面的（如叶莉莎与叶莉萨维塔·拉齐萨拉、森内彻与松桐、Mantra 与真言）合并为一页，删除 34 个重复页和 2 个内容损坏的页面。
+- **别名表**：`data/char_alias.txt` 按身份表重建，从 283 行扩充到 942 行；删除了核实为错误或仅为一次性称呼的别名。
+
+### 质量核对
+
+每一阶段生成后都由另一个模型独立抽检，逐条对照原文：
+
+| 内容 | 抽检规模 | 确认错误（每百条论断） | 旧版 |
+| --- | --- | --- | --- |
+| 剧情 Wiki + 角色活动总结 | 171 份、9,080 条 | 0.30 | 剧情 Wiki 8.4、活动总结 10.9 |
+| 角色主页 | 99 页、11,463 条 | 0.42（抽检发现的问题已全部修正并复核） | 7.2 |
+
+错误率大幅下降，但仍不是零，内容依然以娱乐为主，发现错误欢迎 open issue。
 
 ## 2026-09-16 · 月行水上
 
@@ -83,7 +112,7 @@
 - [珊比](data/char_v3/char_4235_thumpy.txt)
 - [时隙](data/char_v3/char_4236_tmslot.txt)
 - [嘉辛塔](data/char_v3/char_4237_jcinta.txt)
-- [高登·谭农](data/char_v3/extended_char_295009.txt)
+- [高登·谭农](data/char_v3/char_4213_skybx.txt)
 - [阿什顿](data/char_v3/extended_char_a_shen_dun.txt)
 - [齐提特-努库尔提](data/char_v3/extended_char_af1722.txt)
 - [巴尼特](data/char_v3/extended_char_ba_ni_te.txt)
@@ -159,7 +188,7 @@
 - [乌有](docs/char_v3/char_455_nothin.md)
 - [克洛丝](docs/char_v3/char_124_kroos.md)
 - [凛冬](docs/char_v3/char_115_headbr.md)
-- [米拉娜](docs/char_v3/extended_char_mi_la_na.md)
+- [米拉娜](docs/char_v3/extended_char_c9a17c.md)
 - [龙舌兰](docs/char_v3/char_486_takila.md)
 - [寻澜](docs/char_v3/char_4052_surfer.md)
 - [月见夜](docs/char_v3/char_283_midn.md)
@@ -197,9 +226,9 @@
 - [艾丽塔·瓦卢耶娃](docs/char_v3/extended_char_c9a17c.md)
 - [克利姆·瓦卢耶夫](docs/char_v3/extended_char_6a2d01.md)
 - [纳斯塔霞](docs/char_v3/extended_char_na_si_ta_xia.md)
-- [叶莉莎](docs/char_v3/extended_char_ye_li_sha.md)
+- [叶莉莎](docs/char_v3/extended_char_e0924e.md)
 - [瓦西里·戈尔奇科夫](docs/char_v3/extended_char_68764b.md)
-- [米拉娜](docs/char_v3/extended_char_mi_la_na.md)
+- [米拉娜](docs/char_v3/extended_char_c9a17c.md)
 
 ### 更新 角色
 - [阿米娅](docs/char_v3/char_002_amiya.md)
@@ -212,9 +241,9 @@
 - [普瑞赛斯](docs/char_v3/extended_char_pu_rui_sai_si.md)
 - [伊利亚](docs/char_v3/extended_char_yi_li_ya.md)
 - [希尔达](docs/char_v3/extended_char_xi_er_da.md)
-- [塔露拉](docs/char_v3/extended_char_ta_lu_la.md)
+- [塔露拉](docs/char_v3/char_4247_oxi.md)
 - [雷德](docs/char_v3/extended_char_lei_de.md)
-- [费奥多尔](docs/char_v3/extended_char_fei_ao_duo_er.md)
+- [费奥多尔](docs/char_v3/char_4244_tocka.md)
 
 ## 2026-04-08
 
@@ -228,10 +257,10 @@
 - [伯塔尼](docs/char_v3/char_4223_botany.md)
 - [乌啾](docs/char_v3/char_4224_turdus.md)
 - [安托沙](docs/char_v3/extended_char_an_tuo_sha.md)
-- [奥尔佳](docs/char_v3/extended_char_ao_er_jia.md)
+- [奥尔佳](docs/char_v3/char_4245_alga.md)
 - [巴普洛维奇](docs/char_v3/extended_char_ba_pu_luo_wei_qi.md)
 - [法杰伊](docs/char_v3/extended_char_fa_jie_yi.md)
-- [费奥多尔](docs/char_v3/extended_char_fei_ao_duo_er.md)
+- [费奥多尔](docs/char_v3/char_4244_tocka.md)
 - [格罗莫夫](docs/char_v3/extended_char_ge_luo_mo_fu.md)
 - [拉列亚](docs/char_v3/extended_char_la_lie_ya.md)
 - [列昂尼德](docs/char_v3/extended_char_lie_ang_ni_de.md)
@@ -240,7 +269,7 @@
 - [帕夫洛男爵](docs/char_v3/extended_char_pa_fu_luo_nan_jue.md)
 - [特里波列夫公爵](docs/char_v3/extended_char_te_li_bo_lie_fu_gong_jue.md)
 - [瓦尔瓦拉](docs/char_v3/extended_char_wa_er_wa_la.md)
-- [瓦西里](docs/char_v3/extended_char_wa_xi_li.md)
+- [瓦西里](docs/char_v3/extended_char_68764b.md)
 - [沃伦佐娃伯爵夫人](docs/char_v3/extended_char_wo_lun_zuo_wa_bo_jue_fu_ren.md)
 - [叶列梅](docs/char_v3/extended_char_ye_lie_mei.md)
 - [尤拉](docs/char_v3/extended_char_you_la.md)
@@ -315,7 +344,7 @@
 - [宁辞秋](docs/char_v3/extended_char_ning_ci_qiu.md)
 - [宁述](docs/char_v3/extended_char_ning_shu.md)
 - [太傅](docs/char_v3/extended_char_tai_fu.md)
-- [望](docs/char_v3/extended_char_wang.md)
+- [望](docs/char_v3/char_2027_wang.md)
 - [魏彦吾](docs/char_v3/extended_char_wei_yan_wu.md)
 - [睚](docs/char_v3/extended_char_ya.md)
 - [左宣辽](docs/char_v3/extended_char_zuo_xuan_liao.md)
@@ -392,16 +421,16 @@
 ## 2025-11-01
 
 - [雪山降临1101](docs/stories/act46side.md), [你与时间同长](docs/stories/story_cetsyr_set_1.md)(魔王), [骑士的旅程](docs/stories/story_blkkgt_set_1.md)(锏), [谢拉格假期](docs/stories/story_halo2_set_1.md)(溯光星源), [我们都一样](docs/stories/story_lava2_set_1.md)(炎狱炎熔), [好运相伴](docs/stories/story_kichi_set_1.md)(吉星), [射向群山的最后一箭](docs/stories/story_snhunt_set_1.md)(雪猎)
-- [雪猎](docs/char_v3/char_4211_snhunt.md), [银灰](docs/char_v3/char_172_svrash.md), [协律](docs/char_v3/char_4051_akkord.md), [哈蒂娅](docs/char_v3/char_394_hadiya.md), [初雪](docs/char_v3/char_174_slbell.md), [菈塔托丝·布朗陶](docs/char_v3/extended_char_0c1da6.md), [休露丝·布朗陶](docs/char_v3/extended_char_b6a906.md), [阿克托斯·佩尔罗契](docs/char_v3/extended_char_b08aae.md), [灵知](docs/char_v3/char_206_gnosis.md), [星源](docs/char_v3/char_135_halo.md), [卡罗琳](docs/char_v3/extended_char_ka_luo_lin.md), [阿德颂长老](docs/char_v3/extended_char_a_de_song_zhang_lao.md), [茱安娜](docs/char_v3/extended_char_zhu_an_na.md), [锏](docs/char_v3/char_4116_blkkgt.md), [开斯特公爵](docs/char_v3/extended_char_kai_si_te_gong_jue.md), [哈洛德](docs/char_v3/char_4114_harold.md), [阿尔贝塔](docs/char_v3/extended_char_a_er_bei_ta.md), [尤卡坦](docs/char_v3/extended_char_you_ka_tan.md), [莫希](docs/char_v3/extended_char_mo_xi.md)
+- [雪猎](docs/char_v3/char_4211_snhunt.md), [银灰](docs/char_v3/char_172_svrash.md), [协律](docs/char_v3/char_4051_akkord.md), [哈蒂娅](docs/char_v3/char_394_hadiya.md), [初雪](docs/char_v3/char_174_slbell.md), [菈塔托丝·布朗陶](docs/char_v3/extended_char_0c1da6.md), [休露丝·布朗陶](docs/char_v3/extended_char_b6a906.md), [阿克托斯·佩尔罗契](docs/char_v3/extended_char_b08aae.md), [灵知](docs/char_v3/char_206_gnosis.md), [星源](docs/char_v3/char_135_halo.md), [卡罗琳](docs/char_v3/extended_char_ka_luo_lin.md), [阿德颂长老](docs/char_v3/extended_char_a_de_song_zhang_lao.md), [茱安娜](docs/char_v3/char_4211_snhunt.md), [锏](docs/char_v3/char_4116_blkkgt.md), [开斯特公爵](docs/char_v3/extended_char_kai_si_te_gong_jue.md), [哈洛德](docs/char_v3/char_4114_harold.md), [阿尔贝塔](docs/char_v3/extended_char_a_er_bei_ta.md), [尤卡坦](docs/char_v3/extended_char_you_ka_tan.md), [莫希](docs/char_v3/extended_char_mo_xi.md)
 
 ## 2025-10-10
 
 ### 更新 活动
 - [反常光谱](docs/stories/main_16.md)
 ### 新增 角色
-[阿发](docs/char_v3/extended_char_a_fa.md),[“小公爵”](docs/char_v3/extended_char_bffb5a.md),[老船夫](docs/char_v3/extended_char_lao_chuan_fu.md),[马克维茨](docs/char_v3/extended_char_ma_ke_wei_ci.md),[乔万娜](docs/char_v3/extended_char_qiao_wan_na.md),[挑山人](docs/char_v3/extended_char_tiao_shan_ren.md),[维特](docs/char_v3/extended_char_wei_te.md),[最后的骑士](docs/char_v3/extended_char_zui_hou_de_qi_shi.md),[娜迦](docs/char_v3/extended_char_na_jia.md)
+[阿发](docs/char_v3/extended_char_a_fa.md),[“小公爵”](docs/char_v3/extended_char_ai_li_nuo.md),[老船夫](docs/char_v3/extended_char_shen_lou.md),[马克维茨](docs/char_v3/extended_char_ma_ke_wei_ci.md),[乔万娜](docs/char_v3/extended_char_qiao_wan_na.md),[挑山人](docs/char_v3/extended_char_shang_zhong.md),[维特](docs/char_v3/extended_char_8af9ec.md),[最后的骑士](docs/char_v3/extended_char_zui_hou_de_qi_shi.md),[娜迦](docs/char_v3/extended_char_na_jia.md)
 ### 更新 角色
-[弑君者](docs/char_v3/char_1502_crosly.md),[极境](docs/char_v3/char_401_elysm.md),[泰特斯·白杨](docs/char_v3/extended_char_8e4131.md),[博士](docs/char_v3/extended_char_bo_shi.md),[大嘴莫布](docs/char_v3/extended_char_da_zui_mo_bu.md),[发言人恰尔内](docs/char_v3/extended_char_fa_yan_ren_qia_er_nei.md),[可露希尔](docs/char_v3/extended_char_ke_lu_xi_er.md),[麦基](docs/char_v3/extended_char_mai_ji.md),[普瑞赛斯](docs/char_v3/extended_char_pu_rui_sai_si.md),[鼠王](docs/char_v3/extended_char_shu_wang.md),[瓦拉赫](docs/char_v3/extended_char_wa_la_he.md),[万尼亚大公](docs/char_v3/extended_char_wan_ni_ya_da_gong.md),[西西里夫人](docs/char_v3/extended_char_xi_xi_li_fu_ren.md)
+[弑君者](docs/char_v3/char_1502_crosly.md),[极境](docs/char_v3/char_401_elysm.md),[泰特斯·白杨](docs/char_v3/extended_char_8e4131.md),[博士](docs/char_v3/extended_char_bo_shi.md),[大嘴莫布](docs/char_v3/extended_char_da_zui_mo_bu.md),[发言人恰尔内](docs/char_v3/extended_char_fa_yan_ren_qia_er_nei.md),[可露希尔](docs/char_v3/char_4228_closur.md),[麦基](docs/char_v3/extended_char_mai_ji.md),[普瑞赛斯](docs/char_v3/extended_char_pu_rui_sai_si.md),[鼠王](docs/char_v3/extended_char_shu_wang.md),[瓦拉赫](docs/char_v3/extended_char_wa_la_he.md),[万尼亚大公](docs/char_v3/extended_char_wan_ni_ya_da_gong.md),[西西里夫人](docs/char_v3/extended_char_xi_xi_li_fu_ren.md)
 ### 删除重复角色
 [科谢尼娅·涅留朵娃]实际为[冬时](docs/char_v3/char_4208_wintim.md),[别乔克]实际为[折桠](docs/char_v3/char_4207_branch.md)
 ## 2025-10-09 Update
@@ -412,7 +441,7 @@
 
 ### 新增/更新 角色
 
-[真言](docs/char_v3/char_4204_mantra.md), [冬时](docs/char_v3/char_4208_wintim.md), [折桠](docs/char_v3/char_4207_branch.md), [阿米娅](docs/char_v3/char_002_amiya.md), [Mon3tr](docs/char_v3/char_4179_monstr.md), [Raidian](docs/char_v3/char_614_acsupo.md), [阿洛伊泽·戈尔奇科娃](docs/char_v3/extended_char_292b3c.md), [叶莉萨维塔·拉齐萨拉](docs/char_v3/extended_char_e0924e.md), [科谢尼娅·涅留朵娃](docs/char_v3/extended_char_3420b4.md), [雷尔金](docs/char_v3/extended_char_lei_er_jin.md), [尼克托](docs/char_v3/extended_char_ni_ke_tuo.md), [霍里](docs/char_v3/extended_char_huo_li.md), 别乔克（暂无独立展示页）, [希尔达](docs/char_v3/extended_char_xi_er_da.md), [塔露拉](docs/char_v3/extended_char_ta_lu_la.md), [九](docs/char_v3/extended_char_jiu.md), [苏利文·斯米尔诺夫](docs/char_v3/extended_char_7d359f.md), [特蕾西娅](docs/char_v3/extended_char_te_lei_xi_ya.md), [凯尔希](docs/char_v3/char_003_kalts.md), [尤里欧·布兰科·安东尼奥](docs/char_v3/extended_char_c199ba.md), [娜蒂](docs/char_v3/extended_char_na_di.md), [斯科特议员](docs/char_v3/extended_char_si_ke_te_yi_yuan.md), [蒂比](docs/char_v3/char_4191_tippi.md), [马修·托马斯](docs/char_v3/extended_char_d27430.md), [艾琳·亨特](docs/char_v3/extended_char_d65a97.md), [波卜](docs/char_v3/char_487_bobb.md), [松果](docs/char_v3/char_440_pinecn.md), [爱德森](docs/char_v3/extended_char_ai_de_sen.md), [卡夫卡](docs/char_v3/char_214_kafka.md)
+[真言](docs/char_v3/char_4204_mantra.md), [冬时](docs/char_v3/char_4208_wintim.md), [折桠](docs/char_v3/char_4207_branch.md), [阿米娅](docs/char_v3/char_002_amiya.md), [Mon3tr](docs/char_v3/char_4179_monstr.md), [Raidian](docs/char_v3/char_4195_radian.md), [阿洛伊泽·戈尔奇科娃](docs/char_v3/extended_char_292b3c.md), [叶莉萨维塔·拉齐萨拉](docs/char_v3/extended_char_e0924e.md), [科谢尼娅·涅留朵娃](docs/char_v3/char_4208_wintim.md), [雷尔金](docs/char_v3/extended_char_lei_er_jin.md), [尼克托](docs/char_v3/extended_char_ni_ke_tuo.md), [霍里](docs/char_v3/extended_char_huo_li.md), 别乔克（暂无独立展示页）, [希尔达](docs/char_v3/extended_char_xi_er_da.md), [塔露拉](docs/char_v3/char_4247_oxi.md), [九](docs/char_v3/extended_char_jiu.md), [苏利文·斯米尔诺夫](docs/char_v3/extended_char_7d359f.md), [特蕾西娅](docs/char_v3/extended_char_te_lei_xi_ya.md), [凯尔希](docs/char_v3/char_003_kalts.md), [尤里欧·布兰科·安东尼奥](docs/char_v3/extended_char_c199ba.md), [娜蒂](docs/char_v3/extended_char_na_di.md), [斯科特议员](docs/char_v3/extended_char_si_ke_te_yi_yuan.md), [蒂比](docs/char_v3/char_4191_tippi.md), [马修·托马斯](docs/char_v3/extended_char_d27430.md), [艾琳·亨特](docs/char_v3/extended_char_d65a97.md), [波卜](docs/char_v3/char_487_bobb.md), [松果](docs/char_v3/char_440_pinecn.md), [爱德森](docs/char_v3/extended_char_ai_de_sen.md), [卡夫卡](docs/char_v3/char_214_kafka.md)
 
 ## 2025-09-09 Update
 
@@ -429,13 +458,13 @@
 - [无忧梦呓](docs/stories/act45side.md), [跃动的微光](docs/stories/story_nymph_set_1.md)(妮芙), [只待天明](docs/stories/story_wscoot_set_1.md)(骋风), [气味游戏](docs/stories/story_whitw2_set_1.md)(荒芜拉普兰德), [决斗](docs/stories/story_ashlok_set_1.md)(灰毫)
 
 新角色/更新角色:
-- [丰川祥子](docs/char_v3/char_4182_oblvns.md), [三角初华](docs/char_v3/char_4184_dolris.md), [祐天寺若麦](docs/char_v3/char_4185_amoris.md), [若叶睦](docs/char_v3/char_4183_mortis.md), [八幡海铃](docs/char_v3/char_4186_tmoris.md), [莫菲丝](docs/char_v3/extended_char_mo_fei_si.md), [爱丽丝](docs/char_v3/char_338_iris.md), [贝娜](docs/char_v3/char_369_bena.md), [艾雅法拉](docs/char_v3/char_180_amgoat.md), [空](docs/char_v3/char_101_sora.md), [红豆](docs/char_v3/char_290_vigna.md), [可颂](docs/char_v3/char_201_moeshd.md), [妮芙](docs/char_v3/char_4146_nymph.md)
+- [丰川祥子](docs/char_v3/char_4182_oblvns.md), [三角初华](docs/char_v3/char_4184_dolris.md), [祐天寺若麦](docs/char_v3/char_4185_amoris.md), [若叶睦](docs/char_v3/char_4183_mortis.md), [八幡海铃](docs/char_v3/char_4186_tmoris.md), [莫菲丝](docs/char_v3/char_4152_morphs.md), [爱丽丝](docs/char_v3/char_338_iris.md), [贝娜](docs/char_v3/char_369_bena.md), [艾雅法拉](docs/char_v3/char_180_amgoat.md), [空](docs/char_v3/char_101_sora.md), [红豆](docs/char_v3/char_290_vigna.md), [可颂](docs/char_v3/char_201_moeshd.md), [妮芙](docs/char_v3/char_4146_nymph.md)
 
 ## 2025-08-02 Update
 
 新活动:
 - [墟](docs/stories/act44side.md), [迁徙前日](docs/stories/story_ctrail_set_1.md)(云迹), [日色温柔](docs/stories/story_cathy_set_1.md)(凯瑟琳), [抉择过后](docs/stories/story_hsguma_set_1.md)(星熊), [鵺切的故事](docs/stories/story_utage_set_2.md)(宴), [在人群之中](docs/stories/story_kazema_set_2.md)(风丸)
-- [遥](docs/char_v3/char_4202_haruka.md), [电弧](docs/char_v3/char_4195_radian.md), [松桐](docs/char_v3/char_4199_makiri.md), [吉星](docs/char_v3/char_4203_kichi.md), [Pith](docs/char_v3/char_509_acast.md), [傀影](docs/char_v3/char_250_phatom.md), [惊蛰](docs/char_v3/char_306_leizi.md), [星熊](docs/char_v3/char_136_hsguma.md), [三船光平](docs/char_v3/extended_char_san_chuan_guang_ping.md), [铁斋](docs/char_v3/extended_char_tie_zhai.md), [惟任刑警](docs/char_v3/extended_char_wei_ren_xing_jing.md), [森内彻](docs/char_v3/extended_char_sen_nei_che.md), [哲也](docs/char_v3/extended_char_zhe_ye.md), [更纱](docs/char_v3/extended_char_geng_sha.md), [澪](docs/char_v3/extended_char_ling.md), [云迹](docs/char_v3/char_4165_ctrail.md), [凯瑟琳](docs/char_v3/char_4162_cathy.md), [克拉拉](docs/char_v3/extended_char_ke_la_la.md), [伊安](docs/char_v3/extended_char_yi_an.md), [阿森](docs/char_v3/extended_char_a_sen.md), [阿祥](docs/char_v3/extended_char_a_xiang.md), [大头](docs/char_v3/extended_char_da_tou.md), [董阿伯](docs/char_v3/extended_char_dong_a_bo.md), [鼠王](docs/char_v3/extended_char_shu_wang.md), [魏彦吾](docs/char_v3/extended_char_wei_yan_wu.md), [宴](docs/char_v3/char_337_utage.md), [绮良](docs/char_v3/char_478_kirara.md), [风丸](docs/char_v3/char_4016_kazema.md), [苦根](docs/char_v3/extended_char_ku_gen.md)
+- [遥](docs/char_v3/char_4202_haruka.md), [电弧](docs/char_v3/char_4195_radian.md), [松桐](docs/char_v3/char_4199_makiri.md), [吉星](docs/char_v3/char_4203_kichi.md), [Pith](docs/char_v3/char_509_acast.md), [傀影](docs/char_v3/char_250_phatom.md), [惊蛰](docs/char_v3/char_306_leizi.md), [星熊](docs/char_v3/char_136_hsguma.md), [三船光平](docs/char_v3/extended_char_san_chuan_guang_ping.md), [铁斋](docs/char_v3/extended_char_tie_zhai.md), [惟任刑警](docs/char_v3/extended_char_wei_ren_xing_jing.md), [森内彻](docs/char_v3/char_4199_makiri.md), [哲也](docs/char_v3/extended_char_zhe_ye.md), [更纱](docs/char_v3/extended_char_geng_sha.md), [澪](docs/char_v3/extended_char_ling.md), [云迹](docs/char_v3/char_4165_ctrail.md), [凯瑟琳](docs/char_v3/char_4162_cathy.md), [克拉拉](docs/char_v3/extended_char_ke_la_la.md), [伊安](docs/char_v3/extended_char_yi_an.md), [阿森](docs/char_v3/extended_char_a_sen.md), [阿祥](docs/char_v3/extended_char_a_xiang.md), [大头](docs/char_v3/extended_char_da_tou.md), [董阿伯](docs/char_v3/extended_char_dong_a_bo.md), [鼠王](docs/char_v3/extended_char_shu_wang.md), [魏彦吾](docs/char_v3/extended_char_wei_yan_wu.md), [宴](docs/char_v3/char_337_utage.md), [绮良](docs/char_v3/char_478_kirara.md), [风丸](docs/char_v3/char_4016_kazema.md), [苦根](docs/char_v3/extended_char_ku_gen.md)
 
 
 ## 2025-07-08 Update

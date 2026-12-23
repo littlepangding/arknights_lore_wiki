@@ -17,7 +17,7 @@ Mechanist是罗德岛工程部门的关键成员，专注于为干员设计和�
 -   **[Ace](../char_v3/extended_char_Ace.md)([v1](extended_char_Ace.md))**：Ace在剧情中提及Mechanist为煌的武器付出了巨大心血，并建议煌多与Mechanist沟通。Ace和Mechanist一同作为见证人出现在煌的精英干员询问现场。Ace也是煌的保荐人。
 -   **[温蒂](../char_v3/char_400_weedy.md)([v1](char_400_weedy.md))**：温蒂是申请成为正式干员并被批准的研究员，她的申请被可露希尔担保，并且她所在的工程部门与Mechanist的工作相关联（基于原有wiki信息）。在“你愿意吗”的剧情中，温蒂遇到了正在自言自语琢磨技术问题的煌。
 -   **[可露希尔](../char_v3/extended_char_ke_lu_xi_er.md)([v1](extended_char_ke_lu_xi_er.md))**：可露希尔为温蒂的工程产品做了担保，这与Mechanist所在的工程部门有关联（基于原有wiki信息）。
--   **凯尔希**：凯尔希是主导精英干员询问会议的人，Mechanist作为见证人之一出席了会议。
+-   **[凯尔希](../char_v3/char_003_kalts.md)([v1](char_003_kalts.md))**：凯尔希是主导精英干员询问会议的人，Mechanist作为见证人之一出席了会议。
 -   **Logos**：Logos和Mechanist一同作为见证人出现在煌的精英干员询问现场。
 ## 详细介绍
 Mechanist是罗德岛工程技术力量的杰出代表，是罗德岛干员们强大作战能力背后不可或缺的技术支援者。他最核心的工作是为前线干员提供定制化的武器装备。在“你愿意吗”的剧情中，他最重要的贡献体现在为近卫干员煌设计并持续改进她的巨型电锯武器上。

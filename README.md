@@ -41,6 +41,198 @@
 
 错误率大幅下降，但仍不是零，内容依然以娱乐为主，发现错误欢迎 open issue。
 
+## 2026-12-14 · 岁家排行修正
+
+修正岁兽碎片（岁家兄弟姐妹）的排行与称呼错误（例如颉应为老五、三姐），涉及以下剧情与角色页面。
+
+- 剧情：[登临意](data/stories/act23side.txt)、[相见欢](data/stories/act40side.txt)、[辞岁行](data/stories/act49side.txt)、[终局](data/stories/story_wang_set_1.txt)
+- 角色：[左乐](data/char_v3/char_4121_zuole.txt)、[矩](data/char_v3/char_4221_ju.txt)、[方](data/char_v3/extended_char_fang.txt)、[后兽](data/char_v3/extended_char_hou_shou.txt)、[颉](data/char_v3/extended_char_jie.txt)、[均](data/char_v3/extended_char_jun.txt)、[老天师](data/char_v3/extended_char_lao_tian_shi.txt)、[莫佚](data/char_v3/extended_char_mo_yi.txt)、[睚](data/char_v3/extended_char_ya.txt)、[易](data/char_v3/extended_char_yi.txt)
+
+## 2026-12-03 · 星星不愿入睡
+
+新增活动 [星星不愿入睡](data/stories/act56side.txt) 的剧情总结，补充 4 篇干员密录，新建或增量更新相关人物页面，并更新人物别名。下列页面链接均指向当前版本（已包含 2026-12-23 的翻新）；当时单独建立、后来合并的页面，链接到合并后的页面。
+
+### 新增活动／密录
+
+| 类型 | 名称 | 相关干员 |
+| --- | --- | --- |
+| 活动剧情 | [星星不愿入睡](data/stories/act56side.txt) | — |
+| 干员密录 | [幸运口味冰激凌](data/stories/story_buildr_set_2.txt) | 青枳 |
+| 干员密录 | [拂晓的乐声](data/stories/story_ctable_set_2.txt) | 晓歌 |
+| 干员密录 | [星空下的归途](data/stories/story_renatu_set_1.txt) | 初旬 |
+| 干员密录 | [有用无用](data/stories/story_windft_set_2.txt) | 掠风 |
+
+### 新增角色页面（21 份）
+
+- [莫菲丝](data/char_v3/char_4152_morphs.txt)
+- [罗兰](data/char_v3/char_4240_roland.txt)
+- [初旬](data/char_v3/char_4241_renatu.txt)
+- [奥马尔·蒙大拿](data/char_v3/extended_char_18f56a.txt)
+- [阿奇](data/char_v3/extended_char_a_qi.txt)
+- [甘特夫人](data/char_v3/extended_char_gan_te_fu_ren.txt)
+- [胡安](data/char_v3/extended_char_hu_an.txt)
+- [卡洛斯](data/char_v3/extended_char_ka_luo_si.txt)
+- [柯迪](data/char_v3/extended_char_ke_di.txt)
+- [拉尔森](data/char_v3/extended_char_la_er_sen.txt)
+- [老甘特](data/char_v3/extended_char_lao_gan_te.txt)
+- [里奥](data/char_v3/extended_char_li_ao.txt)
+- [鲁迪](data/char_v3/extended_char_lu_di.txt)
+- [玛吉奶奶](data/char_v3/extended_char_ma_ji_nai_nai.txt)
+- [梅森叔](data/char_v3/extended_char_mei_sen_shu.txt)
+- [梅维](data/char_v3/extended_char_mei_wei.txt)
+- [米歇尔](data/char_v3/extended_char_mi_xie_er.txt)
+- [威廉叔](data/char_v3/extended_char_wei_lian_shu.txt)
+- [沃尔夫](data/char_v3/extended_char_wo_er_fu.txt)
+- [西蒙](data/char_v3/extended_char_xi_meng.txt)
+- [希斯](data/char_v3/extended_char_xi_si.txt)
+
+### 增量更新角色页面（16 份）
+
+- [推进之王](data/char_v3/char_112_siege.txt)
+- [爱丽丝](data/char_v3/char_338_iris.txt)
+- [锡兰](data/char_v3/char_348_ceylon.txt)
+- [贾维](data/char_v3/char_349_chiave.txt)
+- [贝娜](data/char_v3/char_369_bena.txt)
+- [白铁](data/char_v3/char_4072_ironmn.txt)
+- [凯瑟琳](data/char_v3/char_4162_cathy.txt)
+- [可露希尔](data/char_v3/char_4228_closur.txt)
+- [掠风](data/char_v3/char_433_windft.txt)
+- [豆苗](data/char_v3/char_452_bstalk.txt)
+- [青枳](data/char_v3/char_488_buildr.txt)
+- [休谟斯](data/char_v3/char_491_humus.txt)
+- [晓歌](data/char_v3/char_497_ctable.txt)
+- [博士](data/char_v3/extended_char_bo_shi.txt)
+- [茉莉](data/char_v3/extended_char_mo_li.txt)
+- [依娜姆](data/char_v3/extended_char_yi_na_mu.txt)
+
+## 2026-11-02 · 时间啊，向前！
+
+新增活动 [时间啊，向前！](data/stories/act55side.txt) 的剧情总结，补充 5 篇干员密录，新建或增量更新相关人物页面，并更新人物别名。下列页面链接均指向当前版本（已包含 2026-12-23 的翻新）；当时单独建立、后来合并的页面，链接到合并后的页面。
+
+### 新增活动／密录
+
+| 类型 | 名称 | 相关干员 |
+| --- | --- | --- |
+| 活动剧情 | [时间啊，向前！](data/stories/act55side.txt) | — |
+| 干员密录 | [赏金猎人转行后](data/stories/story_blkngt_set_2.txt) | 夜半 |
+| 干员密录 | [无名尸](data/stories/story_dminon_set_1.txt) | 国度 |
+| 干员密录 | [破土而出](data/stories/story_jcinta_set_1.txt) | 嘉辛塔 |
+| 干员密录 | [河水流向眼睛](data/stories/story_phonor_set_1.txt) | PhonoR-0 |
+| 干员密录 | [体面的本分](data/stories/story_talr_set_1.txt) | 裁度 |
+
+### 新增角色页面（16 份）
+
+- [冻河](data/char_v3/char_4244_tocka.txt)
+- [奥尔佳](data/char_v3/char_4245_alga.txt)
+- [国度](data/char_v3/char_4246_dminon.txt)
+- [塔露拉](data/char_v3/char_4247_oxi.txt)
+- [阿格拉娅](data/char_v3/extended_char_a_ge_la_ya.txt)
+- [奥列格](data/char_v3/extended_char_ao_lie_ge.txt)
+- [奥妮拉](data/char_v3/extended_char_ao_ni_la.txt)
+- [卡特琳娜·佐洛塔列娃](data/char_v3/extended_char_df664e.txt)
+- [卡德尔](data/char_v3/extended_char_ka_de_er.txt)
+- [拉夫连](data/char_v3/extended_char_la_fu_lian.txt)
+- [罗季昂](data/char_v3/extended_char_luo_ji_ang.txt)
+- [塔拉斯](data/char_v3/extended_char_ta_la_si.txt)
+- [塔伊西亚](data/char_v3/extended_char_ta_yi_xi_ya.txt)
+- [瓦莲汀](data/char_v3/extended_char_wa_lian_ting.txt)
+- [谢尔戈](data/char_v3/extended_char_xie_er_ge.txt)
+- [雅罗米尔](data/char_v3/extended_char_ya_luo_mi_er.txt)
+
+### 增量更新角色页面（34 份）
+
+- [阿米娅](data/char_v3/char_002_amiya.txt)
+- [凯尔希](data/char_v3/char_003_kalts.txt)
+- [陈](data/char_v3/char_010_chen.txt)
+- [凛冬](data/char_v3/char_115_headbr.txt)
+- [弑君者](data/char_v3/char_1502_crosly.txt)
+- [赫拉格](data/char_v3/char_188_helage.txt)
+- [真理](data/char_v3/char_195_glassb.txt)
+- [PhonoR-0](data/char_v3/char_4136_phonor.txt)
+- [电弧](data/char_v3/char_4195_radian.txt)
+- [真言](data/char_v3/char_4204_mantra.txt)
+- [折桠](data/char_v3/char_4207_branch.txt)
+- [伯塔尼](data/char_v3/char_4223_botany.txt)
+- [嘉辛塔](data/char_v3/char_4237_jcinta.txt)
+- [夜半](data/char_v3/char_476_blkngt.txt)
+- [阿洛伊泽·戈尔奇科娃](data/char_v3/extended_char_292b3c.txt)
+- [瓦西里·戈尔奇科夫](data/char_v3/extended_char_68764b.txt)
+- [伊斯拉姆·维特](data/char_v3/extended_char_8af9ec.txt)
+- [阿纳托利·斯维特拉诺夫·卜捷里宁](data/char_v3/extended_char_abcfc3.txt)
+- [安托沙](data/char_v3/extended_char_an_tuo_sha.txt)
+- [博士](data/char_v3/extended_char_bo_shi.txt)
+- [斯乔帕·拉辛](data/char_v3/extended_char_dfa58c.txt)
+- [九](data/char_v3/extended_char_jiu.txt)
+- [科西切](data/char_v3/extended_char_ke_xi_qie.txt)
+- [雷德](data/char_v3/extended_char_lei_de.txt)
+- [雷尔金](data/char_v3/extended_char_lei_er_jin.txt)
+- [米拉娜](data/char_v3/extended_char_c9a17c.txt)
+- [纳斯塔霞](data/char_v3/extended_char_na_si_ta_xia.txt)
+- [尼克托](data/char_v3/extended_char_ni_ke_tuo.txt)
+- [斯韦特兰纳](data/char_v3/extended_char_si_wei_te_lan_na.txt)
+- [翁贝托](data/char_v3/extended_char_weng_bei_tuo.txt)
+- [希尔达](data/char_v3/extended_char_xi_er_da.txt)
+- [西尔卡](data/char_v3/extended_char_xi_er_ka.txt)
+- [叶甫根尼](data/char_v3/extended_char_ye_fu_gen_ni.txt)
+- [叶莉萨维塔·拉齐萨拉](data/char_v3/extended_char_e0924e.txt)
+
+## 2026-10-10 · 昨日海
+
+新增活动 [昨日海](data/stories/act52side.txt) 的剧情总结，补充 4 篇干员密录，新建或增量更新相关人物页面，并更新人物别名。下列页面链接均指向当前版本（已包含 2026-12-23 的翻新）；当时单独建立、后来合并的页面，链接到合并后的页面。
+
+### 新增活动／密录
+
+| 类型 | 名称 | 相关干员 |
+| --- | --- | --- |
+| 活动剧情 | [昨日海](data/stories/act52side.txt) | — |
+| 干员密录 | [一个没有家主的家族](data/stories/story_demetr_set_1.txt) | 贝洛内 |
+| 干员密录 | [春日序曲](data/stories/story_liesel_set_1.txt) | 复奏 |
+| 干员密录 | [女巫夜话](data/stories/story_nights_set_2.txt) | 夜烟 |
+| 干员密录 | [X103号模块](data/stories/story_udflow_set_1.txt) | 深巡 |
+
+### 新增角色页面（24 份）
+
+- [德·托莱多](data/char_v3/char_393_toledo.txt)
+- [克莱门莎](data/char_v3/char_4231_clemnt.txt)
+- [旅骨](data/char_v3/char_4232_hbound.txt)
+- [阿奎拉](data/char_v3/extended_char_a_kui_la.txt)
+- [艾达](data/char_v3/extended_char_ai_da.txt)
+- [艾琳·亨特](data/char_v3/extended_char_d65a97.txt)
+- [班杰明议员](data/char_v3/extended_char_ban_jie_ming_yi_yuan.txt)
+- [大女巫格兰特](data/char_v3/extended_char_da_nv_wu_ge_lan_te.txt)
+- [德鲁莎](data/char_v3/extended_char_de_lu_sha.txt)
+- [斐戴拉](data/char_v3/extended_char_fei_dai_la.txt)
+- [盖乌斯](data/char_v3/extended_char_gai_wu_si.txt)
+- [格雷科](data/char_v3/extended_char_ge_lei_ke.txt)
+- [卡卢索](data/char_v3/extended_char_ka_lu_suo.txt)
+- [康妮](data/char_v3/extended_char_kang_ni.txt)
+- [鲁菲纳](data/char_v3/extended_char_lu_fei_na.txt)
+- [洛可](data/char_v3/extended_char_luo_ke.txt)
+- [马赛拉](data/char_v3/extended_char_ma_sai_la.txt)
+- [米拉](data/char_v3/extended_char_mi_la.txt)
+- [南多](data/char_v3/extended_char_nan_duo.txt)
+- [萨尔瓦多](data/char_v3/extended_char_sa_er_wa_duo.txt)
+- [苏菲](data/char_v3/extended_char_su_fei.txt)
+- [塔西塔](data/char_v3/extended_char_ta_xi_ta.txt)
+- [瓦列里奥](data/char_v3/extended_char_wa_lie_li_ao.txt)
+- [小柏莎](data/char_v3/extended_char_xiao_bai_sha.txt)
+
+### 增量更新角色页面（13 份）
+
+- [夜烟](data/char_v3/char_141_nights.txt)
+- [艾丽妮](data/char_v3/char_4009_irene.txt)
+- [复奏](data/char_v3/char_4031_liesel.txt)
+- [贝洛内](data/char_v3/char_4037_demetr.txt)
+- [深巡](data/char_v3/char_4137_udflow.txt)
+- [乌尔比安](data/char_v3/char_4145_ulpia.txt)
+- [伺夜](data/char_v3/char_427_vigil.txt)
+- [歌蕾蒂娅](data/char_v3/char_474_glady.txt)
+- [贝纳尔多·贝洛内](data/char_v3/extended_char_55896c.txt)
+- [奥卢斯](data/char_v3/extended_char_ao_lu_si.txt)
+- [赫拉提娅](data/char_v3/extended_char_he_la_ti_ya.txt)
+- [玛利图斯](data/char_v3/extended_char_ma_li_tu_si.txt)
+- [圣徒卡门](data/char_v3/extended_char_sheng_tu_ka_men.txt)
+
 ## 2026-09-16 · 月行水上
 
 新增《明日方舟》与《女神异闻录3 Reload》联动活动 [月行水上](data/stories/act54side.txt) 的剧情总结，明确承接 [众生行记](data/stories/act42side.txt)，补充联动角色与相关设定说明。同时补充 3 篇干员密录、32 份人物页面及配套提示词，并更新人物别名。下列“新增”指首次建立独立页面，包含此前已在剧情中登场的人物。

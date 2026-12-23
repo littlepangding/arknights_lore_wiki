@@ -21,7 +21,7 @@ Logos;哀珐尼尔;丧钟的王庭;王庭丧钟
 -   **[Mechanist](char_610_acfend.md)([v1](../chars/char_610_acfend.md))**：逻各斯的精英干员同僚与解谜游戏对手，逻各斯正是在与他的解谜游戏中获得了以咒术阐释源石技艺的灵感；两人还一起在圆凳滑行赛前改造训练场，并在维多利亚战争后提出“源石弧”项目。
 -   **[Scout](extended_char_Scout.md)([v1](../chars/extended_char_Scout.md))**：巴别塔时期起的同伴。特蕾西娅死后，Scout与Misery以欢送会为名把准备回河谷的逻各斯拉去刷新本舰标志，并与Ace打赌他会离开多久；圆凳滑行赛中Scout位列亚军。
 -   **[Misery](char_615_acspec.md)([v1](../chars/char_615_acspec.md))**：精英干员同僚，见证了逻各斯拆解源石技艺的研究；他曾把“欢送”彩带换成“欢迎”。《我们明日见》中，逻各斯在葬礼后与他交谈，点破他回避撤退路线的原因。
--   **[Pith](char_612_accast.md)([v1](../chars/char_612_accast.md))**：逻各斯的战友，见证了他的源石技艺研究突破，并在《语义范式百科》的实验中负责转录、纠错与教学。
+-   **[Pith](char_509_acast.md)([v1](../chars/char_612_accast.md))**：逻各斯的战友，见证了他的源石技艺研究突破，并在《语义范式百科》的实验中负责转录、纠错与教学。
 -   **[血魔大君](extended_char_xue_mo_da_jun.md)([v1](../chars/extended_char_xue_mo_da_jun.md))**：维多利亚战争中逻各斯的主要对手之一。逻各斯在伦蒂尼姆指挥塔上与之对峙，后在文明之外的海面上与阿米娅等人合力，以挽歌使其从骸骨上坠落。
 -   **[孽茨雷](extended_char_nie_ci_lei.md)([v1](../chars/extended_char_nie_ci_lei.md))**：食腐者之王。《慈悲灯塔》中逻各斯独自留下拖住他，最终以咒言“斩断”斩下其右臂，自己也被其法术击中坠下山崖；孽茨雷以本名哀珐尼尔称呼他。
 -   **[变形者集群](extended_char_bian_xing_zhe_ji_qun.md)([v1](../chars/extended_char_bian_xing_zhe_ji_qun.md))**：逻各斯在伦蒂尼姆追猎的对象，他指责它帮助特雷西斯瓦解了自救军；最终在变形者接受后，他吹响骨哨担当它的见证者。

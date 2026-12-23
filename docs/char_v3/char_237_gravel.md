@@ -20,7 +20,7 @@ Gravel;塞诺蜜
 -   **[白金](char_204_platnm.md)([v1](../chars/char_204_platnm.md))**：无胄盟的白金大位曾潜入行刺博士，砾挡在博士面前；后来白金遭无胄盟追杀，砾先把刀剑架在她颈上，又在她被罗德岛救下后表示会一直盯着她。
 -   **[莫妮克](extended_char_mo_ni_ke.md)([v1](../chars/extended_char_mo_ni_ke.md))**：无胄盟的青金大位。砾受博士嘱托独自拖住她和第三小队，阻挠她狙击白金与芙蓉。
 -   **[芙蓉](char_120_hibisc.md)([v1](../chars/char_120_hibisc.md))**：砾曾向芙蓉转述大骑士长劝说老爷的话，芙蓉称赞她转述时学得惟妙惟肖；之后芙蓉带走白金，砾留下断后。
--   **[Touch](char_613_acmedc.md)([v1](../chars/char_613_acmedc.md))**：砾独自对抗莫妮克时，Touch赶来相助，莫妮克随后撤退；回到罗德岛后Touch为负伤的砾治疗。
+-   **[Touch](char_510_amedic.md)([v1](../chars/char_613_acmedc.md))**：砾独自对抗莫妮克时，Touch赶来相助，莫妮克随后撤退；回到罗德岛后Touch为负伤的砾治疗。
 -   **[马克维茨](extended_char_ma_ke_wei_ci.md)([v1](../chars/extended_char_ma_ke_wei_ci.md))**：商业联合会发言人。砾在他来访时自称直接受命于监正会，并在晚宴后评价他原本是默默无闻的小角色、还保留着人情味。
 -   **[伊奥莱塔·罗素](extended_char_cb618f.md)([v1](../chars/extended_char_cb618f.md))**：在决赛时问起砾在罗德岛的表现，并说也许砾到了该出去历练的时候。
 -   **[光头马丁](extended_char_guang_tou_ma_ding.md)([v1](../chars/extended_char_guang_tou_ma_ding.md))**：卡瓦莱利亚基恐怖马丁酒吧的老板，砾的旧识。在砾的梦中，他凭身手和条形码认出了她，并与她叙旧。

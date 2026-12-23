@@ -17,8 +17,8 @@ Pith（代号术髓）是出身维多利亚的黎博利女性，罗德岛精英�
 -   **[凯尔希](char_003_kalts.md)([v1](../chars/char_003_kalts.md))**：在凯尔希的回忆里，Pith激烈反对让迷迭香参战，并质问凯尔希“谁来保证？谁来做？”；凯尔希则说需要她和精英干员们一起去做这件事。本舰异变时，Pith在凯尔希提供指引后向她道谢并接管指挥，进入Abyss后又表示相信阿米娅和凯尔希能保护博士。
 -   **[迷迭香](char_391_rosmon.md)([v1](../chars/char_391_rosmon.md))**：Pith认为Rosmontis源石技艺的本质“绝非服务人类的那类”，反对让她参与战斗，甚至对凯尔希说“你下不了手的话我来”。
 -   **[炎熔](char_121_lava.md)([v1](../chars/char_121_lava.md))**：Pith曾夸奖炎熔的源石技艺学得好、有天分，也曾带炎熔出去特训；炎熔称她为“Pith老师”，并说训练累倒不是Pith老师的问题。
--   **[Touch](char_613_acmedc.md)([v1](../chars/char_613_acmedc.md))**：离解复合中，Pith与Touch、Mantra一同增援梓兰与泡普卡；本舰异变时她要求伤者向Touch求援，并与Touch完成了本舰大部分非核心区域的清理。
--   **[Mantra](extended_char_Mantra.md)([v1](../chars/extended_char_Mantra.md))**：巴别塔时期，Pith在简报中让临时被召集的Ace跟着Mantra行动；离解复合中她又与Mantra、Touch一同增援遇袭的开采舰。
+-   **[Touch](char_510_amedic.md)([v1](../chars/char_613_acmedc.md))**：离解复合中，Pith与Touch、Mantra一同增援梓兰与泡普卡；本舰异变时她要求伤者向Touch求援，并与Touch完成了本舰大部分非核心区域的清理。
+-   **Mantra**：巴别塔时期，Pith在简报中让临时被召集的Ace跟着Mantra行动；离解复合中她又与Mantra、Touch一同增援遇袭的开采舰。
 -   **艾丹**：艾丹是Pith在巴别塔时期的学生；天灾中Pith责备他没有好好听课、没做应急防护，又要求他和所有人活着回去写论文。
 -   **[阿兰娜](char_4178_alanna.md)([v1](../chars/char_4178_alanna.md))**：本舰异变中，阿兰娜向Pith汇报战况；Pith得知她受伤后让她的小队之后配合撤离并养精蓄锐。
 ## 详细介绍

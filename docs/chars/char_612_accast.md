@@ -20,7 +20,7 @@ Pith是一名萨卡兹（未明确种族亚型）干员，曾是特蕾西娅领�
 -   **[杜宾](../char_v3/char_130_doberm.md)([v1](char_130_doberm.md))**：芙蓉的信中提及杜宾、Pith和Logos都赞赏炎熔在源石技艺上的天赋。
 -   **Logos**：Pith与Logos同为巴别塔的精英行动队成员，在罗德岛时期一同被提及赞赏炎熔的天赋，并共同参与了行动简报。
 -   **[Ace](../char_v3/extended_char_Ace.md)([v1](extended_char_Ace.md))**：Pith与Ace一同参与了针对被困巴别塔成员的救援行动，并在行动简报中共同分析战况。
--   **[Mantra](../char_v3/extended_char_Mantra.md)([v1](extended_char_Mantra.md))**：Pith与Mantra一同参与了针对被困巴别塔成员的救援行动，并在行动简报中共同分析战况。
+-   **Mantra**：Pith与Mantra一同参与了针对被困巴别塔成员的救援行动，并在行动简报中共同分析战况。
 -   **[Scout](../char_v3/extended_char_Scout.md)([v1](extended_char_Scout.md))**：Pith与Scout一同参与了针对被困巴别塔成员的救援行动，并在行动简报中共同分析战况。
 -   **Aidan**：Aidan是Pith的学生，在“灯火闪烁不定”章节中，Pith在救援行动中使用源石技艺掩护撤退时，批评Aidan没有记住防护手段，并要求其提交论文。
 ## 详细介绍

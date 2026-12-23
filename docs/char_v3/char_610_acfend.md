@@ -16,12 +16,12 @@ Mechanist（机械师）是出身哥伦比亚的埃拉菲亚男性，矿石病�
 -   **Whitesmith**：罗德岛工坊的前任主人。她主动找上Mechanist，让他成为工坊继任者；她最后一次点燃锻炉时，Mechanist为她改造设备、在旁守候，并为她锻成的挂坠削去宝石的一个面。他说她是自己留在罗德岛的理由。
 -   **Logos**：Mechanist的搭档与酒友，档案资料二由Logos执笔记述他的赌局与诗作。《离解复合》中两人合力构建巫术防御机械、试制升级源石弧，Logos也在Abyss中替他挡下溢散的能量。
 -   **[煌](char_017_huang.md)([v1](../chars/char_017_huang.md))**：精英干员同伴。Mechanist为她设计新武器，好几天没离开工作台；煌的晋升场合他也在场。煌回忆中，他曾参与为她筹办的生日会。
--   **[可露希尔](extended_char_ke_lu_xi_er.md)([v1](../chars/extended_char_ke_lu_xi_er.md))**：工程部的同事。Mechanist说她偶尔兼任他的新武器测试用靶；他陪她寻找失踪的PhonoR-0，也在本舰异变中帮她分析出区域变化的循环模式。
+-   **[可露希尔](char_4228_closur.md)([v1](../chars/extended_char_ke_lu_xi_er.md))**：工程部的同事。Mechanist说她偶尔兼任他的新武器测试用靶；他陪她寻找失踪的PhonoR-0，也在本舰异变中帮她分析出区域变化的循环模式。
 -   **[塞雷娅](char_202_demkni.md)([v1](../chars/char_202_demkni.md))**：《绿野幻梦》中与Mechanist一同调查缪尔赛思失踪的莱茵生命前同事。她徒手击穿动力甲核心；她拿钙质利刃抵住博士咽喉演示时，Mechanist用机械臂挡下了她的另一拳。
 -   **[霍尔海雅](char_4027_heyak.md)([v1](../chars/char_4027_heyak.md))**：《绿野幻梦》中Mechanist独自拦下的对手。他想先询问她的意愿再夺下她的法杖，她最终没有与他分出胜负，而是留下动力甲对付他。
 -   **[Misery](char_615_acspec.md)([v1](../chars/char_615_acspec.md))**：精英干员同伴。本舰异变中，Misery从天花板划开通道，把被收缩建筑挤压的Mechanist拉了出来；寻找PhonoR-0时，Mechanist与煌拦下正在休假的Misery并拉着他同行。
 -   **[Ace](extended_char_Ace.md)([v1](../chars/extended_char_Ace.md))**：精英干员同伴，档案中记下了Mechanist在聚会上修理装置、甩出隔热布的情景；Ace与他一起为煌特训、调试新武器。
--   **[Raidian](char_614_acsupo.md)([v1](../chars/char_614_acsupo.md))**：与Mechanist、Logos共同执行天灾预警系统和医疗中心核心组件护送行动的精英干员，Mechanist用无人机侦察后将行动交给她接手。
+-   **Raidian**：与Mechanist、Logos共同执行天灾预警系统和医疗中心核心组件护送行动的精英干员，Mechanist用无人机侦察后将行动交给她接手。
 -   **[米格鲁](char_122_beagle.md)([v1](../chars/char_122_beagle.md))**：Mechanist邀她以志愿者身份参与新盾的实战测试，并问她想不想自己学着改造武器。
 ## 详细介绍
 Mechanist是出身哥伦比亚的埃拉菲亚人，确认感染矿石病。档案记载，沃尔沃特科钦斯基曾把一个“太执着于维护自己的作品，以至于和他们闹翻了脸的埃拉菲亚工程师”送给专利局做典型：他的工作室被翻了个底朝天，私自投产的、送给母校作教具的和自用的设计都要被收缴，他还被处以高额罚金；但专利局最终没能收缴到什么，他带着图纸逃到了一家境外医疗企业。他自己说，那些大企业“剽窃”了他的创作，在那里只要经过“资产再组合”，发明和发明人就再无关联，他很庆幸这套逻辑在罗德岛并不生效。

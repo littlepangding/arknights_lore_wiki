@@ -62,4 +62,4 @@
 -   **[波登可](../char_v3/char_258_podego.md)([v1](../chars/char_258_podego.md))**: 主角，面对清理花卉的任务，自行将团绒花制成干花、波罗尼做成花茶包、金线菊做成花饼送给全舰干员，调香师认为一封申请扩建疗养庭院的“疗养庭院干员”来信出自她。
 -   **[调香师](../char_v3/char_181_flower.md)([v1](../chars/char_181_flower.md))**: 告知波登可需清理花卉并开导她；回忆中她在移动城市市集结识波登可，邀请她到院子里种花。
 -   **[蓝毒](../char_v3/char_129_bluep.md)([v1](../chars/char_129_bluep.md))**: 收到花香大礼包后来找波登可道谢，透露自己教了波登可做饼干。
--   **[可露希尔](../char_v3/extended_char_ke_lu_xi_er.md)([v1](../chars/extended_char_ke_lu_xi_er.md))**: 将阿米娅签字的扩建疗养庭院施工许可交给调香师，并提及一封疗养庭院干员的申请信。
+-   **[可露希尔](../char_v3/char_4228_closur.md)([v1](../chars/extended_char_ke_lu_xi_er.md))**: 将阿米娅签字的扩建疗养庭院施工许可交给调香师，并提及一封疗养庭院干员的申请信。

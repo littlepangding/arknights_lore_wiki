@@ -18,7 +18,7 @@ U-Official，通称主播U，女性札拉克，出身地未公开，非矿石病
 -   **[卡达](char_328_cammou.md)([v1](../chars/char_328_cammou.md))**：卡达向U-Official伸出援手，并介绍她与罗德岛签订合作协议。
 -   **[龙舌兰](char_486_takila.md)([v1](../chars/char_486_takila.md))**：龙舌兰偶然路过时称她为“尤里卡”，她语无伦次地称对方认错了人，并骂对方是“道貌岸然的大骗子”。
 -   **[嘉维尔](char_187_ccheal.md)([v1](../chars/char_187_ccheal.md))**：嘉维尔在临床诊断中提醒她多运动，并提出帮她做基础拉伸；她初来乍到时爽快答应，“嘉维尔医生的拉伸挑战”后来成了她直播挑战的惩罚项目。
--   **[可露希尔](extended_char_ke_lu_xi_er.md)([v1](../chars/extended_char_ke_lu_xi_er.md))**：可露希尔答应为主播U在罗德岛的首播出主意，并把首播托付给嘉维尔。
+-   **[可露希尔](char_4228_closur.md)([v1](../chars/extended_char_ke_lu_xi_er.md))**：可露希尔答应为主播U在罗德岛的首播出主意，并把首播托付给嘉维尔。
 -   **[食铁兽](char_241_panda.md)([v1](../chars/char_241_panda.md))**：食铁兽是主播U来罗德岛后首次吃播的特邀嘉宾；主播U吃辣脱水倒地后，食铁兽被她的职业精神感动，替她联系尚蜀文艺界的熟人。
 -   **[稀音](char_336_folivo.md)([v1](../chars/char_336_folivo.md))**：在八小时不间断直播挑战中，主播U与稀音交谈，在一阵提示音后稀音突然不再说话。
 -   **[THRM-EX](char_376_therex.md)([v1](../chars/char_376_therex.md))**：THRM-EX曾作为临时救场的嘉宾登上“小U有约：罗德岛帅哥专访”节目，节目中突然开始倒计时，她还期待是什么惊喜。

@@ -115,4 +115,4 @@ W猜到了炎客如今的雇主，暗示当年策划阴谋、让炎客佣兵队�
 -   **[麦哲伦](../char_v3/char_248_mgllan.md)([v1](../chars/char_248_mgllan.md))**: 独自完成北地科考，坚持冒险维修观测站供暖以备后来的探险家。
 -   **[寒檀](../char_v3/char_341_sntlla.md)([v1](../chars/char_341_sntlla.md))**: 以“西蒙娜”之名来到观测站，后表明是来接麦哲伦的罗德岛干员，并替她出门维修。
 -   **[凯尔希](../char_v3/char_003_kalts.md)([v1](../chars/char_003_kalts.md))**: 被可露希尔拉去检修线路，谈及暴雨的情况和营救博士的决定，最终答应以后还会来修灯泡。
--   **[可露希尔](../char_v3/extended_char_ke_lu_xi_er.md)([v1](../chars/extended_char_ke_lu_xi_er.md))**: 以检修走廊断电为由拉着凯尔希同行，引导她说出自己的想法。
+-   **[可露希尔](../char_v3/char_4228_closur.md)([v1](../chars/extended_char_ke_lu_xi_er.md))**: 以检修走廊断电为由拉着凯尔希同行，引导她说出自己的想法。

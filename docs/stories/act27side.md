@@ -89,7 +89,7 @@
 -   **[卡恩](../char_v3/extended_char_ka_en.md)([v1](../chars/extended_char_ka_en.md))**: 不信任凯勒，暗中调查瑙曼夫妇遗留的笔记，并在火山上当面质问凯勒。
 -   **[诗怀雅](../char_v3/char_308_swire.md)([v1](../chars/char_308_swire.md))**: 以家族集团投资人身份与拜松竞标，借埃尼斯收集情报、打造水上乐园赢得民意，实则与拜松合作，并寄录像向祖父宣战。
 -   **[拜松](../char_v3/char_325_bison.md)([v1](../chars/char_325_bison.md))**: 峯联贸易负责人，努力争取居民支持物流中心，最终与诗怀雅合作签约，并让峯联贸易从峯驰物流独立。
--   **[埃尼斯](../char_v3/extended_char_ai_ni_si.md)([v1](../chars/extended_char_ai_ni_si.md))**: 打多份工养家的感染者青年，为诗怀雅提供情报，在火山爆发引发的海浪中救下妹妹丽芙，最终决定离开汐斯塔去看看外面的世界。
+-   **埃尼斯**: 打多份工养家的感染者青年，为诗怀雅提供情报，在火山爆发引发的海浪中救下妹妹丽芙，最终决定离开汐斯塔去看看外面的世界。
 -   **[哈莉](../char_v3/extended_char_ha_li.md)([v1](../chars/extended_char_ha_li.md))**: 纯白火山酒吧老板，起初拒绝搬迁，揭穿埃尼斯隐瞒病情，后来接受改变并鼓励埃尼斯去做想做的事。
 -   **[锡兰](../char_v3/char_348_ceylon.md)([v1](../chars/char_348_ceylon.md))**: 在汐斯塔建立罗德岛办事处的医生，调查私采黑曜石的工人，得知母亲芭芭拉的往事，并向父亲提出安置感染者的方案。
 -   **[科斯达](../char_v3/extended_char_ke_si_da.md)([v1](../chars/extended_char_ke_si_da.md))**: 四处劝居民签搬迁意向书的市政厅职员，祖父签字后去世；他与旧识凯勒在知更鸟咖啡店重逢。

@@ -20,7 +20,7 @@
 -   **[伊维格娜德](../char_v3/extended_char_yi_wei_ge_na_de.md)([v1](extended_char_yi_wei_ge_na_de.md))**：莱塔尼亚的双子女皇之一，萨克森伯爵为她准备“双塔之梦”作为庆典献礼。
 -   **[地灵](../char_v3/char_183_skgoat.md)([v1](char_183_skgoat.md))**：罗德岛干员，莱塔尼亚地质学者。折光常与她长谈矿物/宝石相关知识。
 -   **[艾雅法拉](../char_v3/char_180_amgoat.md)([v1](char_180_amgoat.md))**：罗德岛干员，有时会加入折光与地灵关于矿物的交流。
--   **[可露希尔](../char_v3/extended_char_ke_lu_xi_er.md)([v1](extended_char_ke_lu_xi_er.md))**：罗德岛干员。折光偶尔会为她千奇百怪的贸易订单提供协助。
+-   **[可露希尔](../char_v3/char_4228_closur.md)([v1](extended_char_ke_lu_xi_er.md))**：罗德岛干员。折光偶尔会为她千奇百怪的贸易订单提供协助。
 -   **[博士](../char_v3/extended_char_bo_shi.md)**：罗德岛的博士。折光在语音中多次与博士对话，表现出试探、邀请博士观察他的行动、以及对罗德岛理念的困惑与触动。
 -   **小患者**：罗德岛医疗干员带来给折光看宝石原石的小患者。问折光石头是否好看，引发折光复杂的情绪。
 -   **萨克森子爵**：萨克森伯爵的侄子，矿场所有者之一。因折光制造的假鉴定书而出尽洋相，断送仕途。

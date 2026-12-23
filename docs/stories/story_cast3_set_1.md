@@ -74,5 +74,5 @@ Castle-3;博士;贾维;可露希尔;工程干员A;工程干员B;猎弓;剃须刀
 ## 角色剧情概括
 -   **[Castle-3](../char_v3/char_286_cast3.md)([v1](../chars/char_286_cast3.md))**: 主角。在自己可能被可露希尔停止功能的这天，它陪博士外出，讲述身上刻痕的由来，拒绝贾维的逃跑提议，载博士奔跑并学会唱歌，回舰后进入休眠，最终被升级后醒来且记忆完好。
 -   **[贾维](../char_v3/char_349_chiave.md)([v1](../chars/char_349_chiave.md))**: 以送扳手为借口想带Castle-3逃跑，被拒后又赶回来，因Castle-3被拆解而对可露希尔大发脾气。
--   **[可露希尔](../char_v3/extended_char_ke_lu_xi_er.md)([v1](../chars/extended_char_ke_lu_xi_er.md))**: Castle-3的“主人”，约它今天来处理时限问题，见它自行休眠后与博士谈论智能机器人，之后为它准备了升级系统。
+-   **[可露希尔](../char_v3/char_4228_closur.md)([v1](../chars/extended_char_ke_lu_xi_er.md))**: Castle-3的“主人”，约它今天来处理时限问题，见它自行休眠后与博士谈论智能机器人，之后为它准备了升级系统。
 -   **[博士](../char_v3/extended_char_bo_shi.md)**: 与施工队一同外出，陪Castle-3去送工具，在沙地兽袭击时指挥Castle-3突围。

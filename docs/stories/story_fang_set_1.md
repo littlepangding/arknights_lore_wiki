@@ -74,7 +74,7 @@
 -   **[酸糖](../char_v3/char_366_acdrop.md)([v1](../chars/char_366_acdrop.md))**: 在第一阶段遭到针对自己的陷阱伏击而受轻伤，事后反复宽慰芬，并提出“加强沟通”的建议。
 -   **[霜叶](../char_v3/char_193_frostl.md)([v1](../chars/char_193_frostl.md))**: 随芬作战、支援受伤的酸糖，事后肯定芬的判断，称芬是指挥大家的心脏，并强调沟通的重要。
 -   **[稀音](../char_v3/char_336_folivo.md)([v1](../chars/char_336_folivo.md))**: 几乎不说话，通过镜头转达对芬的信任与担心。
--   **[格瑞斯](../char_v3/extended_char_ge_rui_si.md)([v1](../chars/extended_char_ge_rui_si.md))**: 回忆中在训练后单独留下芬，转述杜宾教官的期望，鼓励芬承担队长职责并预告她的首次单独队长任务。
+-   **格瑞斯**: 回忆中在训练后单独留下芬，转述杜宾教官的期望，鼓励芬承担队长职责并预告她的首次单独队长任务。
 -   **[米格鲁](../char_v3/char_122_beagle.md)([v1](../chars/char_122_beagle.md))**: 回忆中训练结束后与克洛丝、芙蓉一起闲聊，先行离开。
 -   **[克洛丝](../char_v3/char_124_kroos.md)([v1](../chars/char_124_kroos.md))**: 回忆中抱怨训练、拒绝健康餐想轻松一点；第一阶段作战中芬按她的攻击模式设想酸糖而出错。
 -   **[芙蓉](../char_v3/char_120_hibisc.md)([v1](../chars/char_120_hibisc.md))**: 回忆中劝克洛丝吃健康餐，调侃队长总被留得更晚。

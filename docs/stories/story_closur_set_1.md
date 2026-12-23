@@ -76,7 +76,7 @@ PhonoR-0代替状态不好的Friston-3前来劝告，指出按Lancet-2的统计�
 ## 关键人物
 可露希尔;博士;阿米娅;维娜;同情的随从;Mechanist;华法琳;梓兰;Medic;Thermal-EX;Logos;Castle-3;煌;澄闪;Lancet-2;PhonoR-0;“正义骑士号”;Friston-3;？？？（殿下）
 ## 角色剧情概括
--   **[可露希尔](../char_v3/extended_char_ke_lu_xi_er.md)([v1](../chars/extended_char_ke_lu_xi_er.md))**: 作为罗德岛总工程师独揽重建事务，压缩睡眠并动员支援机械帮忙，最终在机械们的劝说下睡了整整二十四小时，并在梦中与“殿下”对话。
+-   **[可露希尔](../char_v3/char_4228_closur.md)([v1](../chars/extended_char_ke_lu_xi_er.md))**: 作为罗德岛总工程师独揽重建事务，压缩睡眠并动员支援机械帮忙，最终在机械们的劝说下睡了整整二十四小时，并在梦中与“殿下”对话。
 -   **[阿米娅](../char_v3/char_002_amiya.md)([v1](../chars/char_002_amiya.md))**: 担心可露希尔过劳，拜托博士和大家在她睡着时分担了工作。
 -   **[博士](../char_v3/extended_char_bo_shi.md)**: 在交接仪式上帮可露希尔解围，之后为她分担工作、调整日程，结尾因二十四小时没睡而倒地。
 -   **[华法琳](../char_v3/char_171_bldsk.md)([v1](../chars/char_171_bldsk.md))**: 带来医疗部原料短缺的问题并关心可露希尔的睡眠，在她醒来时守在一旁。

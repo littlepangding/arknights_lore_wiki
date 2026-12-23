@@ -58,5 +58,5 @@
 ## 角色剧情概括
 -   **[白雪](../char_v3/char_118_yuki.md)([v1](../chars/char_118_yuki.md))**: 奉文月之命加入罗德岛，夜间潜入管道调查舰内，最终被可露希尔识破并被邀请一起看剧。
 -   **[文月](../char_v3/extended_char_wen_yue.md)([v1](../chars/extended_char_wen_yue.md))**: 命令白雪以干员身份进入罗德岛，并据可露希尔所说，事先致电阿米娅提醒罗德岛注意白雪。
--   **[可露希尔](../char_v3/extended_char_ke_lu_xi_er.md)([v1](../chars/extended_char_ke_lu_xi_er.md))**: 早已知道白雪的行动，揭穿她后解释原委、转告凯尔希的话，并邀请她一起看剧。
+-   **[可露希尔](../char_v3/char_4228_closur.md)([v1](../chars/extended_char_ke_lu_xi_er.md))**: 早已知道白雪的行动，揭穿她后解释原委、转告凯尔希的话，并邀请她一起看剧。
 -   **[凯尔希](../char_v3/char_003_kalts.md)([v1](../chars/char_003_kalts.md))**: 与阿米娅交谈时，白雪感觉她似乎往自己这边看了一眼；她托可露希尔转告白雪“罗德岛也在观察你”。

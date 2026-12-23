@@ -22,7 +22,7 @@ Touch（代号触痕），莱塔尼亚出身的卡普里尼女性，传统术师
 -   **[凯尔希](char_003_kalts.md)([v1](../chars/char_003_kalts.md))**：Touch在哥伦比亚研究期间结识凯尔希，曾拒绝其加入巴别塔的邀请，罗德岛成立后接受再次邀请并协助她搭建医疗部班底。本舰异变时，Touch在石棺前担心凯尔希的状态。
 -   **[华法琳](char_171_bldsk.md)([v1](../chars/char_171_bldsk.md))**：两人是罗德岛医疗部的同僚。Touch与华法琳一同诊治克洛伊；本舰异变撤出后协助华法琳稳定伤员，并对她说大家都需要时间消化发生的事；之后又在本舰与她谈及对去乌萨斯众人的担忧。
 -   **[克洛伊](extended_char_ke_luo_yi.md)([v1](../chars/extended_char_ke_luo_yi.md))**：Touch是克洛伊的医生之一，确认了她异常的体细胞与源石融合率数据，并托华法琳为她送去自鸣钟零件以舒缓精神压力。
--   **[Pith](char_612_accast.md)([v1](../chars/char_612_accast.md))**：Pith与Touch一同执行护送任务、增援开采舰，并在本舰异变中共同完成大部分非核心区域的清理。
+-   **[Pith](char_509_acast.md)([v1](../chars/char_612_accast.md))**：Pith与Touch一同执行护送任务、增援开采舰，并在本舰异变中共同完成大部分非核心区域的清理。
 -   **[砾](char_237_gravel.md)([v1](../chars/char_237_gravel.md))**：在卡西米尔，Touch与负伤的砾一同拦住莫妮克，回到罗德岛后为砾治疗。
 -   **[莫妮克](extended_char_mo_ni_ke.md)([v1](../chars/extended_char_mo_ni_ke.md))**：无胄盟的莫妮克欲射杀芙蓉与白金时，Touch以法术使其箭矢退化为树枝并现身阻拦，最终莫妮克撤退。
 -   **[芙蓉](char_120_hibisc.md)([v1](../chars/char_120_hibisc.md))**：芙蓉称Touch为“Touch老师”；Touch阻拦莫妮克时芙蓉正护送白金撤离。

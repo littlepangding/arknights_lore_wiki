@@ -68,4 +68,4 @@
 -   **[角峰](../char_v3/char_199_yak.md)([v1](../chars/char_199_yak.md))**: 因旧盾严重受损请火神打造新盾，讲述盾所承载的誓言与使命，最终收到修复如初的旧盾。
 -   **[刻俄柏](../char_v3/char_2013_cerber.md)([v1](../chars/char_2013_cerber.md))**: 开头来找火神并分蜜饼。
 -   **[杜宾](../char_v3/char_130_doberm.md)([v1](../chars/char_130_doberm.md))**: 让火神借用训练设备，指挥预备干员并亲自攻击测试新盾。
--   **[可露希尔](../char_v3/extended_char_ke_lu_xi_er.md)([v1](../chars/extended_char_ke_lu_xi_er.md))**: 被工程部干员B问起火神的神兵传闻，反问是谁说的。
+-   **[可露希尔](../char_v3/char_4228_closur.md)([v1](../chars/extended_char_ke_lu_xi_er.md))**: 被工程部干员B问起火神的神兵传闻，反问是谁说的。

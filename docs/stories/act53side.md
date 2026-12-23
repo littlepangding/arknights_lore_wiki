@@ -117,4 +117,4 @@
 -   **[华法琳](../char_v3/char_171_bldsk.md)([v1](../chars/char_171_bldsk.md))**: 在安洁莉娜的回忆中，华法琳为她体检并参与判断新型抑制剂的使用；她关于感染者施术的告诫在大铁屯被安洁莉娜想起。
 -   **[凯尔希](../char_v3/char_003_kalts.md)([v1](../chars/char_003_kalts.md))**: 在安洁莉娜的回忆中，凯尔希要求医疗部严格考评患者宣教，并提醒博士不应给患者制造虚无缥缈的希望。
 -   **[博士](../char_v3/extended_char_bo_shi.md)**: 在回忆中，博士以选项形式参与讨论安洁莉娜的治疗，并让Medic给患者送糖；尾声中安洁莉娜向博士介绍朋友，博士说“欢迎回来，安洁莉娜”。
--   **[可露希尔](../char_v3/extended_char_ke_lu_xi_er.md)([v1](../chars/extended_char_ke_lu_xi_er.md))**: 可露希尔在回忆中同意安洁莉娜去送解密器，并在罗德岛遇袭前安排她外出执行外勤。
+-   **[可露希尔](../char_v3/char_4228_closur.md)([v1](../chars/extended_char_ke_lu_xi_er.md))**: 可露希尔在回忆中同意安洁莉娜去送解密器，并在罗德岛遇袭前安排她外出执行外勤。

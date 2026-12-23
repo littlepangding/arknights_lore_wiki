@@ -94,5 +94,5 @@
 -   **[斯卡蒂](../char_v3/char_263_skadi.md)([v1](../chars/char_263_skadi.md))**: 在罗德岛认出昏睡的同僚并决心再来见她；后与幽灵鲨、歌蕾蒂娅同行，承受幽灵鲨对其“愧疚”的开解，最后默默跟随再度疯狂的幽灵鲨。
 -   **[歌蕾蒂娅](../char_v3/char_474_glady.md)([v1](../chars/char_474_glady.md))**: 幽灵鲨的队长，以队长身份肯定她死守秘密，询问她被捉的经过，并参与对罗德岛外勤小队的支援。
 -   **[凯尔希](../char_v3/char_003_kalts.md)([v1](../chars/char_003_kalts.md))**: 向斯卡蒂说明罗德岛找到并收治幽灵鲨的经过，表示幽灵鲨首先是她的病人。
--   **[可露希尔](../char_v3/extended_char_ke_lu_xi_er.md)([v1](../chars/extended_char_ke_lu_xi_er.md))**: 在幽灵鲨回来后代表罗德岛询问她的状态与意愿，确认她愿意继续以罗德岛干员身份战斗。
+-   **[可露希尔](../char_v3/char_4228_closur.md)([v1](../chars/extended_char_ke_lu_xi_er.md))**: 在幽灵鲨回来后代表罗德岛询问她的状态与意愿，确认她愿意继续以罗德岛干员身份战斗。
 -   **[博士](../char_v3/extended_char_bo_shi.md)**: 幽灵鲨第一次清醒地与之交谈的对象，以选项回应并请她唱歌。

@@ -100,8 +100,8 @@
 -   **[梁洵](../char_v3/extended_char_liang_xun.md)([v1](../chars/extended_char_liang_xun.md))**: 尚蜀知府，接了司岁台的密令，却借老鲤之手寻找令，力图让此事不至危及尚蜀；最后被太傅调往京城。
 -   **[郑清钺](../char_v3/extended_char_zheng_qing_yue.md)([v1](../chars/extended_char_zheng_qing_yue.md))**: 行裕客栈掌柜、原镖局总镖头，受朝廷委托取盏，与尚冢在忘水坪了断十年前的旧怨，最终打算退隐。
 -   **[杜遥夜](../char_v3/extended_char_du_yao_ye.md)([v1](../chars/extended_char_du_yao_ye.md))**: 郑清钺的养女，想借这桩委托让镖局年轻一辈做主，与老鲤合作；在父亲与尚冢之间舍身相护，最后决定带年轻人去玉门。
--   **[老船夫](../char_v3/extended_char_lao_chuan_fu.md)**: 为老鲤引路的船夫慎师傅，真实身份是曾经从军的“浮萍雨师”慎楼；受梁洵托付保尚蜀太平，在山上劝阻打斗并破开画中天地。
--   **[挑山人](../char_v3/extended_char_tiao_shan_ren.md)**: 原镖局镖师尚冢，儿子死于十年前护送酒盏的那趟镖；他夺盏逼郑清钺与之了断，最后离开尚蜀。
+-   **老船夫**: 为老鲤引路的船夫慎师傅，真实身份是曾经从军的“浮萍雨师”慎楼；受梁洵托付保尚蜀太平，在山上劝阻打斗并破开画中天地。
+-   **挑山人**: 原镖局镖师尚冢，儿子死于十年前护送酒盏的那趟镖；他夺盏逼郑清钺与之了断，最后离开尚蜀。
 -   **[宁辞秋](../char_v3/extended_char_ning_ci_qiu.md)([v1](../chars/extended_char_ning_ci_qiu.md))**: 礼部左侍郎，以“宁小姐”身份监管令；她暗中请夜半盗盏，为的是不让梁洵卷入麻烦；最后奉太傅之命前往玉门。
 -   **[左乐](../char_v3/char_4121_zuole.md)([v1](../chars/char_4121_zuole.md))**: 司岁台最年轻的秉烛人，奉太傅手谕追查夕与黑酒盏，试图让罗德岛协助，并向令转交了太傅“手谕”。
 -   **[太合](../char_v3/extended_char_tai_he.md)([v1](../chars/extended_char_tai_he.md))**: 肃政院副监察御史，为报左将军之恩随左乐行动，在山上先后与尚冢、乌有交手；最后向太傅回禀“诸事顺遂”，左乐这才察觉他与太傅早有联系。

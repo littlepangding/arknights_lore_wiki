@@ -20,7 +20,7 @@ Sharp，代号锋刃，罗德岛精英近卫干员，哥伦比亚出身的斐迪
 -   **[锏](char_4116_blkkgt.md)([v1](../chars/char_4116_blkkgt.md))**：恩希欧迪斯的保镖“黑骑士”。两人初见便手按武器，后来Sharp奉命拖住她并落败，锏说会记住他的名字；她曾评价Sharp比大部分草包骑士强得多，并在宴会上约他“比划一下”。谢拉格遭维多利亚侵袭时，Sharp救下了重伤的她。
 -   **恩希欧迪斯**：Sharp对恩希欧迪斯保持戒备，圣猎时乔装守在他身边却被他认出；Sharp认为博士是理解恩希欧迪斯的，后来称他为“银灰先生”。
 -   **[讯使](char_198_blackd.md)([v1](../chars/char_198_blackd.md))**：希瓦艾什家的家臣、也是罗德岛的一员。大典上讯使带人阻拦，向Sharp道歉，Sharp说这只是工作，交手后自称留了手；事后他表示会在报告里说明讯使与角峰的情况情有可原。
--   **[菈塔托丝](extended_char_la_ta_tuo_si.md)([v1](../chars/extended_char_0c1da6.md))**：Sharp在大典上救下菈塔托丝与阿克托斯，之后奉博士之命请她来见博士；听说Sharp能拖住锏十几分钟，她称他“也是个怪物”。
+-   **菈塔托丝**：Sharp在大典上救下菈塔托丝与阿克托斯，之后奉博士之命请她来见博士；听说Sharp能拖住锏十几分钟，她称他“也是个怪物”。
 -   **[Stormeye](char_611_acnipe.md)([v1](../chars/char_611_acnipe.md))**：同为精英干员的朋友，档案说Sharp会陪他在训练室打到天昏地暗。本舰异变时两人一同行动，Sharp向他讲述了Whitesmith的异状，并在Abyss中一同掩护Mechanist。
 -   **[角峰](char_199_yak.md)([v1](../chars/char_199_yak.md))**：希瓦艾什家家臣，圣猎时认出乔装的Sharp；Sharp曾表示要对讯使和角峰有所提防、隐瞒部分实情。
 -   **[Outcast](extended_char_Outcast.md)([v1](../chars/extended_char_Outcast.md))**：在源石复制出的Outcast退休仪式幻景中，Sharp称她“尊敬的老前辈”，被她回敬“你也没比我小多少”。

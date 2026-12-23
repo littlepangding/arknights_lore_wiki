@@ -17,7 +17,7 @@ Mon3tr是罗德岛医疗部、工程部、外勤部特别顾问。她的起源�
 -   **[博士](extended_char_bo_shi.md)**：凯尔希将“保护博士，保护阿米娅”的指令刻印进Mon3tr的基本行为策略，Mon3tr多次以身体护住博士；重生后她说保护博士是她自己的选择，并与博士同赴拉特兰与乌萨斯。
 -   **[阿米娅](char_002_amiya.md)([v1](../chars/char_002_amiya.md))**：Mon3tr的守护对象之一；凯尔希消散后，是阿米娅将化作茧的Mon3tr带出了罗德岛。Mon3tr在语音中说想多陪陪阿米娅。
 -   **[华法琳](char_171_bldsk.md)([v1](../chars/char_171_bldsk.md))**：华法琳曾被凯尔希让Mon3tr“绑上”罗德岛；Mon3tr重生后由华法琳检查身体，华法琳后来正式聘请她为医疗部特别顾问，Mon3tr也向华法琳说出了带回凯尔希的办法。
--   **[可露希尔](extended_char_ke_lu_xi_er.md)([v1](../chars/extended_char_ke_lu_xi_er.md))**：Mon3tr重生时穿的衣服由可露希尔特意准备；在泽尔格勒，两人合作抢修石棺，并一同稳住、转移了凯尔希的底层代码。
+-   **[可露希尔](char_4228_closur.md)([v1](../chars/extended_char_ke_lu_xi_er.md))**：Mon3tr重生时穿的衣服由可露希尔特意准备；在泽尔格勒，两人合作抢修石棺，并一同稳住、转移了凯尔希的底层代码。
 -   **[W](char_113_cqbw.md)([v1](../chars/char_113_cqbw.md))**：在切尔诺伯格，凯尔希让Mon3tr钳住W并把她连同墙壁一起炸向指挥塔；在伦蒂尼姆，两人多次对峙又并肩护卫博士，W称它为“小怪物”。
 -   **[普瑞赛斯](extended_char_pu_rui_sai_si.md)([v1](../chars/extended_char_pu_rui_sai_si.md))**：Mon3tr曾在甲板上以“熔毁”光束淹没普瑞赛斯的替身；在拉特兰，她因接入PCS而引来普瑞赛斯，并拒绝用对方的方式带回凯尔希。
 -   **[煌](char_017_huang.md)([v1](../chars/char_017_huang.md))**：煌热情地协助Mon3tr适应新躯体，两人常在训练场对抗练习，Mon3tr成了煌的最佳对手。

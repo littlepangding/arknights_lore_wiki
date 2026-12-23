@@ -108,7 +108,7 @@ Misery将Outcast的遗物和骨灰带回罗德岛，凯尔希说她们打过的�
 -   **[阿米娅](../char_v3/char_002_amiya.md)([v1](../chars/char_002_amiya.md))**: 与琴柳谈起Outcast，在整合运动劫走塔露拉时出面阻拦，被九的法术催眠。
 -   **[塔露拉](../char_v3/char_4247_oxi.md)([v1](../chars/extended_char_ta_lu_la.md))**: 被九带领的整合运动从罗德岛带走，以火墙逼退Mon3tr，之后回到乌萨斯旧据点的衣冠冢前。
 -   **[九](../char_v3/extended_char_jiu.md)([v1](../chars/extended_char_jiu.md))**: 率整合运动袭击罗德岛，带走塔露拉，要她向感染者给出交代。
--   **[可露希尔](../char_v3/extended_char_ke_lu_xi_er.md)([v1](../chars/extended_char_ke_lu_xi_er.md))**: 收到Dijkstra的来信，舰船系统随即被他利用自己的技术瘫痪；她决心追查Dijkstra的下落。
+-   **[可露希尔](../char_v3/char_4228_closur.md)([v1](../chars/extended_char_ke_lu_xi_er.md))**: 收到Dijkstra的来信，舰船系统随即被他利用自己的技术瘫痪；她决心追查Dijkstra的下落。
 -   **[Dijkstra](../char_v3/extended_char_Dijkstra.md)([v1](../chars/extended_char_Dijkstra.md))**: 可露希尔的旧友，以信件和录音说明自己在帮助感染者组织，并协助整合运动瘫痪了罗德岛的系统。
 -   **[煌](../char_v3/char_017_huang.md)([v1](../chars/char_017_huang.md))**: 开篇与Outcast通讯，后在罗德岛走廊上拦截Guard与游击队萨卡兹。
 -   **[Guard](../char_v3/extended_char_Guard.md)([v1](../chars/extended_char_Guard.md))**: 前罗德岛干员，参与整合运动对罗德岛的袭击。

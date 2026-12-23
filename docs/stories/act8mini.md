@@ -114,5 +114,5 @@
 -   **[坎诺特](../char_v3/extended_char_kan_nuo_te.md)([v1](../chars/extended_char_kan_nuo_te.md))**: 带博士与阿米娅穿越加斯帕荒原，揭示约翰老妈的药物骗局，并在博士请托下暗中提供保护。
 -   **[特蕾西娅](../char_v3/extended_char_te_lei_xi_ya.md)([v1](../chars/extended_char_te_lei_xi_ya.md))**: 决定巴别塔撤离卡兹戴尔，处置行刺博士的马尔科，并表示信任博士。
 -   **[Scout](../char_v3/extended_char_Scout.md)([v1](../chars/extended_char_Scout.md))**: 过去与Ace打赌红色机器；在巴别塔中制住马尔科，并为部下瑞卡承担责任。
--   **[可露希尔](../char_v3/extended_char_ke_lu_xi_er.md)([v1](../chars/extended_char_ke_lu_xi_er.md))**: 检查PRTS时回忆被特蕾西娅招募、初见博士，并评价迎回博士是一场豪赌。
+-   **[可露希尔](../char_v3/char_4228_closur.md)([v1](../chars/extended_char_ke_lu_xi_er.md))**: 检查PRTS时回忆被特蕾西娅招募、初见博士，并评价迎回博士是一场豪赌。
 -   **[马尔科](../char_v3/extended_char_ma_er_ke.md)**: 以“萨卡兹谋反者”身份行刺博士，最终据博士转告的阿斯卡纶通知畏罪自杀。

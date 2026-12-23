@@ -58,5 +58,5 @@
 梅尔;可露希尔;麦哲伦;咪波;塞雷娅;？？？（L275-L293）
 ## 角色剧情概括
 -   **[梅尔](../char_v3/char_242_otter.md)([v1](../chars/char_242_otter.md))**: 按日程表在工作室工作，先后应付可露希尔与麦哲伦的来访，最终完成当天计划。
--   **[可露希尔](../char_v3/extended_char_ke_lu_xi_er.md)([v1](../chars/extended_char_ke_lu_xi_er.md))**: 擅用权限闯入工作室，委托梅尔改装机器人，被梅尔和咪波咬，并被要求去掉最高权限。
+-   **[可露希尔](../char_v3/char_4228_closur.md)([v1](../chars/extended_char_ke_lu_xi_er.md))**: 擅用权限闯入工作室，委托梅尔改装机器人，被梅尔和咪波咬，并被要求去掉最高权限。
 -   **[麦哲伦](../char_v3/char_248_mgllan.md)([v1](../chars/char_248_mgllan.md))**: 前来取无人机方案，给梅尔带饭并帮她完成护服工作。

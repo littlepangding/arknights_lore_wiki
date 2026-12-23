@@ -99,5 +99,5 @@
 -   **[绩](../char_v3/extended_char_ji.md)([v1](../chars/extended_char_ji.md))**: 回乡的代理人商人，促成黍的牺牲、以邪魔稻穗启动核心能源，并织成“山河百景图”与望一同离去。
 -   **[年](../char_v3/char_2014_nian.md)([v1](../chars/char_2014_nian.md))**: 建造核心能源的代理人，抗洪时撑住大坝，后在“心脏”中直面过去，与夕一同阻拦绩。
 -   **[夕](../char_v3/char_2015_dusk.md)([v1](../chars/char_2015_dusk.md))**: 借画卷给左乐困住绩，后与年阻拦绩，尾声为兄弟姐妹作画后遁去。
--   **[望](../char_v3/extended_char_wang.md)([v1](../chars/extended_char_wang.md))**: 幕后与绩合谋的代理人，向黍借力，欲“杀死祂，成为祂”。
+-   **[望](../char_v3/char_2027_wang.md)([v1](../chars/extended_char_wang.md))**: 幕后与绩合谋的代理人，向黍借力，欲“杀死祂，成为祂”。
 -   **[荣晚晴](../char_v3/extended_char_rong_wan_qing.md)([v1](../chars/extended_char_rong_wan_qing.md))**: 大荒城同知“老乡长”，曾是传奇秉烛人，危机中组织百姓并与绩立约。

@@ -22,7 +22,7 @@ Ace是持盾的老兵，自称外族人，原本只是陪着以萨卡兹为主�
 -   **[塔露拉](char_4247_oxi.md)([v1](../chars/extended_char_ta_lu_la.md))**：Ace率小队在切尔诺伯格对塔露拉断后，小队干员全部阵亡后，他仍以仅剩的一只手返回去阻止她。
 -   **[米格鲁](char_122_beagle.md)([v1](../chars/char_122_beagle.md))**：Ace常来训练场指导米格鲁等新人；他牺牲后，米格鲁抱着他的盾哭了好几夜，此后每周擦拭他的盾牌。
 -   **[Mechanist](char_610_acfend.md)([v1](../chars/char_610_acfend.md))**：精英干员同僚，曾与Ace一起为煌调试新武器做特训，也一同为煌庆生。
--   **[Mantra](extended_char_Mantra.md)([v1](../chars/extended_char_Mantra.md))**：巴别塔时期的天灾救援中，Ace与Mantra一起录入被困者位置，并留下应对军事委员会让她去救孩子。
+-   **Mantra**：巴别塔时期的天灾救援中，Ace与Mantra一起录入被困者位置，并留下应对军事委员会让她去救孩子。
 -   **[灰喉](char_367_swllow.md)([v1](../chars/char_367_swllow.md))**：Ace小队中的非患者队员，Ace带了她几个月，在煌面前为她辩护说她绝对没有恶意。
 -   **[特蕾西娅](extended_char_te_lei_xi_ya.md)([v1](../chars/extended_char_te_lei_xi_ya.md))**：Ace是愿为特蕾西娅效力的巴别塔战士；特蕾西娅在列举巴别塔闪耀的灵魂时提到了他。
 ## 详细介绍

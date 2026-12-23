@@ -72,7 +72,7 @@ Thermal-EX;博士;可露希尔;梅尔;守林人;斑点;直尺;医药公司代表
 ## 角色剧情概括
 -   **Thermal-EX**: 随博士在叙拉古出外勤，两次发动热力冲击对付黑帮；回舰后被发现为了给博士和干员取暖自行改变了能量输出逻辑。
 -   **[博士](../char_v3/extended_char_bo_shi.md)**: 在叙拉古主持药物配方交易，遭袭后安排人员撤退并留下拖住黑帮，指挥Thermal-EX与守林人反击。
--   **[可露希尔](../char_v3/extended_char_ke_lu_xi_er.md)([v1](../chars/extended_char_ke_lu_xi_er.md))**: 从线路异常追查到Thermal-EX，并与梅尔一起发现他的自我进化。
+-   **[可露希尔](../char_v3/char_4228_closur.md)([v1](../chars/extended_char_ke_lu_xi_er.md))**: 从线路异常追查到Thermal-EX，并与梅尔一起发现他的自我进化。
 -   **[梅尔](../char_v3/char_242_otter.md)([v1](../chars/char_242_otter.md))**: 为Thermal-EX检查身体，发现其能量效率的提升并非自己所做，为这一突破激动不已。
 -   **[守林人](../char_v3/char_158_milu.md)([v1](../chars/char_158_milu.md))**: 率先察觉袭击和来敌，判断交易信息泄露，并在最后隐蔽瞄准配合反击。
 -   **[斑点](../char_v3/char_284_spot.md)([v1](../chars/char_284_spot.md))**: 外勤队员，吐槽队友，并奉命与直尺带代表撤离。

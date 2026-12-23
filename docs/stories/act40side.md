@@ -105,5 +105,5 @@
 -   **[解真](../char_v3/extended_char_jie_zhen.md)([v1](../chars/extended_char_jie_zhen.md))**: 肃政院御史，表面旁观审决，实为与虞澄合作、接连制造事端引导麟青砚的戴面具者；后劫狱带出麟青砚并协助煌。
 -   **[莫不服](../char_v3/extended_char_mo_bu_fu.md)([v1](../chars/extended_char_mo_bu_fu.md))**: 鼎丰楼总厨，曾在死狱以莫小六之名做断头饭，向麟青砚证实顾筌入狱及虞澄、宁述的接触；他一生寻找古寺那碗面的味道，最终收到"天下第一"木牌而释怀。
 -   **[真龙](../char_v3/extended_char_zhen_long.md)**: 当今炎国真龙，四十年前为稳定局面使太师背负罪名；吃下煌的长寿面后未治其罪，下旨开启岁陵，并在心中自陈赦免多人。
--   **[望](../char_v3/extended_char_wang.md)([v1](../chars/extended_char_wang.md))**: 被称为"罪人"的岁的代理人，百年后回到古寺，吃下余做的饭；真龙下旨开启岁陵后，他让绩离开，独自前行。
+-   **[望](../char_v3/char_2027_wang.md)([v1](../chars/extended_char_wang.md))**: 被称为"罪人"的岁的代理人，百年后回到古寺，吃下余做的饭；真龙下旨开启岁陵后，他让绩离开，独自前行。
 -   **[梁洵](../char_v3/extended_char_liang_xun.md)([v1](../chars/extended_char_liang_xun.md))**: 玉门参知，拜访宁府时主张"上兵伐谋"，后承认是自己促使百珍宴中断，被太傅调任誊录郎。

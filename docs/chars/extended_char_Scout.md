@@ -17,7 +17,7 @@ Scout是巴别塔组织的成员，担任侦察小队的队长。他是一位经
 -   **[凯尔希](../char_v3/char_003_kalts.md)([v1](char_003_kalts.md))**：与凯尔希医生在巴别塔共事，执行她的指令。凯尔希信任Scout的能力，并在他牺牲后提及他的身份和职责。
 -   **[博士](../char_v3/extended_char_bo_shi.md)**：在博士苏醒后，Scout听从博士的指挥。他对博士的战术能力表示赞赏，但也担忧博士可能会变成“战争机器”，希望博士远离战争。在切尔诺伯格救援行动中，Scout的牺牲帮助博士得以安全。他给博士留下了遗言。
 -   **[阿斯卡纶](../char_v3/char_4132_ascln.md)([v1](char_4132_ascln.md))**：巴别塔的同伴，与Scout在行动中合作。阿斯卡纶信任Scout的能力和判断。
--   **[可露希尔](../char_v3/extended_char_ke_lu_xi_er.md)([v1](extended_char_ke_lu_xi_er.md))**：巴别塔的同伴，Scout协助可露希尔完成任务。可露希尔认为Scout能力出众，不容易害怕，但失忆后的博士让Scout变得有些不同。
+-   **[可露希尔](../char_v3/char_4228_closur.md)([v1](extended_char_ke_lu_xi_er.md))**：巴别塔的同伴，Scout协助可露希尔完成任务。可露希尔认为Scout能力出众，不容易害怕，但失忆后的博士让Scout变得有些不同。
 -   **Ace（巴别塔）**：巴别塔时期的朋友和战友，Scout提到曾与Ace打赌。
 -   **Ace（罗德岛）**：W提到曾与“那个外来的萨卡兹人”（Scout）合作杀死了她的前上司。Scout的牺牲地在切尔诺伯格，罗德岛干员Ace参与了该地区的作战。
 -   **[尤莉叶](../char_v3/extended_char_you_li_ye.md)([v1](extended_char_you_li_ye.md))**：Scout在疤痕商场附近看到了追随特蕾西娅的尤莉叶，注意到她没有恶意。

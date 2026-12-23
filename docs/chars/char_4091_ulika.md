@@ -16,7 +16,7 @@ U-Official，通称主播U，是一位于某移动城市作为网络主播活动
 -   **[卡达](../char_v3/char_328_cammou.md)([v1](char_328_cammou.md))**：U-Official加入罗德岛的介绍人，对U-Official伸出了援手。
 -   **[龙舌兰](../char_v3/char_486_takila.md)([v1](char_486_takila.md))**：似乎认出U-Official过去的身份，称其为“尤里卡”，但被U-Official矢口否认，U-Official称龙舌兰是“道貌岸然的大骗子”。这暗示了U-Official可能有不为人知的过去。
 -   **[嘉维尔](../char_v3/char_187_ccheal.md)([v1](char_187_ccheal.md))**：医疗部干员。关心U-Official久坐不动的生活方式，建议她多运动，并答应在可露希尔提议下，教导U-Official基础的拉伸运动，甚至可能配合直播。
--   **[可露希尔](../char_v3/extended_char_ke_lu_xi_er.md)([v1](extended_char_ke_lu_xi_er.md))**：工程部干员。答应帮助U-Official策划罗德岛的首播内容，并提议让嘉维尔教导U-Official拉伸，同时嘱咐嘉维尔手下留情。
+-   **[可露希尔](../char_v3/char_4228_closur.md)([v1](extended_char_ke_lu_xi_er.md))**：工程部干员。答应帮助U-Official策划罗德岛的首播内容，并提议让嘉维尔教导U-Official拉伸，同时嘱咐嘉维尔手下留情。
 -   **[傀影](../char_v3/char_250_phatom.md)([v1](char_250_phatom.md))**：原计划作为U-Official直播采访的嘉宾，但临时不见了。
 -   **[莱恩哈特](../char_v3/char_373_lionhd.md)([v1](char_373_lionhd.md))**：原计划作为U-Official直播采访的嘉宾，但有外勤任务。
 -   **[雪绒](../char_v3/char_466_qanik.md)([v1](char_466_qanik.md))**：原计划作为U-Official直播采访的嘉宾，但在忙。

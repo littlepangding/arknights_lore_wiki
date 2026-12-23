@@ -16,7 +16,7 @@ Logs是罗德岛的一名萨卡兹干员，来自报丧女妖王庭，是丧钟�
 -   **[博士](../char_v3/extended_char_bo_shi.md)**：Logs向博士报告并接受指令，博士信任Logs的能力，特别是在危险的撤离行动中。Logs也会向博士提供他对局势的判断。
 -   **[阿米娅](../char_v3/char_002_amiya.md)([v1](char_002_amiya.md))**：Logs与阿米娅并肩作战。Logs了解阿米娅作为“魔王”的身份及其承受的痛苦和困惑，并从她身上看到了新的可能性。变形者集群在与Logs的对话中提及阿米娅为“小魔王”。
 -   **[阿斯卡纶](../char_v3/char_4132_ascln.md)([v1](char_4132_ascln.md))**：Logs与阿斯卡纶在伦蒂尼姆的行动中密切合作。阿斯卡纶称Logs为“丧钟之主”，并对他吹响骨哨的举动表示震惊，显示了对他身份的了解和对这一传统的尊重。
--   **[可露希尔](../char_v3/extended_char_ke_lu_xi_er.md)([v1](extended_char_ke_lu_xi_er.md))**：Logs熟悉罗德岛的工程师可露希尔，并对罗德岛的通讯安全表示一定信心，同时承认维多利亚势力可能具备的入侵能力。
+-   **[可露希尔](../char_v3/char_4228_closur.md)([v1](extended_char_ke_lu_xi_er.md))**：Logs熟悉罗德岛的工程师可露希尔，并对罗德岛的通讯安全表示一定信心，同时承认维多利亚势力可能具备的入侵能力。
 -   **[号角](../char_v3/char_4039_horn.md)([v1](char_4039_horn.md))**：Logs与号角在自救军的撤离行动中并肩作战， Logs信任号角的指挥，并用自己的咒术掩护她和队伍。号角也肯定Logs咒术的强大。
 -   **[Misery](../char_v3/char_615_acspec.md)([v1](char_615_acspec.md))**：Logs与Misery一起执行掩护任务，显示他与Misery有合作经验，或者了解其作战方式。
 -   **[洛洛](../char_v3/char_4040_rockr.md)([v1](char_4040_rockr.md))**：洛洛称呼Logs为“Logs先生”，对他的咒术和个人技能（如玩飞镖）表示认可和信任，特别是在撤离行动中。

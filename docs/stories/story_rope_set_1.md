@@ -71,5 +71,5 @@
 -   **[调香师](../char_v3/char_181_flower.md)([v1](../chars/char_181_flower.md))**: 疗养庭院的主人，为葛罗莉亚的治疗配制培养土；她察觉暗索拿走了花种却不责怪，反而希望暗索亲手种下，并答应用开出的花为她做香薰。
 -   **[博士](../char_v3/extended_char_bo_shi.md)**: 被暗索说成是托她取香薰的人；结尾接过暗索带来的香薰，并在选项中表示需要确保干员的安全。
 -   **[凯尔希](../char_v3/char_003_kalts.md)([v1](../chars/char_003_kalts.md))**: 被暗索转述曾称赞莱娜的香薰，调香师也提到可能要向她申请扩建温室。
--   **[可露希尔](../char_v3/extended_char_ke_lu_xi_er.md)([v1](../chars/extended_char_ke_lu_xi_er.md))**: 被提及为疗养庭院安装并藏好了门口摇铃。
+-   **[可露希尔](../char_v3/char_4228_closur.md)([v1](../chars/extended_char_ke_lu_xi_er.md))**: 被提及为疗养庭院安装并藏好了门口摇铃。
 -   **夜魔: 以“葛罗莉亚”之名被提及**：她的治疗到了新阶段，需要调香师培育特殊花卉。

@@ -1019,6 +1019,7 @@
  },
  "char_v3/char_2027_wang": {
   "怀黍离": "act31side",
+  "登临意": "act23side",
   "相见欢": "act40side",
   "终局": "story_wang_set_1",
   "辞岁行": "act49side"
@@ -3241,7 +3242,9 @@
   "雪山降临1101": "act46side"
  },
  "char_v3/extended_char_a_er_wa": {
-  "一面墙": "story_acdrop_set_1",
+  "一面墙": "story_acdrop_set_1"
+ },
+ "char_v3/extended_char_a_er_wa_liu_xue_sheng": {
   "丛林症结": "act21mini"
  },
  "char_v3/extended_char_a_fa": {
@@ -4761,9 +4764,6 @@
  },
  "char_v3/extended_char_qi_fa": {
   "众生行记": "act42side"
- },
- "char_v3/extended_char_qi_ke": {
-  "登临意": "act23side"
  },
  "char_v3/extended_char_qi_xie": {
   "踏寻往昔之风": "act13d0"

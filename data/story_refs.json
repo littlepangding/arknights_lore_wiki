@@ -224,6 +224,7 @@
  "char_v3/char_106_franka": {
   "不义之财": "act28side",
   "二次呼吸": "main_3",
+  "小队长": "story_melan_set_1",
   "尚待": "story_liskam_set_2",
   "异卵同生": "main_2",
   "往日的象征": "story_franka_set_1",
@@ -254,6 +255,7 @@
   "午间逸话": "act7d5",
   "孤岛风云": "act15d0",
   "孤星": "act25side",
+  "小队长": "story_ifrit_set_1",
   "深暗之梦": "story_plosis_set_1",
   "绿野幻梦": "act19side",
   "职场新人": "story_silent_set_1",
@@ -456,6 +458,7 @@
   "她的一小步": "story_estell_set_1",
   "姐妹": "story_lava_set_1",
   "小队的盾牌": "story_beagle_set_1",
+  "小队长": "story_melan_set_1",
   "干员间切磋指南": "story_tiger_set_1",
   "异卵同生": "main_2",
   "忍者之道": "story_yuki_set_1",
@@ -599,6 +602,7 @@
   "红松林": "act9mini",
   "苦难摇篮": "main_7",
   "蓝色羽毛与歌": "story_cgbird_set_1",
+  "起点": "story_nearl2_set_1",
   "长夜临光": "act13side",
   "骑兵与猎人": "1stact",
   "黑暗时代·上": "main_0",
@@ -724,6 +728,7 @@
   "希瓦艾什的影子": "story_blackd_set_1",
   "泰拉饭": "act36side",
   "老兵的义肢": "story_harold_set_1",
+  "起点": "story_gnosis_set_1",
   "银心湖列车": "act30side",
   "难猜的人": "story_svrash_set_1",
   "雪山降临1101": "act46side",
@@ -761,6 +766,7 @@
   "夜色中的第一步": "story_agoat2_set_1",
   "如我所见": "act8mini",
   "学者之心": "story_amgoat_set_1",
+  "小队长": "story_ifrit_set_1",
   "无忧梦呓": "act45side",
   "火山": "story_amgoat_set_2",
   "火山旅梦": "act27side",
@@ -1028,6 +1034,7 @@
   "孤岛风云": "act15d0",
   "孤星": "act25side",
   "实验进行中": "story_halo_set_1",
+  "小队长": "story_ifrit_set_1",
   "未许之地": "act47side",
   "沃土": "story_demkni_set_1",
   "满满的日程表": "story_otter_set_1",
@@ -1055,6 +1062,7 @@
  },
  "char_v3/char_209_ardign": {
   "夺包奇遇": "story_snakek_set_1",
+  "小队长": "story_melan_set_1",
   "绝对能行！": "story_ardign_set_1",
   "走吧，走吧": "story_glassb_set_1",
   "身为医者": "story_ansel_set_1",
@@ -1062,6 +1070,7 @@
  },
  "char_v3/char_210_stward": {
   "午间逸话": "act7d5",
+  "小队长": "story_melan_set_1",
   "绝对能行！": "story_ardign_set_1",
   "走吧，走吧": "story_glassb_set_1",
   "身为医者": "story_ansel_set_1",
@@ -1070,6 +1079,7 @@
  "char_v3/char_211_adnach": {
   "夺包奇遇": "story_snakek_set_1",
   "安身之处": "story_clour_set_1",
+  "小队长": "story_melan_set_1",
   "月行水上": "act54side",
   "绝对能行！": "story_ardign_set_1",
   "芦苇之心": "story_sddrag_set_1",
@@ -1080,6 +1090,7 @@
  },
  "char_v3/char_212_ansel": {
   "午间逸话": "act7d5",
+  "小队长": "story_melan_set_1",
   "看护": "story_lava_set_2",
   "缄默": "story_mantic_set_1",
   "踏寻往昔之风": "act13d0",
@@ -1199,6 +1210,7 @@
  },
  "char_v3/char_242_otter": {
   "孤岛风云": "act15d0",
+  "小队长": "story_ifrit_set_1",
   "深暗之梦": "story_plosis_set_1",
   "满满的日程表": "story_otter_set_1",
   "炙热冲击！": "story_therex_set_1",
@@ -1327,6 +1339,7 @@
   "独家访谈": "story_sophia_set_1",
   "玛莉娅·临光": "act13d5",
   "红松林": "act9mini",
+  "起点": "story_nearl2_set_1",
   "长夜临光": "act13side"
  },
  "char_v3/char_271_spikes": {
@@ -1636,6 +1649,7 @@
  },
  "char_v3/char_344_beewax": {
   "保护者的本性": "story_billro_set_1",
+  "小队长": "story_ifrit_set_1",
   "泰拉饭": "act36side",
   "火蓝之心": "act3d0",
   "黄沙归途": "story_beewax_set_1"
@@ -1796,6 +1810,7 @@
  "char_v3/char_388_mint": {
   "“猫猫”": "story_nights_set_1",
   "小点心": "story_frncat_set_1",
+  "小队长": "story_ifrit_set_1",
   "昔日重现": "story_mint_set_1",
   "泰拉饭": "act36side",
   "苦涩的根茎": "story_glider_set_1",
@@ -1893,6 +1908,7 @@
   "漫长旅途": "story_elysm_set_1",
   "火蓝之心": "act3d0",
   "灯火序曲": "act7mini",
+  "理想城：长夏狂欢季": "act20side",
   "苦难摇篮": "main_7",
   "踏寻往昔之风": "act13d0"
  },
@@ -3656,6 +3672,7 @@
  },
  "char_v3/extended_char_cb618f": {
   "时间啊，向前！": "act55side",
+  "起点": "story_nearl2_set_1",
   "长夜临光": "act13side"
  },
  "char_v3/extended_char_chen_mo_de_qiao_fu": {
@@ -4491,6 +4508,7 @@
   "泡沫": "story_platnm_set_1",
   "玛莉娅·临光": "act13d5",
   "红松林": "act9mini",
+  "起点": "story_nearl2_set_1",
   "长夜临光": "act13side"
  },
  "char_v3/extended_char_ma_li_ang": {

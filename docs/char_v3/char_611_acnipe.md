@@ -15,10 +15,10 @@ Stormeye，代号风暴眼，男性萨卡兹，出身卡兹戴尔普通家庭，
 
 活动《[源石尘行动](../stories/act17d0.md)》中，他率小队驰援巡林者等人；主线《[离解复合](../stories/main_15.md)》中，他参与了本舰异变时的应对和突入Abyss的行动；干员密录《[缄默](../stories/story_mantic_set_1.md)》中，他就自己带回一名神秘女孩并遭她袭击一事，向凯尔希作了说明。
 ## 相关角色
--   **[Sharp](char_609_acguad.md)([v1](../chars/char_609_acguad.md))**：《[离解复合](../stories/main_15.md)》中与Stormeye一同执行护送任务的同伴。本舰异变时两人失散，后来重新会合，并一起疏散航道上的移动采矿平台；在Abyss中，Stormeye提议由他和Sharp掩护Mechanist。
+-   **[Sharp](char_609_acguad.md)([v1](../chars/char_609_acguad.md))**：《[离解复合](../stories/main_15.md)》中与Stormeye一同执行护送任务的同伴。本舰异变时两人失散，后来重新会合，并一起飞往航道上的移动采矿平台执行人员疏散任务；在Abyss中，Stormeye提议由他和Sharp掩护Mechanist。
 -   **[巡林者](char_503_rang.md)([v1](../chars/char_503_rang.md))**：Stormeye称他为“老游侠”“血色山谷的弯刀”，看样子两人早就相识。《[源石尘行动](../stories/act17d0.md)》中Stormeye率队救下他，巡林者也从箭雨的手法认出了“那个年轻人”。
 -   **[凯尔希](char_003_kalts.md)([v1](../chars/char_003_kalts.md))**：《[缄默](../stories/story_mantic_set_1.md)》中，Stormeye在指挥室向凯尔希汇报带回女孩、随后遭她袭击的经过，并向她致歉。
--   **[可露希尔](char_4228_closur.md)([v1](../chars/extended_char_ke_lu_xi_er.md))**：《[离解复合](../stories/main_15.md)》突入阶段，可露希尔为Stormeye指示射击方位和跳下空洞的时机，他照做后命中了敌人。
+-   **[可露希尔](char_4228_closur.md)([v1](../chars/extended_char_ke_lu_xi_er.md))**：《[离解复合](../stories/main_15.md)》突入阶段，可露希尔指示Stormeye向四点钟方向连射，他命中敌人后，又依照她的指示跳下空洞。
 -   **Logos**：Stormeye跳下空洞后，被Logos用咒言编织的绳索接住。
 -   **[迷迭香](char_391_rosmon.md)([v1](../chars/char_391_rosmon.md))**：对抗拟态机械时，迷迭香用法术把Stormeye被挡下的第二支箭插进了菱形眼睛。
 -   **[Misery](char_615_acspec.md)([v1](../chars/char_615_acspec.md))**：前往卡兹戴尔的护送途中，Misery外出调查佣兵袭击的来由，并向Stormeye报告了结果。
